@@ -1,0 +1,66 @@
+# Moto 3D (2): Riconoscimento {.unnumbered}
+
+::: {.thesis-title}
+**[Titolo proposto:]{.thesis-kicker}** Riconoscimento, Classificazione e Anticipazione Precoce di Azioni 3D tramite Rappresentazioni Iperboliche, Spettrali e Temporali
+:::
+
+::: {.thesis-meta}
+| Tipologia | Ambito | Competenze chiave | Livello |
+| :--- | :--- | :--- | :--- |
+| [Sperimentale]{.tag .tag-sperimentale} | Action Recognition 3D · Representation Learning | Python, PyTorch, classificazione e analisi dati | Laurea Magistrale |
+:::
+
+![Pipeline di riconoscimento e anticipazione precoce di azioni 3D mediante riuso di feature iperboliche, spettrali (DCT) e profili temporali invarianti alla velocità.](images/motion_recognition.png){fig-alt="Diagramma concettuale della pipeline di riconoscimento azioni 3D: una sequenza 3D completa o parziale alimenta tre rami paralleli (struttura iperbolica, dinamica spettrale DCT, profilo temporale/clock su sfera positiva), fusi in un embedding invariante a posa e velocità per due teste di uscita: classificazione delle azioni ed early recognition con analisi di interpretabilità." fig-align="center" width="96%"}
+
+## Contesto
+
+Gli encoder sviluppati per la predizione generativa del moto 3D apprendono rappresentazioni compatte e fisicamente informate della cinematica umana: relazioni gerarchiche tra giunti in **spazio iperbolico** ($\mathbb{B}_\kappa^d$ o iperboloide di Lorentz), coefficienti **spettrali DCT** che separano movimenti globali lenti da micro-articolazioni rapide, velocità angolari intrinseche su $\mathrm{SO}(3)$ e un **profilo temporale di esecuzione (*clock*)** che descrive il ritmo dell’azione sulla varietà di Fisher–Rao $\mathbb{S}_+^{H-1}$.
+
+Tali rappresentazioni sono naturalmente adatte a compiti di **riconoscimento e classificazione di azioni e gesti 3D** (mani singole, manipolazione bimanuale o corpo intero), ma finora sono state esplorate quasi esclusivamente per il *forecasting*. In particolare, disaccoppiare la geometria della traiettoria dalla velocità di esecuzione permette una classificazione più robusta quando lo stesso gesto viene eseguito più lentamente o più rapidamente da soggetti diversi.
+
+## Obiettivi
+
+- **Obiettivo base:** valutare se le feature geometriche e spettrali non euclidee migliorano la classificazione di azioni 3D rispetto a rappresentazioni euclidee standard, applicando una testa di classificazione semplice (lineare o MLP) su uno o due dataset pubblici.
+- **Estensioni opzionali:**
+  1. ***Early action recognition* (anticipazione):** classificare l’azione osservando solo un prefisso temporale parziale (es. 20%, 40%, 60%, 80% della sequenza).
+  2. ***Transfer* / *pre-training* auto-supervisionato:** confrontare un encoder addestrato *from scratch* con uno pre-addestrato sul compito di *motion forecasting* (anche in regime *few-shot* con poche etichette).
+  3. **Robustezza alla velocità e interpretabilità:** testare l’invarianza a riscalamenti temporali e analizzare *saliency* su giunti, frequenze DCT e profilo di *clock*.
+
+## Attività
+
+1. **Preparazione dei dataset e protocollo**
+   - Selezione di uno o due benchmark pubblici tra: *FPHA*, *H2O*, *AssemblyHands* (azioni manuali/bimanuali) e *NTU-RGB+D* (azioni *full-body* e diadiche).
+   - Definizione di split riproducibili (*cross-subject* / *cross-view*) e di eventuali prefissi temporali per *early recognition*.
+
+2. **Estrazione di feature e confronto rappresentazioni**
+   - Confronto sistematico tra input in coordinate 3D euclidee, feature spettrali DCT, embedding gerarchici iperbolici e feature di velocità/ritmo (*clock*).
+   - Implementazione di classificatori leggeri (MLP, *temporal pooling*, *linear probing*) sopra gli encoder esistenti.
+
+3. **Studio di *ablation* e robustezza**
+   - Valutazione con variazioni sintetiche di velocità di esecuzione (*time warping* / sottocampionamento) e rotazioni globali della camera.
+   - Analisi dell’impatto del *pre-training* tramite *forecasting* in presenza di dati etichettati ridotti.
+
+4. **Analisi degli errori e interpretabilità**
+   - Metriche: Accuracy (Top-1 / Top-5), Macro F1-score, matrice di confusione, curva Accuracy vs percentuale di sequenza osservata, latenza di inferenza.
+   - Identificazione delle coppie di azioni più confuse e delle componenti (giunti/frequenze) più discriminanti.
+
+## Risultati Attesi
+
+- Studio sperimentale chiaro sull’efficacia delle rappresentazioni geometriche per il riconoscimento di azioni 3D.
+- Classificatore compatto, veloce (*real-time*) e resistente a variazioni di velocità e orientamento.
+- Analisi interpretabile delle firme cinematiche e spettrali associate alle diverse classi di gesto/azione.
+
+## Impatto
+
+- Interfacce gestuali 3D per realtà aumentata/virtuale e controllo *hands-free*.
+- Monitoraggio di attività in ambito riabilitativo, ergonomico e *smart healthcare*.
+- Riconoscimento di procedure manuali e assemblaggio in contesti industriali assistiti.
+
+## Riferimenti e Materiali
+
+- @Agnelli2026PRL — decomposizione frequenziale slow–fast per il moto della mano 3D.
+- @Agnelli2026FiHaRD — rappresentazioni spettrali e diffusione per il forecasting articolato.
+- Suite pubblica di riferimento: [structured-priors-3d-hand-motion-forecasting](https://github.com/FrancescoAgnelli3/structured-priors-3d-hand-motion-forecasting).
+- Codice e pesi prototipali degli encoder geometrici saranno messi a disposizione dal **PHuSe Lab**.
+
+Per i dettagli bibliografici completi si veda la sezione [Bibliografia](references.qmd).

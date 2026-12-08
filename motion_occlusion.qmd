@@ -1,0 +1,71 @@
+# Moto 3D (3): Occlusioni {.unnumbered}
+
+::: {.thesis-title}
+**[Titolo proposto:]{.thesis-kicker}** Ricostruzione e Predizione del Moto Articolato 3D in Presenza di Occlusioni, Giunti Mancanti e Rumore di Sensore
+:::
+
+::: {.thesis-meta}
+| Tipologia | Ambito | Competenze chiave | Livello |
+| :--- | :--- | :--- | :--- |
+| [Integrata]{.tag .tag-integrata} | Computer Vision 3D · Robustezza & Inpainting | Python, PyTorch, modellazione cinematica | Laurea Magistrale |
+:::
+
+![Schema per il trattamento di occlusioni e rumore di sensore: stima robusta delle lunghezze ossee e della confidenza per giunto abbinata a prior geometrici e cinematica diretta esatta.](images/motion_occlusion.png){fig-alt="Diagramma concettuale della pipeline per occlusioni e rumore: un'osservazione 3D parziale con maschera di visibilità alimenta la stima di confidenza per giunto e la stima robusta delle lunghezze ossee sui soli frame visibili; un prior geometrico e temporale (encoder mascherato, DCT, clock monotono e FK) ricostruisce e predice traiettorie 3D complete e anatomicamente valide." fig-align="center" width="96%"}
+
+## Contesto
+
+Nei benchmark di laboratorio (*optical motion capture*), gli scheletri 3D sono puliti e completi. Al contrario, nelle acquisizioni reali da camere RGB o sensori RGB-D (es. Kinect, camere egocentriche durante la manipolazione di oggetti), il segnale presenta frequentemente:
+
+- **auto-occlusioni e occlusioni da oggetti** (es. dita coperte dal palmo o dall’utensile impugnato);
+- ***blackout* temporali** di uno o più frame dovuti a perdita di *tracking*;
+- **rumore di misura** che viola la rigidità anatomica delle ossa.
+
+I modelli basati su **cinematica diretta (FK) esatta**, sintesi spettrale liscia (DCT in algebra di Lie) e *clock* temporali monotoni garantiscono nativamente la validità anatomica delle pose prodotte; tuttavia, in presenza di osservazioni rumorose o incomplete, è necessario stimare in modo robusto le lunghezze ossee dai soli frame affidabili e combinare la varietà rigida con un modello di incertezza del sensore.
+
+## Obiettivi
+
+- **Obiettivo base:** progettare un protocollo riproducibile di occlusione e rumore su dataset pubblici 3D e valutare la capacità di un modello con prior geometrico/FK di ricostruire i giunti mancanti (*inpainting*) e predire il futuro (*forecasting*), confrontandolo con interpolazioni semplici e baseline euclidee.
+- **Estensioni opzionali:**
+  1. Introdurre **maschere di visibilità e pesi di confidenza per giunto** nell’encoder e nella funzione di costo (es. *likelihood* di osservazione attorno alla varietà a lunghezze ossee costanti $\mathcal{M}_{\ell(X)}$).
+  2. Gestire l’incertezza delle parti occluse generando **ipotesi multiple plausibili** (*Best-of-K*) coerenti con la parte visibile dello scheletro.
+  3. Valutare il comportamento su rumore RGB-D reale (es. *NTU-RGB+D*) oltre che su corruzioni sintetiche controllate.
+
+## Attività
+
+1. **Definizione del benchmark di degrado**
+   - Implementazione di schemi realistici di corruzione su dataset pubblici (*AssemblyHands*, *H2O*, *Human3.6M*, *NTU-RGB+D*):
+     - *dropout* casuale di singoli giunti;
+     - occlusione strutturata di intere dita o di un arto;
+     - *blackout* di finestre temporali contigue;
+     - rumore spaziale additivo e *outlier* di *tracking*.
+
+2. **Adattamento della pipeline di ricostruzione e predizione**
+   - Stima robusta (mediana) delle lunghezze ossee sui soli segmenti visibili e non corrotti.
+   - Modifica dell’encoder (mascheramento in ingresso / token di visibilità) e della *loss* (pesata per confidenza / visibilità).
+
+3. **Modello di osservazione per sensori rumorosi**
+   - Confronto tra vincolo rigido puro e formulazione con *observation likelihood* (che separa lo stato anatomico latente dalla misura rumorosa del sensore).
+
+4. **Valutazione sperimentale**
+   - Analisi delle curve di degrado al crescere della percentuale di occlusione (es. 10%–50%).
+   - Metriche distinte su giunti visibili vs occlusi: MPJPE, ADE/FDE, *Best-of-K*, *bone-length drift*, fluidità temporale (*velocity/acceleration error*).
+
+## Risultati Attesi
+
+- Benchmark modulare e riutilizzabile per testare la robustezza alle occlusioni di modelli di moto 3D.
+- Miglioramento netto rispetto a interpolazione lineare/spline e reti euclidee, azzerando deformazioni anatomiche implausibili.
+- Analisi chiara del compromesso tra rigidità esatta e adattamento al rumore di sensore.
+
+## Impatto
+
+- Applicabilità concreta di modelli di *tracking* e *forecasting* 3D con camere economiche e in ambienti non controllati.
+- Maggiore affidabilità per interazione egocentrica mano–oggetto, tele-riabilitazione domiciliare e visori AR/VR.
+
+## Riferimenti e Materiali
+
+- @Agnelli2026PRL — modellazione spettrale slow–fast per la mano 3D.
+- @Agnelli2026FiHaRD — diffusione residua anisotropa per forecasting della mano.
+- Repository di riferimento: [structured-priors-3d-hand-motion-forecasting](https://github.com/FrancescoAgnelli3/structured-priors-3d-hand-motion-forecasting).
+- Modelli geometrici base del **PHuSe Lab** forniti per la sperimentazione.
+
+Per i dettagli bibliografici completi si veda la sezione [Bibliografia](references.qmd).

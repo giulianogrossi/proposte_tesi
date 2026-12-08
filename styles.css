@@ -126,6 +126,25 @@ div.sidebar-item-container .sidebar-item-text.active {
   border-bottom-left-radius: 2px;
 }
 
+.sidebar-item-section {
+  margin-top: 0.7rem;
+}
+
+.sidebar-item-section > .sidebar-item-container .sidebar-item-text {
+  font-size: 0.73rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.055em;
+  color: var(--gg-muted);
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+}
+
+.sidebar-item-section > .sidebar-item-container .sidebar-item-text:hover {
+  background-color: transparent;
+  color: var(--gg-navy);
+}
+
 /* Right table of contents */
 #TOC {
   font-size: 0.86rem;

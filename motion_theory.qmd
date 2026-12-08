@@ -1,0 +1,67 @@
+# Moto 3D (5): Modelli Teorici {.unnumbered}
+
+::: {.thesis-title}
+**[Titolo proposto:]{.thesis-kicker}** Studio e Progettazione di Nuovi Modelli Geometrici Non Euclidei per la Dinamica Articolata 3D
+:::
+
+::: {.thesis-meta}
+| Tipologia | Ambito | Competenze chiave | Livello |
+| :--- | :--- | :--- | :--- |
+| [Teorica]{.tag .tag-teorica} | Geometric Deep Learning · Varietà & Algebre | Matematica (geometria / ottimizzazione), Python, PyTorch | Laurea Magistrale |
+:::
+
+![Quadro teorico comparativo tra due paradigmi non euclidei per il moto 3D — algebre di Clifford/PGA e varietà prodotto riemanniane con Flow Matching — e quattro filoni modulari di ricerca.](images/motion_theory.png){fig-alt="Diagramma teorico che mette a confronto due paradigmi: a sinistra l'algebra geometrica (fibrato a doppia segnatura Cl(d,1) + Cl+(3,0,1) con prodotto sandwich, rotori di Lorentz e motori rigidi in algebra di Lie); a destra la varietà prodotto riemanniana (palla di Poincaré, SO(3)^E e Flow Matching di Fisher-Rao su sfera positiva). In basso sono collegati quattro possibili filoni di tesi: carte di rotazione, curvatura e gerarchia, flow su varietà, vincoli anatomici ed equivarianza." fig-align="center" width="96%"}
+
+## Contesto
+
+Il moto articolato 3D intreccia tre strutture intrinsecamente **non euclidee**: la **gerarchia ad albero** dello scheletro (adatta a spazi a curvatura negativa), le **trasformazioni rigide** dei segmenti anatomici (gruppi di Lie $\mathrm{SO}(3)$ e $\mathrm{SE}(3)$) e il **ritmo temporale non stazionario** di esecuzione (parametrizzabile come densità/distribuzione monotona).
+
+L’attività di ricerca del laboratorio esplora due paradigmi complementari:
+
+1. **Algebre di Clifford e Algebra Geometrica Proiettiva (PGA):** unificazione di gerarchia iperbolica $\mathrm{Cl}(d,1)$ e cinematica rigida $\mathrm{Cl}^+(3,0,1)$ sotto un’unica primitiva algebrica — il *prodotto sandwich* $X \mapsto S X \tilde{S}$ — con sintesi spettrale DCT direttamente in algebra di Lie.
+2. **Varietà prodotto riemanniane e *Flow Matching*:** fattorizzazione esplicita in uno spazio prodotto $\mathbb{B}_\kappa^{d_s} \times \mathrm{SO}(3)^E \times \mathbb{S}_+^{H-1}$, dove il *clock* temporale è generato in pochi passi tramite *Conditional Flow Matching* intrinseco con metrica di Fisher–Rao.
+
+## Obiettivi
+
+La tesi è concepita con un **percorso teorico-sperimentale mirato**: in accordo con il relatore, lo studente sceglie **uno (o due) tra i seguenti filoni** e lo sviluppa rigorosamente, dalla formalizzazione matematica alla verifica controllata in PyTorch:
+
+1. **Carte di rotazione e distorsione temporale:** confronto analitico e numerico tra rappresentazioni 6D con ortogonalizzazione di Gram–Schmidt *frame-wise*, quaternioni, *exponential map* su $\mathfrak{so}(3)$ e motori/bivettori in $\mathfrak{spin}(3,0,1)$, studiandone la stabilità dei gradienti e la distorsione di velocità su orizzonti lunghi.
+2. **Geometria iperbolica per grafi cinematici:** confronto tra modelli di Poincaré ($\mathbb{B}_\kappa^d$) e di Lorentz / iperboloide ($\mathcal{H}_\kappa^d$), curvatura fissa vs apprendibile (o multi-curvatura per arto) e ruolo dei termini di olonomia cross-arto.
+3. **Generazione rapida su varietà (*Flow Matching* & *Optimal Transport*):** studio di nuovi schemi di integrazione, accoppiamenti geodetici e campi di velocità riemanniani su $\mathrm{SO}(3)^E$, $\mathrm{SE}(3)$ o sull’ortante sferico di Fisher–Rao $\mathbb{S}_+^{H-1}$ per ridurre *exposure bias* e numero di passi (*NFE*).
+4. **Vincoli anatomici ed equivarianza:** integrazione di **coni articolari fisiologici** (limiti di flessione/torsione) tramite barriere riemanniane o proiezioni differenziabili, e studio della rottura controllata di simmetria (es. parità / gravità rispetto a $\mathrm{SO}(3)$ e $\mathrm{SE}(3)$).
+5. **Sintesi tra i due paradigmi:** accoppiamento di un decoder rigido in algebra geometrica (PGA) con un *clock* temporale stocastico di Fisher–Rao.
+
+## Attività
+
+1. **Rassegna e formalizzazione matematica**
+   - Studio guidato dei fondamenti necessari (varietà riemanniane, gruppi/algebre di Lie oppure algebre di Clifford/PGA, *Conditional Flow Matching*).
+   - Definizione precisa di una proprietà teorica da analizzare (es. invarianza, stabilità del gradiente, *bound* di errore o distorsione metrica).
+
+2. **Prototipazione controllata**
+   - Verifica iniziale su problemi sintetici o a bassa dimensionalità (pendoli articolati, singola catena cinematica, curve geodetiche) per isolare il comportamento matematico.
+   - Implementazione di un modulo PyTorch pulito, differenziabile e numericamente stabile (es. guardie di Taylor vicino alle singolarità).
+
+3. **Validazione su benchmark reali**
+   - Integrazione del modulo proposto nella *codebase* del laboratorio e valutazione *ablation* controllata su dataset standard (es. *AssemblyHands*, *FPHA*, *Human3.6M*, *AMASS*).
+   - Analisi di accuratezza, diversità generativa, *drift* anatomico, stabilità numerica e costo computazionale.
+
+## Risultati Attesi
+
+- Formulazione matematica rigorosa (con dimostrazioni/proposizioni o analisi asintotica) del meccanismo o modello studiato.
+- Implementazione PyTorch modulare e numericamente robusta, accompagnata da *ablation* chiare.
+- Possibile contributo a una pubblicazione scientifica del gruppo in ambito AI / Machine Learning / Computer Vision.
+
+## Impatto
+
+- Avanzamento metodologico nel *Geometric Deep Learning* applicato a sistemi dinamici strutturati.
+- Estendibilità diretta a domini affini: robotica articolata, biomolecole/proteine, fisica computazionale e grafica 3D.
+- Ottima preparazione per un percorso di **dottorato di ricerca** o ruoli R&D in AI.
+
+## Riferimenti e Materiali
+
+- @Agnelli2026PRL — decomposizione frequenziale slow–fast per il forecasting articolato 3D.
+- @Agnelli2026FiHaRD — diffusione residua anisotropa su sequenze 3D.
+- Suite pubblica di benchmark: [structured-priors-3d-hand-motion-forecasting](https://github.com/FrancescoAgnelli3/structured-priors-3d-hand-motion-forecasting).
+- Note teoriche, *preprint* interni e codice prototipale forniti dal **PHuSe Lab** (co-supervisione con i ricercatori del gruppo).
+
+Per i dettagli bibliografici completi si veda la sezione [Bibliografia](references.qmd).

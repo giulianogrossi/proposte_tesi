@@ -1,0 +1,65 @@
+# Edge AI (1): Patologia & TITAN {.unnumbered}
+
+::: {.thesis-title}
+**[Titolo proposto:]{.thesis-kicker}** Computational Pathology al Desk del Medico: Ottimizzazione e Inferenza Locale di Foundation Model Multimodali (Suite TITAN) su GPU a Basso Costo
+:::
+
+::: {.thesis-meta}
+| Tipologia | Ambito | Competenze chiave | Livello |
+| :--- | :--- | :--- | :--- |
+| [Integrata]{.tag .tag-integrata} | Computational Pathology · Edge AI & GPU | Python, PyTorch, GPU computing, compressione modelli | Laurea Magistrale |
+:::
+
+![Pipeline di computational pathology on-premise: elaborazione locale di vetrini WSI gigapixel con suite TITAN e tecniche di quantizzazione/streaming su GPU a basso costo, senza upload in cloud.](images/edge_pathology.png){fig-alt="Diagramma concettuale della pipeline di patologia computazionale privata al desk del medico: un vetrino istologico WSI gigapixel subisce segmentazione e tiling selettivo; dentro il perimetro on-premise (zero upload cloud) un patch encoder estrae e salva in cache su SSD locale le feature in streaming out-of-core, alimentando uno slide foundation model multimodale (TITAN) ottimizzato con quantizzazione FP16/INT8/INT4 e ONNX/TensorRT su GPU consumer o edge, fornendo al patologo classificazione zero/few-shot, retrieval casi rari, prognosi, heatmap di attenzione e bozza referto." fig-align="center" width="96%"}
+
+## Contesto
+
+I *foundation model* multimodali per la **patologia computazionale** — come **[TITAN](https://github.com/mahmoodlab/TITAN)** (*Transformer-based pathology Image and Text Alignment Network*, MahmoodLab, pre-addestrato su oltre 335.000 *Whole Slide Images* e referti clinici) [@Ding2025TITAN] — permettono di ottenere rappresentazioni dell’intero vetrino oncologico utili per classificazione *zero-shot* e *few-shot*, ricerca di tumori rari, stima prognostica e supporto alla refertazione.
+
+Tuttavia, l’elaborazione di vetrini istologici **gigapixel** ($100{,}000 \times 100{,}000$ pixel) viene tipicamente eseguita su cluster cloud o GPU datacenter molto costose. Negli ospedali, **caricare dati istologici dei pazienti su server esterni è spesso vietato o impraticabile** per privacy, sovranità del dato e banda di rete. Portare questi modelli **direttamente al desk dell’anatomopatologo**, su una workstation locale a basso costo dotata di GPU consumer o *edge* (es. NVIDIA RTX 8–24 GB, NVIDIA Jetson Orin, Apple Silicon), è una sfida strategica tra *AI medica* ed *efficienza computazionale*.
+
+## Obiettivi
+
+- **Obiettivo base:** allestire e profilare una pipeline *end-to-end* **100% locale e offline** per analisi WSI basata sulla suite **TITAN** (o su *foundation model* patologici *open-weights* affini) su hardware con GPU economica, misurando accuratezza, latenza per vetrino, picco di memoria VRAM e spazio disco su dataset pubblici (es. *TCGA*, *CAMELYON16*).
+- **Estensioni opzionali:**
+  1. **Compressione e accelerazione:** applicare **quantizzazione** (`FP16`, `BF16`, `INT8`, `INT4`), compilazione/runtime veloci (`ONNX Runtime`, `TensorRT`, `torch.compile`) e valutare il *trade-off* tra velocità/VRAM e qualità diagnostica (*zero-shot* / *linear probing*).
+  2. **Ottimizzazione *out-of-core* e *tiling* selettivo:** elaborazione in *streaming* delle *patch*, filtraggio intelligente dello sfondo/artefatti, *caching* degli embedding su SSD locale e riduzione dei *token* ridondanti.
+  3. **Distillazione o interfaccia clinica locale:** distillare un modello *student* leggero oppure realizzare un semplice *viewer* web locale per mostrare mappe di attenzione sul vetrino e *retrieval* di casi simili senza connessione internet.
+
+## Attività
+
+1. **Studio dell’ecosistema WSI e della suite TITAN**
+   - Analisi della pipeline [mahmoodlab/TITAN](https://github.com/mahmoodlab/TITAN) (segmentazione del tessuto, estrazione di *patch* e relative feature, aggregazione *slide-level* multimodale).
+   - Selezione di un task oncologico riproducibile su dataset pubblici (es. sottotipizzazione tumorale, rilevazione metastasi o *retrieval* cross-modale immagine–testo).
+
+2. **Profiling su hardware a basso costo**
+   - Misura dei colli di bottiglia (I/O disco su file WSI, estrazione *patch*, memoria VRAM nello *slide encoder*, tempo di inferenza e consumo energetico).
+   - Gestione *streaming / batching* adattivo per evitare *out-of-memory* su GPU da 8–16 GB.
+
+3. **Ottimizzazione per inferenza *edge***
+   - Confronto tra precisione piena (`FP32`), mista (`FP16`/`BF16`) e quantizzata (`INT8`/`INT4`).
+   - Test di accelerazione tramite `torch.compile`, `ONNX Runtime` o `TensorRT` e campionamento selettivo delle *patch*.
+
+4. **Valutazione quantitativa e qualitativa**
+   - Metriche cliniche/ML: Balanced Accuracy, AUROC, F1-score, Recall@K (*retrieval*), stabilità delle mappe di attenzione.
+   - Metriche di sistema: tempo totale per vetrino (s), picco VRAM (GB), throughput (patch/s), consumo (Wh/vetrino).
+
+## Risultati Attesi
+
+- Pipeline riproducibile e documentata per inferenza *computational pathology* **totalmente privata e locale**.
+- Analisi rigorosa del compromesso **accuratezza diagnostica vs compressione vs costo hardware**.
+- Linee guida pratiche per il dimensionamento di una workstation on-premise di reparto.
+
+## Impatto
+
+- Democratizzazione dell’AI oncologica avanzata anche in ospedali e laboratori senza cluster HPC.
+- Tutela integrale della privacy del paziente (*zero cloud upload*, conformità GDPR).
+- Connessione diretta con le strategie di apprendimento multi-sede senza spostamento dati (cfr. [Edge AI (3): Modelli Itineranti](edge_moving_models.qmd)).
+
+## Riferimenti e Materiali
+
+- Repository ufficiale TITAN: [github.com/mahmoodlab/TITAN](https://github.com/mahmoodlab/TITAN) (pesi su Hugging Face soggetti a registrazione accademica non commerciale).
+- @Ding2025TITAN — *TITAN: a multimodal whole-slide foundation model for pathology* (*Nature Medicine*, 2025).
+- Vedi anche le proposte correlate [Edge AI (2): Workstation Clinica](edge_med_fm.qmd) ed [Edge AI (3): Modelli Itineranti](edge_moving_models.qmd).
+
+Per i dettagli bibliografici completi si veda la sezione [Bibliografia](references.qmd).

@@ -1,0 +1,65 @@
+# Edge AI (2): Workstation Clinica {.unnumbered}
+
+::: {.thesis-title}
+**[Titolo proposto:]{.thesis-kicker}** Modelli Fondazionali Medici On-Premise al Desk del Clinico: Compressione, Accelerazione GPU e Deployment Privato su Hardware Economico
+:::
+
+::: {.thesis-meta}
+| Tipologia | Ambito | Competenze chiave | Livello |
+| :--- | :--- | :--- | :--- |
+| [Sperimentale]{.tag .tag-sperimentale} | Edge AI Medica · Systems & GPU Computing | Python, PyTorch, Docker, quantizzazione / GPU | Laurea Magistrale |
+:::
+
+![Stack privato e offline al desk del medico: deploy containerizzato di foundation model open-weights compressi e accelerati su hardware economico per diversi ambiti clinici.](images/edge_med_fm.png){fig-alt="Diagramma architetturale di una workstation clinica locale air-gapped: a sinistra cinque domini medici (radiologia, patologia, dermatologia/oftalmologia, ECG/segnali, referti); al centro un nodo Docker offline con modelli open-weights quantizzati (FP16/INT8/INT4), runtime accelerati (TensorRT, ONNX Runtime, llama.cpp, MLX), adattamento locale (LoRA/QLoRA e RAG) su hardware economico (GPU RTX 8-24 GB, Jetson, Apple Silicon); a destra interfaccia clinician-in-the-loop e benchmark di latenza, VRAM, energia e audit GDPR." fig-align="center" width="96%"}
+
+## Contesto
+
+L’esigenza di portare modelli *foundation* e SOTA **direttamente sulla scrivania del medico** — evitando il trasferimento di dati sensibili verso servizi cloud commerciali — riguarda l’intera medicina moderna: **radiologia** (RX, TC, RM), **dermatologia**, **oftalmologia**, **cardiologia/segnali biomedici** (ECG, segnali fisiologici) e **analisi multimodale di referti e cartelle cliniche**.
+
+Oggi esistono numerosi modelli *open-weights* (vision encoder, *Vision-Language Model* e *LLM* biomedici) eseguibili in locale, ma il loro utilizzo reale in ambulatorio o reparto richiede ingegnerizzazione attenta: riduzione di memoria e latenza su **hardware accessibile con GPU a bordo** (mini-PC/workstation con GPU 8–24 GB VRAM, Apple Silicon con memoria unificata, schede *edge* NVIDIA Jetson), isolamento di rete (*air-gapped*), spiegabilità delle risposte e costi sostenibili.
+
+## Obiettivi
+
+- **Obiettivo base:** scegliere **uno o due ambiti clinici** (su dataset pubblici anonimizzati), selezionare 2–3 modelli *open-weights* SOTA/fondazionali, eseguirne il **deploy completamente offline e containerizzato** su hardware economico con GPU e confrontarne in modo sistematico accuratezza, latenza, VRAM e costo al variare della quantizzazione.
+- **Estensioni opzionali:**
+  1. **Adattamento locale leggero:** *fine-tuning* su pochi casi con **LoRA / QLoRA** o *linear probing* direttamente sulla workstation locale (senza server remoti).
+  2. **RAG clinico privato:** indicizzazione locale (database vettoriale offline) di linee guida cliniche e referti anonimizzati per ridurre le allucinazioni e fornire citazioni verificabili.
+  3. **Interfaccia *clinician-in-the-loop* & audit:** piccola web app locale (*Gradio / Streamlit / FastAPI*) con evidenze visive/testuali, mappa di confidenza e registro locale di *audit* (*compliance GDPR by design*).
+  4. **Analisi energetica ed economica:** confronto quantitativo (Watt, Wh/query, latenza, TCO) tra edge locale e API/GPU cloud.
+
+## Attività
+
+1. **Scelta del dominio medico e dei modelli candidati**
+   - Definizione dello scenario applicativo (es. RX torace / imaging 2D-3D, lesioni dermatologiche, segnali ECG, oppure estrazione strutturata / sintesi di referti clinici) e dei relativi benchmark pubblici.
+   - Selezione di modelli *open-weights* con licenze compatibili e taglie scalabili (piccola, media, grande).
+
+2. **Ottimizzazione e quantizzazione *edge***
+   - Conversione ed esecuzione con formati e runtime dedicati: `FP16`/`BF16`, `INT8`, `INT4` (`GGUF`, `AWQ`, `bitsandbytes`), `ONNX Runtime`, `TensorRT`, `llama.cpp` o `MLX`.
+   - Verifica dell’assenza di chiamate di rete esterne (modalità *air-gapped* / container Docker riproducibile).
+
+3. **Benchmark qualità vs efficienza**
+   - Misura del degrado di accuratezza/calibrazione introdotto dalla quantizzazione rispetto al modello a piena precisione.
+   - Profiling di *time-to-first-token* / tempo per immagine, *throughput*, picco RAM/VRAM e consumo energetico su almeno due profili hardware (es. laptop/mini-PC edge vs GPU desktop consumer).
+
+4. **Prototipo applicativo e adattamento locale (opz.)**
+   - Sviluppo di una dashboard locale intuitiva per l’utente clinico con moduli XAI/citazioni o test di adattamento LoRA/RAG.
+
+## Risultati Attesi
+
+- Stack software modulare, **containerizzato e 100% offline**, facilmente replicabile per altri reparti/domini medici.
+- Tabella/pareto di confronto chiaro tra **qualità clinica, livello di quantizzazione, latenza, VRAM e costo hardware**.
+- Prototipo dimostrativo pronto per essere testato al desk del medico.
+
+## Impatto
+
+- Adozione sicura, economica e autonoma di AI avanzata in ambulatori, ospedali periferici e contesti a connettività limitata.
+- Pieno controllo sulla privacy dei pazienti e tracciabilità delle inferenze locali.
+- Base infrastrutturale compatibile con architetture multi-agent locali (cfr. [Health (1): Digital Twin](health1.qmd)) e scenari *computational pathology* (cfr. [Edge AI (1): Patologia & TITAN](edge_pathology.qmd)).
+
+## Riferimenti e Materiali
+
+- @Ding2025TITAN — esempio di riferimento di *foundation model* multimodale clinico (*computational pathology*).
+- Vedi anche le proposte correlate [Edge AI (1): Patologia & TITAN](edge_pathology.qmd), [Edge AI (3): Modelli Itineranti](edge_moving_models.qmd) e [Health (1): Digital Twin](health1.qmd).
+- Dataset pubblici, hardware GPU di laboratorio e supporto alla scelta dei modelli saranno definiti con il **PHuSe Lab** in base agli interessi dello studente.
+
+Per i dettagli bibliografici completi si veda la sezione [Bibliografia](references.qmd).

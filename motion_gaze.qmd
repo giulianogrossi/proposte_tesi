@@ -1,0 +1,69 @@
+# Moto 3D (4): Controllo Gaze {.unnumbered}
+
+::: {.thesis-title}
+**[Titolo proposto:]{.thesis-kicker}** Introduzione dello Sguardo (*Eye Gaze*) come Segnale di Controllo e Condizionamento nella Predizione del Moto 3D
+:::
+
+::: {.thesis-meta}
+| Tipologia | Ambito | Competenze chiave | Livello |
+| :--- | :--- | :--- | :--- |
+| [Sperimentale]{.tag .tag-sperimentale} | Vision Egocentrica · Controllo Multimodale | Python, PyTorch, dati multimodali / 3D | Laurea Magistrale |
+:::
+
+![Schema di condizionamento tramite eye gaze 3D: il segnale visivo guida la scelta della modalità motoria nel prior latente e la modulazione del clock temporale di esecuzione.](images/motion_gaze.png){fig-alt="Diagramma concettuale della pipeline controllata dallo sguardo: storia cinematica 3D e segnale di eye gaze 3D (raggio visivo, fissazioni, saccadi e target sulla scena) entrano in un blocco di condizionamento multimodale (FiLM o cross-attention) che modula sia il prior latente a mistura per selezionare il target motorio sia il clock temporale su sfera positiva, alimentando un decoder FK esatto." fig-align="center" width="96%"}
+
+## Contesto
+
+Nella coordinazione visuo-motoria umana, lo **sguardo (*eye gaze*) anticipa l’azione motoria** di centinaia di millisecondi: prima di afferrare un oggetto, spostarsi in una stanza o avviare una sequenza di assemblaggio, fissiamo il punto di interesse. Quando un modello generativo predice il futuro partendo dalla sola storia scheletrica, molte intenzioni restano intrinsecamente ambigue.
+
+Nei moderni visori AR/VR e dispositivi egocentrici (es. smart glasses), il raggio 3D di *gaze* è disponibile in tempo reale. Integrarlo all’interno di un’architettura geometrica per il moto 3D consente un **controllo naturale e intuitivo** su due livelli:
+
+- **spaziale / intenzionale:** orientare la scelta della modalità nel *prior* latente a mistura verso l’oggetto o la direzione fissata;
+- **temporale:** modulare il **ritmo di esecuzione (*clock*)** distinguendo tra esplorazione/esitazione visiva e avvio deciso del movimento.
+
+## Obiettivi
+
+- **Obiettivo base:** integrare il vettore 3D di *gaze* (o il punto di fissazione stimato) come segnale di condizionamento leggero in un modello di predizione del moto 3D con cinematica esatta, quantificando il guadagno rispetto al modello *blind* (senza sguardo).
+- **Estensioni opzionali:**
+  1. Confrontare strategie semplici di fusione: concatenazione, modulazione *FiLM* e *cross-attention* tra storia motoria e finestra di *gaze*.
+  2. Condizionare separatamente la **modalità spaziale** (*prior* a mistura) e il **ritmo temporale** (*clock* su varietà di Fisher–Rao $\mathbb{S}_+^{H-1}$) su indicatori semplici di fissazione e saccade.
+  3. Test di **controllo controfattuale**: modificare artificialmente la direzione del *gaze* in inferenza per verificare se la traiettoria 3D generata sterza in modo coerente verso il nuovo target.
+
+## Attività
+
+1. **Analisi e preparazione dei dati egocentrici**
+   - Selezione di un dataset pubblico contenente pose 3D e *eye gaze* sincronizzato (es. *GIMO*, *Ego-Exo4D*, *Aria Digital Twin*, *HOT3D*).
+   - Allineamento temporale e spaziale tra sistema di riferimento della testa/camera, raggio di *gaze* 3D e scheletro.
+
+2. **Estrazione di feature semplici dallo sguardo**
+   - Direzione unitaria del raggio 3D, velocità angolare oculare (distinzione fissazioni / saccadi) ed eventuale punto di intersezione con scena/oggetti.
+   - Analisi esplorativa del ritardo medio (*lead time*) tra fissazione e movimento della mano o del corpo.
+
+3. **Integrazione nel modello di forecasting**
+   - Implementazione della baseline senza *gaze*.
+   - Aggiunta dei moduli di condizionamento (concatenazione, *FiLM*, *cross-attention*) sul *prior* latente e, opzionalmente, sul modulo di *clock* temporale.
+
+4. **Valutazione sperimentale e test di controllabilità**
+   - Metriche di predizione: ADE/FDE deterministico e *Best-of-K* a diversi orizzonti temporali (breve, medio e lungo termine), *bone-length drift*.
+   - *Ablation* con *gaze* ritardato, rumoroso o permutato (per misurare il reale contributo informativo) e prove qualitative di controllo controfattuale del target.
+
+## Risultati Attesi
+
+- Dimostrazione quantitativa della riduzione di ambiguità a medio/lungo orizzonte grazie al segnale di sguardo.
+- Confronto chiaro tra meccanismi leggeri di condizionamento compatibili con esecuzione *real-time*.
+- Prototipo dimostrativo di generazione/anticipazione del moto guidata dal *gaze*.
+
+## Impatto
+
+- Interazione predittiva e a bassissima latenza in realtà aumentata/virtuale.
+- Tecnologie assistive e interfacce *gaze-driven* per utenti con mobilità ridotta.
+- Robotica collaborativa capace di anticipare l’intenzione umana prima del contatto fisico.
+
+## Riferimenti e Materiali
+
+- @Agnelli2026PRL — modellazione spettrale slow–fast per la predizione del moto della mano.
+- @Agnelli2026FiHaRD — forecasting generativo 3D in dominio spaziale e frequenziale.
+- Suite pubblica di riferimento: [structured-priors-3d-hand-motion-forecasting](https://github.com/FrancescoAgnelli3/structured-priors-3d-hand-motion-forecasting).
+- Codice base dei modelli geometrici e supporto per il *preprocessing* dei dataset egocentrici a cura del **PHuSe Lab**.
+
+Per i dettagli bibliografici completi si veda la sezione [Bibliografia](references.qmd).

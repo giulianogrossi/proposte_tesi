@@ -1,0 +1,68 @@
+# rPPG (2): Heatmap Perfusione {.unnumbered}
+
+::: {.thesis-title}
+**[Titolo proposto:]{.thesis-kicker}** Estensione del Framework pyVHR per la Generazione di Heatmap Spaziali di Perfusione Tissutale e Rilevazione di Aree Ischemiche o Necrotiche
+:::
+
+::: {.thesis-meta}
+| Tipologia | Ambito | Competenze chiave | Livello |
+| :--- | :--- | :--- | :--- |
+| [Integrata]{.tag .tag-integrata} | Biomedical Vision · rPPG & Signal Processing | Python, elaborazione video/segnali, analisi spettrale, GPU (opz.) | Laurea Magistrale |
+:::
+
+![Pipeline di estensione di pyVHR per la generazione di heatmap di perfusione tissutale: dalla suddivisione in patch RGB all’analisi spettrale locale per distinguere aree irrorate, ischemiche e necrotiche.](images/rppg_heatmap.png){fig-alt="Diagramma concettuale della pipeline rPPG su tessuto con pyVHR: un video RGB della ROI tissutale e di un'area sana di controllo viene suddiviso in patch stabilizzate; i metodi di pyVHR (POS, CHROM, LGI, GREEN, PBV, ICA, OMIT su CPU o GPU CuPy/PyTorch) estraggono il segnale BVP locale; l'analisi spettrale Welch in banda 0.65-4 Hz stima SNR, ampiezza e coerenza producendo una heatmap a falsi colori (verde irrorato, giallo ischemia, rosso necrosi)." fig-align="center" width="96%"}
+
+## Contesto
+
+Il framework open-source **[pyVHR](https://github.com/phuselab/pyVHR)** (*Python framework for Virtual Heart Rate*), sviluppato presso il PHuSe Lab, fornisce un’infrastruttura modulare CPU/GPU (NumPy, CuPy e PyTorch) per valutare metodi classici e *deep* di **fotopletismografia remota (rPPG)** (`CHROM`, `POS`, `LGI`, `GREEN`, `PBV`, `ICA`, `PCA`, `OMIT`, ecc.) con estrazione olistica o a *patch* [@Boccignone2020Access; @Boccignone2022PeerJ].
+
+Mentre `pyVHR` nasce per stimare una frequenza cardiaca globale a partire dal volto, in ambito clinico (trapianti cutanei, lembi microchirurgici, ferite croniche, ustioni) è fondamentale ottenere una **mappa spaziale (heatmap) dell’irrorazione microvascolare** sull’intera superficie del tessuto, per localizzare precocemente zone **ipoperfuse/ischemiche** o potenzialmente **necrotiche** e distinguerle dal tessuto vitale.
+
+## Obiettivi
+
+La tesi estende la proposta [rPPG (1): Trapianto Cutaneo](rppg.qmd) con un focus operativo su **estensione del framework `pyVHR` e mappatura spaziale**:
+
+- **Obiettivo base:** adattare la pipeline a *patch* di `pyVHR` a **ROI tissutali arbitrarie** (non facciali), confrontare i principali metodi rPPG disponibili e generare **heatmap spaziali di perfusione** (statiche e sovrapposte al video) capaci di distinguere aree irrorate da aree prive di segnale pulsatile.
+- **Estensioni opzionali:**
+  1. Compensare micro-movimenti della camera o del paziente (*tracking* di punti chiave / *optical flow* / omografia locale) e variazioni di illuminazione ambientale.
+  2. Sfruttare il backend GPU di `pyVHR` (**CuPy / PyTorch**) per elaborare griglie dense di centinaia di *patch* in tempo *near real-time*.
+  3. Affiancare alla heatmap una **mappa di confidenza / qualità** e segmentare automaticamente le zone a rischio tramite *thresholding* adattivo o clustering spettrale [@Boccignone2025BSPC], riducendo i falsi positivi di necrosi.
+  4. Esporre la pipeline come modulo/API Python pulito, pronto per essere integrato nell’[App iPhone Remota](rppg_iphone.qmd).
+
+## Attività
+
+1. **Analisi e adattamento di `pyVHR`**
+   - Studio dell’architettura modulare di [phuselab/pyVHR](https://github.com/phuselab/pyVHR) (estrazione pelle/ROI, trasformazione RGB → BVP, stima BPM/PSD, backend CPU/GPU).
+   - Sostituzione dell’estrattore facciale con maschere ROI generiche (poligoni manuali, segmentazione semi-automatica o *superpixel*) più una ROI sana di controllo.
+
+2. **Estrazione multi-patch e benchmark metodi rPPG**
+   - Definizione di griglie dense di *patch* sovrapposte con studio del compromesso **risoluzione spaziale vs SNR** (dimensione della *patch*).
+   - Confronto sistematico dei metodi rPPG (`POS`, `CHROM`, `LGI`, `GREEN`, `PBV`, `ICA`, `PCA`, `OMIT`) su video RGB acquisiti in condizioni controllate (es. cute sana, occlusione/compressione vascolare temporanea, artefatti sintetici e, ove disponibili, dati clinici anonimizzati).
+
+3. **Indici di perfusione e costruzione della heatmap**
+   - Calcolo per ogni *patch* della PSD (metodo di Welch) nella banda cardiaca (0.65–4 Hz), dell’ampiezza del picco pulsatile, dello *Spectral SNR* e della **coerenza in frequenza/fase** rispetto alla ROI sana di controllo.
+   - Interpolazione spaziale (*Gaussian/bilinear smoothing*), mappatura cromatica percettivamente uniforme e generazione di maschere/contorni per evidenziare aree **irrorate**, **ipoperfuse** e **potenzialmente necrotiche**.
+
+4. **Validazione quantitativa e profilazione prestazioni**
+   - Analisi di sensibilità/specificità, curve ROC/AUC e stabilità temporale della mappa su finestre scorrevoli.
+   - Misura dei tempi di calcolo CPU vs GPU al crescere del numero di *patch* e impacchettamento del codice come servizio riutilizzabile.
+
+## Risultati Attesi
+
+- Estensione open-source / modulare di `pyVHR` per analisi rPPG spaziale su tessuti arbitrari.
+- Pipeline riproducibile per la generazione di heatmap di perfusione con maschere di allerta e indici di qualità/confidenza.
+- Benchmark comparativo dei metodi rPPG rispetto a risoluzione spaziale, rumore, luce e tempi di esecuzione.
+
+## Impatto
+
+- Supporto visivo immediato e *contactless* al clinico nella valutazione di lembi, innesti cutanei e lesioni tissutali.
+- Base algoritmica diretta per il telemonitoraggio remoto via smartphone (cfr. [rPPG (3): App iPhone Remota](rppg_iphone.qmd)).
+
+## Riferimenti e Materiali
+
+- Repository open-source del framework: [github.com/phuselab/pyVHR](https://github.com/phuselab/pyVHR).
+- @Boccignone2020Access — framework aperto per la valutazione di metodi rPPG.
+- @Boccignone2022PeerJ — descrizione architetturale di *pyVHR*.
+- @Boccignone2025BSPC — campionamento a patch e clustering PSD per irrobustire il segnale pulsatile.
+
+Per i dettagli bibliografici completi si veda la sezione [Bibliografia](references.qmd).

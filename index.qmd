@@ -13,11 +13,21 @@ Entrambe prevedono rigore scientifico, sviluppo software e validazione quantitat
 | Proposta | Ambito | Tipologia | Focus principale |
 | :--- | :--- | :--- | :--- |
 | [Landmark 3D](landmarks.qmd) | Imaging 3D e clinica | [Integrata]{.tag .tag-integrata} | Localizzazione automatica di landmark anatomici 3D |
+| [rPPG (1): Trapianto Cutaneo](rppg.qmd) | Vision & Biomedicina | [Sperimentale]{.tag .tag-sperimentale} | Monitoraggio non invasivo della vitalità nel trapianto cutaneo |
+| [rPPG (2): Heatmap Perfusione](rppg_heatmap.qmd) | Vision · pyVHR | [Integrata]{.tag .tag-integrata} | Heatmap spaziali di irrorazione e rilevazione necrosi su tessuto |
+| [rPPG (3): App iPhone Remota](rppg_iphone.qmd) | Mobile Health (iOS) | [Sperimentale]{.tag .tag-sperimentale} | App iPhone per acquisizione guidata e telemonitoraggio rPPG |
 | [Health (1): Digital Twin](health1.qmd) | Digital Health · Multi-Agent | [Sperimentale]{.tag .tag-sperimentale} | Orchestratore clinico explainable per Patient Digital Twin |
 | [Health (2): AI Federata](health2.qmd) | Digital Health · Privacy | [Sperimentale]{.tag .tag-sperimentale} | Framework federato Edge–Cloud–Blockchain privacy-preserving |
-| [rPPG e Segnali Vitali](rppg.qmd) | Vision & Biomedicina | [Sperimentale]{.tag .tag-sperimentale} | Monitoraggio non invasivo della vitalità nel trapianto cutaneo |
+| [Edge AI (1): Patologia & TITAN](edge_pathology.qmd) | Computational Pathology · Edge | [Integrata]{.tag .tag-integrata} | Inferenza locale offline di TITAN (WSI oncologiche) su GPU economica |
+| [Edge AI (2): Workstation Clinica](edge_med_fm.qmd) | Edge AI Medica · GPU | [Sperimentale]{.tag .tag-sperimentale} | Foundation model medici *on-premise* compressi al desk del medico |
+| [Edge AI (3): Modelli Itineranti](edge_moving_models.qmd) | Multi-Site Privacy ML | [Integrata]{.tag .tag-integrata} | Spostare i modelli (non i dati): Federated, Swarm e LoRA multi-sede |
 | [Hands 3D (1): Forecasting](hands1.qmd) | Motion Forecasting 3D | [Integrata]{.tag .tag-integrata} | Predizione articolazione 3D della mano via DCT slow–fast |
 | [Hands 3D (2): Azioni](hands2.qmd) | Action Recognition 3D | [Integrata]{.tag .tag-integrata} | Classificazione delle azioni della mano multi-scala |
+| [Moto 3D (1): Interazione 3D](motion_interaction.qmd) | Interazione 3D · PGA | [Integrata]{.tag .tag-integrata} | Manipolazione bimanuale, contatti mano–oggetto e interazione diadica |
+| [Moto 3D (2): Riconoscimento](motion_recognition.qmd) | Action Recognition 3D | [Sperimentale]{.tag .tag-sperimentale} | Classificazione e *early recognition* con feature non euclidee |
+| [Moto 3D (3): Occlusioni](motion_occlusion.qmd) | Robustezza & Inpainting 3D | [Integrata]{.tag .tag-integrata} | Ricostruzione e predizione con giunti mancanti e rumore RGB-D |
+| [Moto 3D (4): Controllo Gaze](motion_gaze.qmd) | Vision Egocentrica · Gaze | [Sperimentale]{.tag .tag-sperimentale} | Condizionamento e controllo del moto 3D tramite sguardo |
+| [Moto 3D (5): Modelli Teorici](motion_theory.qmd) | Geometric Deep Learning | [Teorica]{.tag .tag-teorica} | Algebre di Clifford/PGA, varietà prodotto e *Flow Matching* |
 | [Deep CircleClustering](deep_clustering.qmd) | Deep Learning & Geometria | [Teorica]{.tag .tag-teorica} | Ottimizzazione differenziabile su $S^1$ per clustering |
 :::
 

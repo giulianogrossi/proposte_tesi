@@ -20,18 +20,37 @@ book:
   sidebar:
     style: docked
     search: true
+    collapse-level: 2
   page-footer:
     left: "Prof. Giuliano Grossi · Dipartimento di Informatica, UniMI"
     right: "[grossi@di.unimi.it](mailto:grossi@di.unimi.it) · [PHuSe Lab](https://phuselab.di.unimi.it/)"
   chapters:
     - index.qmd
-    - landmarks.qmd
-    - health1.qmd
-    - health2.qmd
-    - rppg.qmd
-    - hands1.qmd
-    - hands2.qmd
-    - deep_clustering.qmd
+    - part: "Biomedicina e Digital Health"
+      chapters:
+        - landmarks.qmd
+        - rppg.qmd
+        - rppg_heatmap.qmd
+        - rppg_iphone.qmd
+        - health1.qmd
+        - health2.qmd
+    - part: "Edge AI e Patologia Computazionale"
+      chapters:
+        - edge_pathology.qmd
+        - edge_med_fm.qmd
+        - edge_moving_models.qmd
+    - part: "Moto Articolato 3D"
+      chapters:
+        - hands1.qmd
+        - hands2.qmd
+        - motion_interaction.qmd
+        - motion_recognition.qmd
+        - motion_occlusion.qmd
+        - motion_gaze.qmd
+    - part: "Modelli Geometrici e Teorici"
+      chapters:
+        - motion_theory.qmd
+        - deep_clustering.qmd
     - references.qmd
 
 bibliography: references.bib

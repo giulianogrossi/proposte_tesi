@@ -1,0 +1,70 @@
+# Edge AI (3): Modelli Itineranti {.unnumbered}
+
+::: {.thesis-title}
+**[Titolo proposto:]{.thesis-kicker}** Spostare i Modelli, Non i Dati: Apprendimento Collaborativo Multi-Sede (Federated, Swarm e Trasferimento Ciclico) per la Sanità Privata
+:::
+
+::: {.thesis-meta}
+| Tipologia | Ambito | Competenze chiave | Livello |
+| :--- | :--- | :--- | :--- |
+| [Integrata]{.tag .tag-integrata} | Privacy-Preserving ML · Multi-Site Medical AI | Python, PyTorch, Federated Learning, PEFT / LoRA | Laurea Magistrale |
+:::
+
+![Paradigma model-to-data tra sedi ospedaliere: i dati clinici restano bloccati in ciascun ospedale mentre vengono trasferiti e aggiornati solo i pesi o piccoli adattatori LoRA/MIL.](images/edge_moving_models.png){fig-alt="Diagramma del paradigma model-to-data: in alto un badge rosso indica che la centralizzazione dei dati è vietata per privacy/GDPR e un badge verde indica che viaggiano solo pesi o adattatori LoRA/MIL. Tre ospedali (A, B, C) con dati bloccati in sede e GPU edge locale si scambiano aggiornamenti delta-theta/LoRA sia in modalità ciclica/itinerante e swarm peer-to-peer sia tramite aggregazione federata. A destra sono riassunti i tre paradigmi a confronto e le sfide chiave: efficienza PEFT/LoRA, domain shift tra ospedali, catastrophic forgetting e Differential Privacy." fig-align="center" width="96%"}
+
+## Contesto
+
+In ambito medico, la maggior parte dei dataset clinici più preziosi è frammentata tra ospedali diversi e **non può essere centralizzata** per vincoli normativi (GDPR), etici, di proprietà intellettuale e di sicurezza. La soluzione è ribaltare il paradigma classico: **invece di spostare i dati verso il modello, si sposta il modello verso ogni sede ospedaliera**, eseguendo l’addestramento localmente sull’hardware con GPU disponibile in reparto.
+
+Questo principio (*model-to-data*) può essere realizzato con architetture diverse — **Federated Learning**, **Swarm / Decentralized Learning** peer-to-peer e **Institutional Incremental / Cyclic Weight Transfer** (dove il modello “viaggia” da un ospedale al successivo) — ed è oggi molto più praticabile su hardware a basso costo grazie ai *foundation model* (come TITAN in patologia o encoder visivi/clinici pre-addestrati [@Ding2025TITAN]): invece di scambiare miliardi di parametri, basta trasferire **piccoli adattatori (LoRA / PEFT) o teste di aggregazione leggera (es. MIL)**.
+
+## Obiettivi
+
+La proposta estende in chiave algoritmica e multi-paradigma [Health (2): AI Federata](health2.qmd):
+
+- **Obiettivo base:** realizzare una simulazione multi-sede realistica (3–5 ospedali con distribuzioni **non-IID**, scanner/protocolli differenti e risorse GPU limitate) su dataset medici pubblici, confrontando sistematicamente:
+  1. addestramento centralizzato (*upper bound* ideale);
+  2. addestramento isolato in una sola sede (*lower bound*);
+  3. **Federated Learning** (*FedAvg* / *FedProx*);
+  4. **Modello itinerante / trasferimento ciclico** (*Cyclic Weight Transfer* / *Institutional Incremental Learning*) e **Swarm peer-to-peer**.
+- **Estensioni opzionali:**
+  1. **Adattamento *parameter-efficient* su *foundation model*:** congelare il *backbone* e far viaggiare esclusivamente **adattatori LoRA** o aggregatori *Multiple Instance Learning* (MIL) su embedding di vetrini pre-estratti (riducendo traffico di rete e VRAM di ordini di grandezza).
+  2. **Gestione di *domain shift* e *catastrophic forgetting*:** regolarizzazione (es. *EWC*, *FedProx*, normalizzazione di dominio) per evitare che il modello dimentichi i dati degli ospedali visitati in precedenza.
+  3. **Privacy formale & simulazione realistica:** integrazione di *Differential Privacy* (`DP-SGD`), valutazione del rischio di *leakage* e deploy su nodi containerizzati (Docker + framework come `Flower`) con simulazione di banda limitata.
+
+## Attività
+
+1. **Costruzione dello scenario multi-sede *non-IID***
+   - Selezione di un benchmark medico naturalmente suddiviso per centro ospedaliero (es. *CAMELYON17-WILDS*, coorti *TCGA* per centro di raccolta, *FLamby* o *MedMNIST* con split eterogeneo).
+   - Analisi dello sbilanciamento di classe e del *domain shift* tra sedi.
+
+2. **Implementazione dei paradigmi *model-to-data***
+   - Pipeline unificata in PyTorch (opzionalmente con *Flower*) per eseguire *Centralized*, *Local-only*, *Federated* (*FedAvg*/*FedProx*), *Swarm P2P* e *Cyclic Weight Transfer*.
+   - Confronto tra scambio dell’intero modello e scambio di soli adattatori **LoRA / teste MIL** sopra feature di *foundation model*.
+
+3. **Mitigazione delle criticità cliniche**
+   - Test dell’ordine di visita delle sedi nel trasferimento ciclico (stabilità e *forgetting*).
+   - Strategie leggere di regolarizzazione e personalizzazione locale per sede (*personalized FL* / fine-tuning finale locale).
+
+4. **Valutazione quantitativa**
+   - Metriche predittive: accuratezza/AUROC *in-distribution* (sulle sedi partecipanti) e **generalizzazione *out-of-distribution*** su un ospedale *unseen* lasciato come test.
+   - Metriche di sistema e privacy: MB trasferiti per round, tempo di addestramento su GPU economica, picco VRAM, trade-off privacy ($\varepsilon$) vs utilità.
+
+## Risultati Attesi
+
+- Studio comparativo chiaro e riproducibile tra apprendimento centralizzato, locale, federato, *swarm* e itinerante su dati clinici eterogenei.
+- Dimostrazione dell’efficacia dello scambio di soli adattatori (LoRA / MIL) per addestrare modelli di qualità su hardware ospedaliero a basso costo.
+- Prototipo modulare e pacchetto di linee guida per collaborazioni multi-centriche *privacy-preserving*.
+
+## Impatto
+
+- Collaborazione scientifica tra ospedali (inclusi centri piccoli o periferici) su patologie rare e oncologia senza mai esportare dati dei pazienti.
+- Riduzione drastica di barriere legali (GDPR), costi di banda e dipendenza da infrastrutture cloud centralizzate.
+- Integrazione naturale con [Edge AI (1): Patologia & TITAN](edge_pathology.qmd), [Edge AI (2): Workstation Clinica](edge_med_fm.qmd) e [Health (2): AI Federata](health2.qmd).
+
+## Riferimenti e Materiali
+
+- @Ding2025TITAN — *foundation model* multimodale per la patologia computazionale (caso d’uso di riferimento per *embedding* locali + adattatori condivisi).
+- Vedi anche le proposte correlate [Health (2): AI Federata](health2.qmd), [Edge AI (1): Patologia & TITAN](edge_pathology.qmd) ed [Edge AI (2): Workstation Clinica](edge_med_fm.qmd).
+
+Per i dettagli bibliografici completi si veda la sezione [Bibliografia](references.qmd).

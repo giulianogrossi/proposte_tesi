@@ -1,4 +1,4 @@
-# rPPG e Segnali Vitali {.unnumbered}
+# rPPG (1): Trapianto Cutaneo {.unnumbered}
 
 ::: {.thesis-title}
 **[Titolo proposto:]{.thesis-kicker}** Monitoraggio Non Invasivo della Vitalità nel Trapianto Cutaneo tramite rPPG e Analisi Spettrale Explainable
@@ -86,8 +86,9 @@ Il progetto rappresenta un ponte tra ingegneria biomedica, computer vision e chi
 
 ## Riferimenti e Materiali
 
+- Framework open-source del laboratorio: [github.com/phuselab/pyVHR](https://github.com/phuselab/pyVHR).
 - @Boccignone2020Access — framework aperto per la valutazione di metodi rPPG.
 - @Boccignone2022PeerJ — libreria Python *pyVHR* per fotopletismografia remota.
 - @Boccignone2025BSPC — campionamento facciale e clustering PSD per il recupero del segnale pulsatile.
 
-Per i dettagli bibliografici completi si veda la sezione [Bibliografia](references.qmd).
+Vedi anche le proposte correlate [rPPG (2): Heatmap Perfusione](rppg_heatmap.qmd) e [rPPG (3): App iPhone Remota](rppg_iphone.qmd). Per i dettagli bibliografici completi si veda la sezione [Bibliografia](references.qmd).

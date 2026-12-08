@@ -1,0 +1,69 @@
+# rPPG (3): App iPhone Remota {.unnumbered}
+
+::: {.thesis-title}
+**[Titolo proposto:]{.thesis-kicker}** Applicazione iOS (iPhone) per Acquisizione Video Controllata, Monitoraggio Remoto della Perfusione Tissutale e Visualizzazione di Heatmap rPPG
+:::
+
+::: {.thesis-meta}
+| Tipologia | Ambito | Competenze chiave | Livello |
+| :--- | :--- | :--- | :--- |
+| [Sperimentale]{.tag .tag-sperimentale} | Mobile Health (iOS) · Telemedicina & rPPG | Swift / SwiftUI (iOS), Python (FastAPI), API REST | Laurea Magistrale |
+:::
+
+![Architettura per il telemonitoraggio su iPhone: acquisizione video controllata con blocco AE/AWB/AF, invio sicuro al backend remoto pyVHR (con opzione on-device) e consultazione clinica delle heatmap.](images/rppg_iphone.png){fig-alt="Diagramma architetturale dell'applicazione iPhone per monitoraggio remoto della perfusione: a sinistra un mockup di iPhone che mostra una heatmap su tessuto, la curva BVP e lo stato di blocco AE/AWB/AF; al centro il modulo iOS SwiftUI/AVFoundation (con ramo opzionale offline on-device via Accelerate/Metal/Core ML) collegato via canale sicuro HTTPS/TLS al backend remoto Python/FastAPI con pyVHR su GPU, che restituisce heatmap PNG/JSON, curve BVP/PSD e alimenta lo storico clinico." fig-align="center" width="96%"}
+
+## Contesto
+
+Trasferire le tecniche di mappatura della perfusione tissutale basate su **[pyVHR](https://github.com/phuselab/pyVHR)** fuori dal laboratorio — al letto del paziente in reparto o al domicilio durante il *follow-up* post-operatorio — richiede uno strumento portatile, guidato e affidabile. Lo smartphone (in particolare **iPhone**, grazie a sensori ottici omogenei e al controllo fine offerto da `AVFoundation`) è il candidato ideale per il telemonitoraggio *contactless*.
+
+Tuttavia, l’acquisizione rPPG da smartphone introduce sfide tecniche specifiche: gli automatismi fotografici (auto-esposizione, bilanciamento automatico del bianco, *autofocus* e *tone mapping*) e la compressione video aggressiva possono distruggere le deboli micro-variazioni cromatiche legate al polso ematico. È quindi necessaria un’app dedicata che controlli rigorosamente la camera, guidi l’utente e integri la pipeline di elaborazione remota (o ibrida *on-device*).
+
+## Obiettivi
+
+La tesi si affianca alla proposta [rPPG (2): Heatmap Perfusione](rppg_heatmap.qmd) (con possibilità di svolgimento indipendente oppure coordinato tra due studenti):
+
+- **Obiettivo base:** progettare e realizzare un **prototipo di app iPhone (Swift / SwiftUI)** per acquisire video RGB in condizioni controllate, selezionare la ROI del tessuto, inviare in modo sicuro l’acquisizione a un **backend remoto basato su `pyVHR`** e visualizzare la **heatmap di irrorazione/necrosi** sovrapposta all’immagine del tessuto.
+- **Estensioni opzionali:**
+  1. **Elaborazione *on-device* (offline):** porting su iPhone di un metodo rPPG leggero (`POS` o `CHROM`) tramite *Accelerate/vDSP*, *Metal* o *Core ML* per ottenere una prima stima di perfusione senza connessione.
+  2. **Studio dell’impatto della compressione video:** confronto quantitativo tra streaming/upload a diversi bitrate e codec (`H.264`, `HEVC`, frame raw/lossless su ROI ritagliata) sulla qualità della heatmap.
+  3. **Allineamento assistito e AR:** utilizzo di *Vision / ARKit* per guidare distanza e angolazione e mantenere allineata la heatmap tra acquisizioni successive (giorno 1 → giorno 14).
+
+## Attività
+
+1. **Modulo di acquisizione controllata su iOS (`AVFoundation`)**
+   - Blocco esplicito di esposizione (*AE*), bilanciamento del bianco (*AWB*) e fuoco (*AF*), frequenza di campionamento costante (30/60 fps) e configurazione di bitrate/codec.
+   - Interfaccia guidata in *SwiftUI*: riquadro di riferimento, controllo automatico di luminosità, riflessi speculari e stabilità della mano (accelerometro/giroscopio), selezione della ROI tissutale e della zona sana di controllo.
+
+2. **Backend remoto `pyVHR` e comunicazione sicura**
+   - Realizzazione di un servizio Python (es. *FastAPI* + coda asincrona / *WebSocket* di stato) che esegue `pyVHR` (CPU/GPU) e restituisce heatmap (PNG/mappa numerica JSON), indici di perfusione/qualità e tracce BVP/PSD per patch.
+   - Comunicazione cifrata **HTTPS/TLS**, autenticazione, pseudonimizzazione dei metadati e principi *privacy-by-design* (GDPR).
+
+3. **Visualizzazione interattiva e storico clinico**
+   - Overlay della heatmap sull’immagine/video del tessuto con cursore di opacità e legenda chiara (*irrorato / ipoperfuso / rischio necrosi*).
+   - Ispezione interattiva (*tap* su un punto della mappa per visualizzare la curva pulsatile e lo spettro PSD locale).
+   - Cronologia delle acquisizioni per paziente ed esportazione di un **report sintetico** (PDF/immagini) condivisibile con il medico.
+
+4. **Test sperimentali, usabilità e benchmark**
+   - Validazione tecnica *end-to-end* su acquisizioni reali con iPhone (cute sana, diverse luci, mano libera vs treppiede, test di compressione vascolare temporanea).
+   - Misura di latenza di upload ed elaborazione, dimensione dei file, consumo energetico e test di usabilità su utenti non esperti.
+
+## Risultati Attesi
+
+- Prototipo funzionante di app iPhone (*Swift/SwiftUI*) integrato con backend remoto `pyVHR`.
+- Valutazione quantitativa dei parametri di acquisizione iOS (blocco camera, codec/bitrate, illuminazione) per preservare il segnale rPPG.
+- Documentazione architetturale, specifiche API e reportistica pronta per una futura validazione clinica pilota.
+
+## Impatto
+
+- Telemonitoraggio domiciliare post-operatorio non invasivo di trapianti cutanei, lembi e ferite croniche.
+- Riduzione dei controlli ambulatoriali non necessari e segnalazione precoce al clinico di segni di sofferenza vascolare.
+- Prototipo concreto a forte valore applicativo e di trasferimento tecnologico (*digital health*).
+
+## Riferimenti e Materiali
+
+- Repository open-source del framework backend: [github.com/phuselab/pyVHR](https://github.com/phuselab/pyVHR).
+- @Boccignone2020Access — framework aperto per la valutazione di metodi rPPG.
+- @Boccignone2022PeerJ — *pyVHR*, architettura Python per fotopletismografia remota.
+- @Boccignone2025BSPC — campionamento a patch e clustering PSD.
+
+Per i dettagli bibliografici completi si veda la sezione [Bibliografia](references.qmd).

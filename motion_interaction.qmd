@@ -1,0 +1,71 @@
+# Moto 3D (1): Interazione 3D {.unnumbered}
+
+::: {.thesis-title}
+**[Titolo proposto:]{.thesis-kicker}** Modellazione e Predizione dell’Interazione 3D Bimanuale, Mano–Oggetto e Diadica con Rappresentazioni Geometriche Non Euclidee
+:::
+
+::: {.thesis-meta}
+| Tipologia | Ambito | Competenze chiave | Livello |
+| :--- | :--- | :--- | :--- |
+| [Integrata]{.tag .tag-integrata} | Interazione 3D · Geometria & Deep Learning | Python, PyTorch, geometria 3D / cinematica | Laurea Magistrale |
+:::
+
+![Schema concettuale per la predizione dell’interazione 3D multi-radice con relazioni iperboliche, motori rigidi in algebra geometrica proiettiva e vincoli di contatto con la scena.](images/motion_interaction.png){fig-alt="Diagramma concettuale della pipeline di interazione 3D: in ingresso sequenze multi-radice di agenti o mani 3D e geometria di scena/oggetti (piani, rette, pose); al centro due moduli per relazioni iperboliche cross-arto e motori rigidi PGA Cl+(3,0,1) con incidenze punto-piano; a seguire un decoder spettrale DCT con cinematica diretta esatta che produce traiettorie future 3D prive di drift osseo e coerenti con i contatti." fig-align="center" width="96%"}
+
+## Contesto
+
+La maggior parte dei modelli di predizione del moto articolato 3D tratta un singolo scheletro isolato in coordinate euclidee $\mathbb{R}^{3J}$, trascurando sia la rigidità anatomica delle ossa (*bone-length drift*) sia il contesto fisico dell’interazione. Negli scenari realistici — manipolazione bimanuale, interazione mano–oggetto, supporto su piani d’appoggio o interazione diadica tra due persone — più catene cinematiche indipendenti evolvono in modo fortemente accoppiato.
+
+Due strumenti geometrici offrono un *inductive bias* naturale per questo problema:
+
+- **embedding iperbolici** (su iperboloide o palla di Poincaré), che rappresentano alberi e foreste cinematiche multi-radice catturando la co-articolazione tra arti distinti e tra agenti diversi;
+- **Algebra Geometrica Proiettiva (PGA)** $\mathrm{Cl}^+(3,0,1)$, che unifica rotazioni e traslazioni rigide su $\mathrm{SE}(3)$ mediante motori e permette di esprimere in modo diretto punti, rette e piani di contatto con la scena e gli oggetti.
+
+## Obiettivi
+
+La proposta è strutturata in modo modulare, con un **obiettivo base accessibile** e possibili **estensioni avanzate**:
+
+- **Obiettivo base:** adattare e valutare una pipeline di predizione con **cinematica diretta (FK) esatta** (lunghezze ossee invarianti) su uno scenario di interazione multi-radice (manipolazione bimanuale oppure interazione diadica tra due persone), confrontandola con baseline euclidee.
+- **Estensioni opzionali:**
+  1. Integrare vincoli geometrici semplici di contatto con la scena (es. piano del tavolo / suolo, posa 3D o *bounding box* di oggetti manipolati) sfruttando distanze/incidenze in $\mathrm{SE}(3)$ o PGA.
+  2. Introdurre termini di penalizzazione o barriere per ridurre compenetrazioni mano–mano, mano–oggetto o tra due agenti.
+  3. Analizzare l’attenzione cross-arto / cross-agente per quantificare il grado di coordinazione durante l’interazione.
+
+## Attività
+
+1. **Familiarizzazione e setup sperimentale**
+   - Studio della rappresentazione cinematica multi-radice e del codice base sviluppato in laboratorio.
+   - Selezione di uno scenario focale tra: manipolazione bimanuale (*AssemblyHands*, *H2O*) o interazione diadica (*NTU-RGB+D 50J*).
+
+2. **Baseline e modello geometrico**
+   - Implementazione/esecuzione di baseline euclidee (coordinate 3D non vincolate) e confronto con un modello FK a lunghezza ossea invariante.
+   - Valutazione quantitativa di accuratezza globale e relativa tra le due radici (es. distanza relativa tra polsi o tra bacini).
+
+3. **Modellazione dell’interazione e dei contatti**
+   - Aggiunta di informazioni geometriche sull’oggetto/scena (piani d’appoggio, centroidi o pose 3D di oggetti) nel condizionamento del modello.
+   - Definizione di una *loss* leggera di contatto / anti-compenetrazione (o incidenza punto–piano in PGA).
+
+4. **Valutazione quantitativa e qualitativa**
+   - Metriche: ADE/FDE deterministico e *Best-of-K*, *bone-length drift*, errore di posizione relativa, tasso di penetrazione / errore di contatto.
+   - Visualizzazioni 3D qualitative di casi di successo e di fallimento.
+
+## Risultati Attesi
+
+- Confronto chiaro e riproducibile tra approcci euclidei e geometrici in scenari di interazione 3D.
+- Riduzione del *drift* anatomico (prossimo a zero con FK esatta) e maggiore coerenza spaziale nei contatti mano–mano, mano–oggetto o inter-persona.
+- Codice modulare e visualizzazioni 3D utili per l’estensione a scenari reali (AR/VR o robotica).
+
+## Impatto
+
+- Collaborazione uomo–robot (*handover*, assemblaggio condiviso, anticipazione del *grasp*).
+- Realtà aumentata/virtuale e interazione naturale bimanuale con oggetti 3D.
+- Analisi del comportamento sociale e dell’interazione interpersonale.
+
+## Riferimenti e Materiali
+
+- @Agnelli2026PRL — decomposizione frequenziale slow–fast per il forecasting della mano 3D.
+- @Agnelli2026FiHaRD — diffusione residua anisotropa in dominio spaziale e frequenziale.
+- Suite pubblica di benchmark: [structured-priors-3d-hand-motion-forecasting](https://github.com/FrancescoAgnelli3/structured-priors-3d-hand-motion-forecasting).
+- Codice prototipale e note metodologiche interne sui modelli in algebra geometrica e varietà prodotto saranno forniti dal **PHuSe Lab** all’avvio della tesi.
+
+Per i dettagli bibliografici completi si veda la sezione [Bibliografia](references.qmd).
