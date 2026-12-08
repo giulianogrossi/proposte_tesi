@@ -11,8 +11,9 @@ docs/
 .quarto/
 .qmd_cache/
 _cache/
+**/*.quarto_ipynb
 
-# Knitr / R Markdown cache
+# Knitr / R Markdown / standalone render assets
 *_files/
 
 # LaTeX intermediate files
@@ -27,9 +28,11 @@ _cache/
 # PDF build artifacts
 *.nav
 *.snm
-# vscode
+
+# Local editor, OS & notes
 /.vscode
+.DS_Store
+**/.DS_Store
+.man
 
 /.quarto/
-**/*.quarto_ipynb
-.man

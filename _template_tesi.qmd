@@ -1,0 +1,48 @@
+# Nome Breve Proposta {.unnumbered}
+
+::: {.thesis-title}
+**[Titolo proposto:]{.thesis-kicker}** Titolo completo della tesi proposta
+:::
+
+::: {.thesis-meta}
+| Tipologia | Ambito | Competenze chiave | Livello |
+| :--- | :--- | :--- | :--- |
+| [Integrata]{.tag .tag-integrata} | Area tematica | Python, PyTorch, ... | Laurea Magistrale |
+:::
+
+<!-- Classi badge disponibili: .tag-teorica | .tag-sperimentale | .tag-integrata -->
+
+![Didascalia sintetica della figura.](images/nome_immagine.png){fig-alt="Descrizione testuale accessibile dell'immagine." fig-align="center" width="70%"}
+
+## Contesto
+
+Breve introduzione al problema, motivazione scientifica/clinica e limiti dello stato dell’arte.
+
+## Obiettivi
+
+Progettare e validare un sistema/modello in grado di:
+
+1. Obiettivo 1.
+2. Obiettivo 2.
+3. Obiettivo 3.
+
+## Attività
+
+1. **Fase 1** — descrizione sintetica.
+2. **Fase 2** — descrizione sintetica.
+3. **Fase 3** — descrizione sintetica.
+
+## Risultati Attesi
+
+- Risultato 1.
+- Risultato 2.
+
+## Impatto
+
+Ricadute scientifiche, cliniche o tecnologiche previste.
+
+## Riferimenti e Materiali
+
+- Eventuali citazioni BibTeX da `references.bib` (es. `@ChiaveCitazione`) o link a file in `papers/`.
+
+Per i dettagli bibliografici completi si veda la sezione [Bibliografia](references.qmd).

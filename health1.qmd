@@ -1,32 +1,40 @@
-# Health (1) {.unnumbered}
+# Health (1): Digital Twin {.unnumbered}
 
-## _Titolo_: Architettura Multi-Agent per Patient Digital Twin: Progettazione e Validazione di un Orchestratore Clinico Explainable
+::: {.thesis-title}
+**[Titolo proposto:]{.thesis-kicker}** Architettura Multi-Agent per Patient Digital Twin: Progettazione e Validazione di un Orchestratore Clinico Explainable
+:::
 
-![](images/health.png)
+::: {.thesis-meta}
+| Tipologia | Ambito | Competenze chiave | Livello |
+| :--- | :--- | :--- | :--- |
+| [Sperimentale]{.tag .tag-sperimentale} | Digital Health · Sistemi Multi-Agent | Python, LLM / Multi-Agent AI, Explainable AI (XAI) | Laurea Magistrale |
+:::
+
+![Schema concettuale dell’ecosistema multi-agent con Patient Digital Twin, orchestratore multimodale e servizi AI clinici.](images/health.png){fig-alt="Diagramma architetturale dell'ecosistema AI-HealthGuard: a sinistra il blocco Digital Twin Agents con agenti paziente dotati di LLM e storia clinica collegati via rete 5G ai blocchi Datacenter-based AI model (con Multimodal Agent Orchestrator, Med MLLM, Clinical tasks e generatore multimodale) e AI Data Storage." fig-align="center" width="90%"}
 
 ## Contesto
 
-Il progetto AI-HealthGuard propone un ecosistema multi-agent basato su Patient Digital Twins (PDT), in cui agenti intelligenti coordinano modelli multimodali per supportare diagnosi, simulazione terapeutica e monitoraggio continuo.
+Il progetto **AI-HealthGuard** propone un ecosistema multi-agent basato su *Patient Digital Twins* (PDT), in cui agenti intelligenti coordinano modelli multimodali per supportare diagnosi, simulazione terapeutica e monitoraggio continuo.
 
-In questo paradigma, il Patient Digital Twin Agent mantiene la rappresentazione dinamica del paziente e orchestra servizi AI esterni (Med-MLLM, modelli imaging, omics, segnali fisiologici).
+In questo paradigma, il *Patient Digital Twin Agent* mantiene la rappresentazione dinamica del paziente e orchestra servizi AI esterni (Med-MLLM, modelli di imaging, dati omics, segnali fisiologici).
 
-## Obiettivo
+## Obiettivi
 
 Progettare e implementare un **prototipo di Orchestrator Agent** capace di:
 
 - decomporre task clinici complessi in sotto-task multimodali;
 - interrogare modelli specialistici;
-- integrare risultati in modo coerente e interpretabile;
-- fornire spiegazioni causali e feature-based.
+- integrare i risultati in modo coerente e interpretabile;
+- fornire spiegazioni causali e *feature-based*.
 
 ## Attività
 
-1. Modellazione architetturale dell’agente PDT.
-2. Implementazione pipeline multi-agent (simulata o su dataset reale).
-3. Integrazione di moduli di Explainable AI (XAI):
-   - feature attribution (es. SHAP-like),
+1. **Modellazione architetturale** dell’agente PDT e dei flussi di orchestrazione.
+2. **Implementazione della pipeline multi-agent** (simulata o su dataset reale).
+3. **Integrazione di moduli di Explainable AI (XAI):**
+   - *feature attribution* (es. SHAP-like);
    - query controfattuali.
-4. Valutazione su caso studio (es. oncologia o neurodegenerazione).
+4. **Valutazione su caso studio** (es. oncologia o neurodegenerazione).
 
 ## Risultati Attesi
 
@@ -36,4 +44,4 @@ Progettare e implementare un **prototipo di Orchestrator Agent** capace di:
 
 ## Impatto
 
-Contributo alla formalizzazione di architetture Patient Digital Twin explainable e clinician-in-the-loop.
+Contributo alla formalizzazione di architetture *Patient Digital Twin* explainable e *clinician-in-the-loop*.

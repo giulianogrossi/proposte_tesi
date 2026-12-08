@@ -1,68 +1,76 @@
-# RPPG e segnali vitali {.unnumbered}
+# rPPG e Segnali Vitali {.unnumbered}
 
-## _Titolo_: Monitoraggio Non Invasivo della Vitalità nel Trapianto Cutaneo tramite rPPG e Analisi Spettrale Explainable
+::: {.thesis-title}
+**[Titolo proposto:]{.thesis-kicker}** Monitoraggio Non Invasivo della Vitalità nel Trapianto Cutaneo tramite rPPG e Analisi Spettrale Explainable
+:::
 
-![](images/rppg.png){fig-align="center" width="60%"}
+::: {.thesis-meta}
+| Tipologia | Ambito | Competenze chiave | Livello |
+| :--- | :--- | :--- | :--- |
+| [Sperimentale]{.tag .tag-sperimentale} | Computer Vision e Segnali Biomedici | Python, elaborazione video/segnali, analisi spettrale, clustering | Laurea Magistrale |
+:::
+
+![Principio della fotopletismografia remota (rPPG): dalla luce riflessa dai tessuti cutanei alle tracce RGB fino alla stima spettrale del segnale pulsatile.](images/rppg.png){fig-alt="Schema del funzionamento rPPG: la luce ambientale colpisce la pelle con riflessione speculare e diffusa legata ai vasi sanguigni; una videocamera acquisisce tracce RGB che, elaborate tramite un metodo rPPG, consentono di stimare l'energia spettrale del polso cardiaco (BPM)." fig-align="center" width="70%"}
 
 ## Contesto
 
-Nel contesto della chirurgia plastica e ricostruttiva (es. Humanitas), il monitoraggio precoce della vitalità del trapianto cutaneo è fondamentale per prevenire complicanze quali ischemia, congestione venosa e necrosi del graft.
+Nel contesto della chirurgia plastica e ricostruttiva (es. Humanitas), il monitoraggio precoce della vitalità del trapianto cutaneo è fondamentale per prevenire complicanze quali ischemia, congestione venosa e necrosi del *graft*.
 
 La valutazione clinica attuale si basa principalmente su:
 
-- osservazione visiva (colore, turgore),
-- temperatura locale,
-- test capillari,
+- osservazione visiva (colore, turgore);
+- temperatura locale;
+- test capillari;
 - eventuali tecniche Doppler.
 
 Tali metodi presentano limiti di soggettività e non sempre consentono un’identificazione precoce del deterioramento della perfusione.
 
-La **remote photoplethysmography (rPPG)** permette di stimare in modo *contactless* le variazioni del volume ematico attraverso l’analisi delle variazioni cromatiche cutanee nel dominio RGB. Recenti studi dimostrano che l’analisi spettrale (PSD) e la selezione adattiva di patch migliorano significativamente la robustezza del segnale pulsatile, anche in presenza di rumore e movimenti  <
+La **remote photoplethysmography (rPPG)** permette di stimare in modo *contactless* le variazioni del volume ematico attraverso l’analisi delle variazioni cromatiche cutanee nel dominio RGB. Recenti studi dimostrano che l’analisi spettrale (PSD) e la selezione adattiva di patch migliorano significativamente la robustezza del segnale pulsatile, anche in presenza di rumore e movimenti [@Boccignone2025BSPC].
 
-Applicare tali tecniche al trapianto cutaneo consente di stimare un indice quantitativo di perfusione microvascolare del graft.
+Applicare tali tecniche al trapianto cutaneo consente di stimare un indice quantitativo di perfusione microvascolare del *graft*.
 
-## Obiettivo
+## Obiettivi
 
 Progettare e validare un sistema rPPG non invasivo per:
 
 1. Stimare la perfusione ematica del trapianto cutaneo.
 2. Identificare precocemente condizioni di ipoperfusione o ischemia.
-3. Definire un indice quantitativo di vitalità del graft basato su analisi spettrale e coerenza inter-patch.
+3. Definire un indice quantitativo di vitalità del *graft* basato su analisi spettrale e coerenza inter-patch.
 4. Integrare un modello explainable per supportare la decisione clinica.
 
 ## Attività
 
 1. **Acquisizione dati clinici**
-   - Video RGB ad alta risoluzione del graft.
+   - Video RGB ad alta risoluzione del *graft*.
    - ROI: area trapiantata + area cutanea sana di controllo.
-   - Raccolta ground truth (valutazione clinica, Doppler).
+   - Raccolta *ground truth* (valutazione clinica, Doppler).
 
 2. **Estrazione del segnale rPPG**
-   - Segmentazione in patch multiple sull’area del graft.
+   - Segmentazione in patch multiple sull’area del *graft*.
    - Media spaziale dei segnali RGB.
-   - Normalizzazione temporale e filtraggio banda cardiaca ($0.65–4$ Hz).
+   - Normalizzazione temporale e filtraggio nella banda cardiaca (0.65–4 Hz).
 
 3. **Analisi spettrale**
    - Calcolo PSD tramite metodo di Welch.
    - Identificazione del picco pulsatile.
-   - Stima ampiezza e coerenza spettrale.
+   - Stima di ampiezza e coerenza spettrale.
 
 4. **Clustering e selezione adattiva**
-   - Separazione patch coerenti/incoerenti tramite clustering PSD.
-   - Identificazione del cluster “buona perfusione”.
+   - Separazione di patch coerenti e incoerenti tramite clustering PSD.
+   - Identificazione del cluster a “buona perfusione”.
 
 5. **Validazione clinica**
-   - Analisi sensibilità/specificità.
+   - Analisi di sensibilità e specificità.
    - Curve ROC.
-   - Confronto con outcome clinici reali.
+   - Confronto con *outcome* clinici reali.
 
 ## Risultati Attesi
 
-- Prototipo software per monitoraggio bedside del graft.
+- Prototipo software per monitoraggio *bedside* del *graft*.
 - Dimostrazione della correlazione tra indice rPPG e vitalità clinica.
-- Identificazione precoce di graft failure.
+- Identificazione precoce di *graft failure*.
 - Riduzione della soggettività nella valutazione post-operatoria.
-- Modello interpretabile e explainable per uso clinico.
+- Modello interpretabile ed explainable per uso clinico.
 
 ## Impatto
 
@@ -70,20 +78,16 @@ Progettare e validare un sistema rPPG non invasivo per:
 - Riduzione di reinterventi tardivi.
 - Introduzione di monitoraggio continuo non invasivo.
 - Potenziale estensione a:
-  - lembi microchirurgici,
-  - trapianti complessi,
+  - lembi microchirurgici;
+  - trapianti complessi;
   - telemonitoraggio domiciliare.
 
 Il progetto rappresenta un ponte tra ingegneria biomedica, computer vision e chirurgia ricostruttiva, con applicazione diretta in contesto ospedaliero ad alta specializzazione.
 
+## Riferimenti e Materiali
 
-### Papers: 
-- @Boccignone2020Access
-- @Boccignone2022PeerJ
-- @Boccignone2025BSPC 
+- @Boccignone2020Access — framework aperto per la valutazione di metodi rPPG.
+- @Boccignone2022PeerJ — libreria Python *pyVHR* per fotopletismografia remota.
+- @Boccignone2025BSPC — campionamento facciale e clustering PSD per il recupero del segnale pulsatile.
 
-
-## References
-
-::: {#refs}
-:::
+Per i dettagli bibliografici completi si veda la sezione [Bibliografia](references.qmd).

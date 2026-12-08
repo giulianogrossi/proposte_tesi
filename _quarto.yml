@@ -1,10 +1,28 @@
 project:
   type: book
 
+lang: it
+language:
+  title-block-author-single: "Autore"
+  title-block-published: "Aggiornato al"
+  search-text-placeholder: "Cerca..."
+  repo-action-links-source: "Repository GitHub"
+
 book:
-  title: "Proposte tesi (LM)"
-  author: "G. Grossi"
-  date: "13/02/2026"
+  title: "Proposte di Tesi (LM)"
+  subtitle: "Health, AI e Multimedia Analysis · PHuSe Lab"
+  author: "Giuliano Grossi"
+  date: last-modified
+  date-format: "D MMMM YYYY"
+  output-file: "proposte_tesi_LM"
+  repo-url: https://github.com/giulianogrossi/proposte_tesi
+  downloads: [pdf]
+  sidebar:
+    style: docked
+    search: true
+  page-footer:
+    left: "Prof. Giuliano Grossi · Dipartimento di Informatica, UniMI"
+    right: "[grossi@di.unimi.it](mailto:grossi@di.unimi.it) · [PHuSe Lab](https://phuselab.di.unimi.it/)"
   chapters:
     - index.qmd
     - landmarks.qmd
@@ -14,13 +32,42 @@ book:
     - hands1.qmd
     - hands2.qmd
     - deep_clustering.qmd
+    - references.qmd
+
+bibliography: references.bib
+link-citations: true
 
 format:
   html:
     theme:
       - brand
+    css: styles.css
+    toc: true
+    toc-depth: 3
+    toc-title: "In questa pagina"
+    number-sections: false
+    smooth-scroll: true
+    link-external-newwindow: true
+    fig-align: center
+    citations-hover: true
   pdf:
     documentclass: scrreprt
-
-bibliography: references.bib
-
+    pdf-engine: xelatex
+    papersize: a4
+    geometry:
+      - top=2.3cm
+      - bottom=2.3cm
+      - left=2.2cm
+      - right=2.2cm
+    number-sections: false
+    colorlinks: true
+    linkcolor: "NavyBlue"
+    urlcolor: "NavyBlue"
+    citecolor: "NavyBlue"
+    fig-pos: "htbp"
+    include-in-header:
+      text: |
+        \usepackage[dvipsnames]{xcolor}
+        \definecolor{NavyBlue}{HTML}{1E40AF}
+        \definecolor{BrandNavy}{HTML}{1E3A5F}
+        \addtokomafont{disposition}{\color{BrandNavy}}

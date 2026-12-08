@@ -1,0 +1,459 @@
+/* Custom academic theme aligned with Prof. Giuliano Grossi's homepage */
+
+:root {
+  --gg-bg: #ffffff;
+  --gg-surface: #f8fafc;
+  --gg-surface-alt: #f1f5f9;
+  --gg-text: #18181b;
+  --gg-text-secondary: #4b5563;
+  --gg-muted: #6b7280;
+  --gg-border: #e5e7eb;
+  --gg-border-strong: #cbd5e1;
+  --gg-accent: #1e40af;
+  --gg-accent-hover: #1e3a8a;
+  --gg-navy: #1e3a5f;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 0.98rem;
+  line-height: 1.68;
+  color: var(--gg-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Headings */
+h1, .h1, h2, .h2, h3, .h3, h4, .h4 {
+  color: var(--gg-navy);
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+
+#title-block-header .title {
+  color: var(--gg-navy);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+#title-block-header .subtitle {
+  color: var(--gg-text-secondary);
+  font-size: 1.05rem;
+  font-weight: 400;
+  margin-top: 0.3rem;
+}
+
+#title-block-header .quarto-title-meta {
+  margin-top: 0.9rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--gg-border);
+}
+
+#title-block-header .quarto-title-meta-heading {
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  color: var(--gg-muted);
+}
+
+main.content h2 {
+  font-size: 1.32rem;
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--gg-border);
+}
+
+main.content h3 {
+  font-size: 1.06rem;
+  color: var(--gg-text);
+  margin-top: 1.35rem;
+  margin-bottom: 0.45rem;
+}
+
+main.content a {
+  color: var(--gg-accent);
+  text-decoration: none;
+  text-underline-offset: 2px;
+}
+
+main.content a:hover {
+  color: var(--gg-accent-hover);
+  text-decoration: underline;
+}
+
+main.content hr {
+  border-color: var(--gg-border);
+  opacity: 1;
+  margin: 1.8rem 0;
+}
+
+/* Sidebar */
+.sidebar.sidebar-navigation {
+  background-color: var(--gg-surface);
+  border-right: 1px solid var(--gg-border);
+}
+
+.sidebar-title {
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--gg-navy);
+  letter-spacing: -0.015em;
+}
+
+.sidebar-title a {
+  color: var(--gg-navy);
+}
+
+div.sidebar-item-container .sidebar-item-text {
+  padding: 0.34rem 0.65rem;
+  border-radius: 6px;
+  font-size: 0.91rem;
+  color: var(--gg-text-secondary);
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+div.sidebar-item-container .sidebar-item-text:hover {
+  background-color: rgba(30, 64, 175, 0.06);
+  color: var(--gg-navy);
+}
+
+div.sidebar-item-container .active,
+div.sidebar-item-container .sidebar-item-text.active {
+  background-color: rgba(30, 64, 175, 0.09);
+  color: var(--gg-accent);
+  font-weight: 600;
+  border-left: 3px solid var(--gg-accent);
+  border-top-left-radius: 2px;
+  border-bottom-left-radius: 2px;
+}
+
+/* Right table of contents */
+#TOC {
+  font-size: 0.86rem;
+}
+
+#TOC #toc-title {
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--gg-muted);
+}
+
+.sidebar nav[role="doc-toc"] ul > li > a.active {
+  border-left-color: var(--gg-accent);
+  color: var(--gg-accent) !important;
+  font-weight: 600;
+}
+
+/* Thesis title lead card */
+.thesis-title {
+  background: var(--gg-surface);
+  border: 1px solid var(--gg-border);
+  border-left: 4px solid var(--gg-navy);
+  border-radius: 0 8px 8px 0;
+  padding: 1rem 1.25rem;
+  margin: 0.75rem 0 1rem;
+}
+
+.thesis-title p {
+  margin: 0;
+  font-size: 1.12rem;
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--gg-text);
+}
+
+.thesis-title .thesis-kicker {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--gg-navy);
+  margin-bottom: 0.25rem;
+}
+
+/* Thesis compact metadata strip (Markdown table under the hood for clean PDF fallback) */
+.thesis-meta {
+  margin: 0 0 1.5rem;
+  overflow-x: auto;
+}
+
+.thesis-meta table {
+  width: 100%;
+  margin: 0;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid var(--gg-border);
+  border-radius: 8px;
+  overflow: hidden;
+  font-size: 0.87rem;
+  background: var(--gg-bg);
+}
+
+.thesis-meta thead th {
+  background: var(--gg-surface);
+  color: var(--gg-muted);
+  font-size: 0.71rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 0.48rem 0.85rem;
+  border-bottom: 1px solid var(--gg-border);
+  border-right: 1px solid var(--gg-border);
+}
+
+.thesis-meta thead th:last-child,
+.thesis-meta tbody td:last-child {
+  border-right: none;
+}
+
+.thesis-meta tbody td {
+  padding: 0.58rem 0.85rem;
+  color: var(--gg-text);
+  vertical-align: top;
+  border-bottom: none;
+  border-right: 1px solid var(--gg-border);
+}
+
+/* Homepage catalog table */
+.catalog-table {
+  margin: 1rem 0 1.6rem;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.catalog-table table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  border: 1px solid var(--gg-border);
+  border-radius: 8px;
+  overflow: hidden;
+  word-break: normal;
+  overflow-wrap: break-word;
+}
+
+.catalog-table thead th {
+  background: var(--gg-surface);
+  color: var(--gg-navy);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 0.65rem 0.85rem;
+  border-bottom: 1px solid var(--gg-border-strong);
+}
+
+.catalog-table tbody td {
+  padding: 0.68rem 0.85rem;
+  border-bottom: 1px solid var(--gg-border);
+  vertical-align: middle;
+}
+
+.catalog-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.catalog-table tbody tr:hover {
+  background-color: var(--gg-surface);
+}
+
+/* Subtle type pills (degrade to plain text in PDF) */
+.tag {
+  display: inline-block;
+  font-size: 0.76rem;
+  font-weight: 600;
+  line-height: 1.25;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.tag-teorica {
+  background: #eff6ff;
+  color: #1e40af;
+  border: 1px solid #bfdbfe;
+}
+
+.tag-sperimentale {
+  background: #ecfdf5;
+  color: #065f46;
+  border: 1px solid #a7f3d0;
+}
+
+.tag-integrata {
+  background: #f1f5f9;
+  color: #1e3a5f;
+  border: 1px solid #cbd5e1;
+}
+
+/* Two-column intro cards on desktop */
+.track-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.1rem;
+  margin: 1rem 0 1.4rem;
+}
+
+.track-card {
+  background: var(--gg-surface);
+  border: 1px solid var(--gg-border);
+  border-radius: 8px;
+  padding: 1.05rem 1.2rem;
+}
+
+.track-card h3 {
+  margin-top: 0 !important;
+  color: var(--gg-navy);
+  font-size: 1.05rem;
+}
+
+.track-card p:last-child,
+.track-card ul:last-child {
+  margin-bottom: 0;
+}
+
+/* Figures */
+.quarto-figure {
+  margin: 1.5rem auto;
+}
+
+.quarto-figure figure {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0;
+}
+
+.quarto-figure img,
+main.content img.figure-img {
+  border: 1px solid var(--gg-border);
+  border-radius: 8px;
+  padding: 0.55rem;
+  background: var(--gg-bg);
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+}
+
+figcaption,
+.figure-caption {
+  margin-top: 0.55rem;
+  font-size: 0.85rem;
+  color: var(--gg-muted);
+  text-align: center;
+  max-width: 90%;
+}
+
+/* Contact callout refinement */
+.callout.callout-style-default.callout-note {
+  border-left-color: var(--gg-navy);
+  background: var(--gg-surface);
+}
+
+.callout.callout-style-default.callout-note .callout-header {
+  background: var(--gg-surface-alt);
+  color: var(--gg-navy);
+}
+
+/* Bibliography spacing */
+#refs .csl-entry {
+  margin-bottom: 0.75rem;
+  line-height: 1.55;
+  font-size: 0.94rem;
+}
+
+/* Pagination & Footer */
+.nav-page a {
+  color: var(--gg-navy);
+  font-weight: 500;
+}
+
+.nav-page a:hover {
+  color: var(--gg-accent);
+}
+
+footer.footer {
+  border-top: 1px solid var(--gg-border);
+  color: var(--gg-muted);
+  font-size: 0.82rem;
+  margin-top: 2rem;
+}
+
+footer.footer a {
+  color: var(--gg-text-secondary);
+}
+
+footer.footer a:hover {
+  color: var(--gg-accent);
+}
+
+/* Subtle polish on lists */
+main.content ul li,
+main.content ol li {
+  margin-bottom: 0.25rem;
+}
+
+main.content ol > li > strong:first-child {
+  color: var(--gg-navy);
+}
+
+/* Mobile responsiveness for metadata strip and catalog table */
+@media (max-width: 640px) {
+  .catalog-table table {
+    min-width: 560px;
+    font-size: 0.85rem;
+  }
+
+  .catalog-table tbody td:first-child {
+    white-space: nowrap;
+  }
+
+  .thesis-meta table,
+  .thesis-meta tbody {
+    display: block;
+    width: 100%;
+  }
+
+  .thesis-meta thead {
+    display: none;
+  }
+
+  .thesis-meta tbody tr {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .thesis-meta tbody td {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.25rem;
+    padding: 0.65rem 0.75rem;
+    border-right: 1px solid var(--gg-border);
+    border-bottom: 1px solid var(--gg-border);
+    font-size: 0.84rem;
+    word-break: normal;
+    overflow-wrap: break-word;
+  }
+
+  .thesis-meta tbody td:nth-child(2n) {
+    border-right: none;
+  }
+
+  .thesis-meta tbody td:nth-child(n+3) {
+    border-bottom: none;
+  }
+
+  .thesis-meta tbody td::before {
+    font-size: 0.68rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--gg-muted);
+  }
+
+  .thesis-meta tbody td:nth-child(1)::before { content: "Tipologia"; }
+  .thesis-meta tbody td:nth-child(2)::before { content: "Ambito"; }
+  .thesis-meta tbody td:nth-child(3)::before { content: "Competenze chiave"; }
+  .thesis-meta tbody td:nth-child(4)::before { content: "Livello"; }
+}

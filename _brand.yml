@@ -1,0 +1,17 @@
+meta:
+  name: "Proposte di Tesi (LM)"
+  link: "https://giulianogrossi.github.io/proposte_tesi/"
+
+color:
+  palette:
+    navy: "#1e3a5f"
+    blue: "#1e40af"
+    slate: "#4b5563"
+    ink: "#18181b"
+    surface: "#f8fafc"
+    white: "#ffffff"
+  foreground: ink
+  background: white
+  primary: navy
+  secondary: slate
+  link: blue

@@ -1,42 +1,51 @@
-# Heatlh (2) {.unnumbered}
+# Health (2): AI Federata {.unnumbered}
 
-## _Titolo_: Infrastruttura Federata e Privacy-Preserving per l’Addestramento di Modelli AI in Sanità: Progettazione e Valutazione di un Framework Edge–Cloud–Blockchain
+::: {.thesis-title}
+**[Titolo proposto:]{.thesis-kicker}** Infrastruttura Federata e Privacy-Preserving per l’Addestramento di Modelli AI in Sanità: Progettazione e Valutazione di un Framework Edge–Cloud–Blockchain
+:::
 
-![](images/health.png)
+::: {.thesis-meta}
+| Tipologia | Ambito | Competenze chiave | Livello |
+| :--- | :--- | :--- | :--- |
+| [Sperimentale]{.tag .tag-sperimentale} | Digital Health · Privacy & Sicurezza | Python, Federated Learning, Differential Privacy, Blockchain | Laurea Magistrale |
+:::
+
+![Architettura di riferimento AI-HealthGuard tra layer locale (agenti paziente) e infrastruttura datacenter.](images/health.png){fig-alt="Diagramma architetturale dell'ecosistema AI-HealthGuard: a sinistra il blocco Digital Twin Agents con agenti paziente locali collegati via rete 5G ai blocchi Datacenter-based AI model e AI Data Storage." fig-align="center" width="90%"}
 
 ## Contesto
 
-AI-HealthGuard prevede un’infrastruttura federata europea in cui i dati sanitari rimangono localmente (Edge Layer), mentre solo aggiornamenti di modello vengono aggregati nel Cloud, con tracciabilità garantita da blockchain permissioned.
+**AI-HealthGuard** prevede un’infrastruttura federata europea in cui i dati sanitari rimangono localmente (*Edge Layer*), mentre nel Cloud vengono aggregati esclusivamente gli aggiornamenti di modello, con tracciabilità garantita da blockchain *permissioned*.
 
 L’obiettivo è garantire:
-- sovranità del dato,
-- compliance GDPR,
+
+- sovranità del dato;
+- compliance GDPR;
 - auditabilità e trasparenza.
 
-## Obiettivo
+## Obiettivi
 
 Progettare e valutare un **framework federato privacy-preserving** che integri:
 
-- Federated Learning;
-- tecniche di Differential Privacy;
-- registrazione e audit tramite blockchain permissioned.
+- *Federated Learning*;
+- tecniche di *Differential Privacy*;
+- registrazione e audit tramite blockchain *permissioned*.
 
 ## Attività
 
-1. Implementazione prototipale di pipeline federata (simulazione multi-nodo).
-2. Applicazione di meccanismi di privacy (rumore DP su gradienti).
-3. Simulazione di smart contract per logging e controllo accessi.
-4. Analisi di:
-   - performance del modello globale,
-   - trade-off privacy-accuratezza,
+1. **Pipeline federata:** implementazione prototipale con simulazione multi-nodo.
+2. **Meccanismi di privacy:** applicazione di rumore *Differential Privacy* sui gradienti.
+3. **Audit e governance:** simulazione di *smart contract* per logging e controllo degli accessi.
+4. **Analisi sperimentale:**
+   - performance del modello globale;
+   - trade-off privacy–accuratezza;
    - costi computazionali.
 
 ## Risultati Attesi
 
 - Framework dimostrativo edge–cloud.
-- Valutazione quantitativa di robustezza e compliance-by-design.
-- Linee guida per implementazione su scala europea.
+- Valutazione quantitativa di robustezza e *compliance-by-design*.
+- Linee guida per l’implementazione su scala europea.
 
 ## Impatto
 
-Contributo alla definizione di infrastrutture AI sanitarie sovrane, interoperabili e regolamentazione-ready.
+Contributo alla definizione di infrastrutture AI sanitarie sovrane, interoperabili e *regulation-ready*.

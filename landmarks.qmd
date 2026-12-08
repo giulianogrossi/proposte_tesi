@@ -1,10 +1,18 @@
-# Landmarks 3D {.unnumbered}
+# Landmark 3D {.unnumbered}
 
-## _Titolo:_ Analisi Automatizzata di Landmark 3D per il Riconoscimento Anatomico e il Supporto alle Decisioni Cliniche
+::: {.thesis-title}
+**[Titolo proposto:]{.thesis-kicker}** Analisi Automatizzata di Landmark 3D per il Riconoscimento Anatomico e il Supporto alle Decisioni Cliniche
+:::
 
-![](images/face3D.jpeg){fig-align="center" width="50%"}
+::: {.thesis-meta}
+| Tipologia | Ambito | Competenze chiave | Livello |
+| :--- | :--- | :--- | :--- |
+| [Integrata]{.tag .tag-integrata} | Imaging 3D e Morfometria Clinica | Python, Deep Learning 3D (CNN / Point Clouds) | Laurea Magistrale |
+:::
 
-## Contesto e Motivazione
+![Superficie facciale 3D con landmark anatomici annotati in rosso nello spazio cartesiano.](images/face3D.jpeg){fig-alt="Mesh 3D di un volto umano visualizzata in uno spazio di coordinate X, Y, Z con una griglia densa di landmark anatomici rossi distribuiti su occhi, naso, bocca e contorno facciale." fig-align="center" width="50%"}
+
+## Contesto
 
 L’analisi dei *landmark* anatomici tridimensionali rappresenta uno strumento fondamentale per la descrizione quantitativa della morfologia umana a partire da dati di imaging 3D (TC, CBCT, scansioni ottiche, nuvole di punti).
 
@@ -17,7 +25,7 @@ L’identificazione automatica di punti anatomici di riferimento consente di:
 
 Tuttavia, la variabilità anatomica e la complessità dei dati tridimensionali rendono ancora sfidante una localizzazione robusta e generalizzabile.
 
-## Obiettivi della Tesi
+## Obiettivi
 
 L’obiettivo principale è progettare, implementare e validare un sistema automatico per la localizzazione di landmark 3D con applicazione in ambito clinico.
 
@@ -33,41 +41,39 @@ Obiettivi specifici:
 Le principali metodologie includono:
 
 - Convolutional Neural Networks 3D per dati volumetrici;
-- Architetture per *point clouds* (es. PointNet e varianti);
-- Modelli statistici di forma;
-- Approcci multi-scala basati su regressione diretta delle coordinate.
+- architetture per *point clouds* (es. PointNet e varianti);
+- modelli statistici di forma;
+- approcci multi-scala basati su regressione diretta delle coordinate.
 
 Le ricerche recenti mostrano risultati promettenti, ma persistono criticità in termini di robustezza, interpretabilità e trasferibilità clinica.
 
-## Metodologia
+## Attività
 
 ### 1. Dataset e Preprocessing
 
-- Raccolta e selezione di dataset 3D
-- Normalizzazione spaziale
-- Segmentazione delle strutture di interesse
-- Suddivisione in training/validation/test
+- Raccolta e selezione di dataset 3D.
+- Normalizzazione spaziale.
+- Segmentazione delle strutture di interesse.
+- Suddivisione in training, validation e test.
 
 ### 2. Sviluppo del Modello
 
-- Progettazione di architettura 3D (CNN o modello per nuvole di punti)
-- Addestramento supervisionato
-- Ottimizzazione tramite funzione di perdita basata su distanza euclidea
+- Progettazione di un’architettura 3D (CNN o modello per nuvole di punti).
+- Addestramento supervisionato.
+- Ottimizzazione tramite funzione di perdita basata su distanza euclidea.
 
 ### 3. Analisi Clinica
 
-- Calcolo di distanze e angoli anatomici
-- Valutazione di indici di simmetria
-- Discussione dell’impatto clinico
+- Calcolo di distanze e angoli anatomici.
+- Valutazione di indici di simmetria.
+- Discussione dell’impatto clinico.
 
 ## Risultati Attesi
 
-- Sistema prototipale per localizzazione automatica di landmark 3D
-- Valutazione quantitativa delle prestazioni
-- Analisi critica dell’applicabilità clinica
+- Sistema prototipale per la localizzazione automatica di landmark 3D.
+- Valutazione quantitativa delle prestazioni.
+- Analisi critica dell’applicabilità clinica.
 
+## Impatto
 
-## Impatto Atteso
-
-Il progetto mira a contribuire allo sviluppo di strumenti computazionali a supporto della diagnosi e pianificazione terapeutica basati su analisi morfometrica automatizzata.
-
+Il progetto mira a contribuire allo sviluppo di strumenti computazionali a supporto della diagnosi e della pianificazione terapeutica basati su analisi morfometrica automatizzata.

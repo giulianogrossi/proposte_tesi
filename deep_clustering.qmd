@@ -1,37 +1,43 @@
-# Deep clustering {.unnumbered}
+# Deep CircleClustering {.unnumbered}
 
-## _Titolo_: Deep CircleClustering: Integration of Optimisation on $S^1$ in Deep Learning Architectures for Self-Consistent Clustering
+::: {.thesis-title}
+**[Titolo proposto:]{.thesis-kicker}** Deep CircleClustering: Integration of Optimisation on $S^1$ in Deep Learning Architectures for Self-Consistent Clustering
+:::
 
-![](images/circleClust.png){ fig-align="center" width="60%"}
+::: {.thesis-meta}
+| Tipologia | Ambito | Competenze chiave | Livello |
+| :--- | :--- | :--- | :--- |
+| [Teorica]{.tag .tag-teorica} | Deep Learning e Ottimizzazione Geometrica | Matematica / ottimizzazione, Python, PyTorch | Laurea Magistrale |
+:::
+
+![Esempio di proiezione angolare dei dati sulla circonferenza unitaria $S^1$ (in alto) e corrispondente profilo di densità per l’identificazione automatica dei cluster (in basso).](images/circleClust.png){fig-alt="Grafico composto da due pannelli: in alto punti proiettati e raggruppati in archi lungo la circonferenza unitaria S1; in basso il profilo di densità angolare con picchi distinti corrispondenti ai cluster individuati." fig-align="center" width="60%"}
 
 ## Contesto
 
-L’algoritmo CircleClustering introduce un paradigma innovativo di clustering non supervisionato basato sulla proiezione dei dati su un cerchio unitario e su un sistema dinamico discreto con dinamica asincrona che converge a un minimo locale di una funzione di costo definita su $[0,2\pi]^L$ 
+L’algoritmo **CircleClustering** introduce un paradigma innovativo di clustering non supervisionato basato sulla proiezione dei dati su un cerchio unitario e su un sistema dinamico discreto con dinamica asincrona che converge a un minimo locale di una funzione di costo definita su $[0, 2\pi]^L$.
 
 I punti chiave dell’approccio sono:
 
-- Riduzione della dimensionalità su $S^1$
-- Separazione geometrica tramite angoli
-- Inferenza automatica del numero di cluster
-- Funzione di Lyapunov come criterio di stabilità
+- riduzione della dimensionalità su $S^1$;
+- separazione geometrica tramite angoli;
+- inferenza automatica del numero di cluster;
+- funzione di Lyapunov come criterio di stabilità.
 
-Tuttavia, l’algoritmo opera su una matrice di similarità predefinita e non apprende una rappresentazione ottimale dei dati.
+Tuttavia, l’algoritmo opera su una matrice di similarità predefinita e non apprende una rappresentazione ottimale dei dati. Nasce quindi l’idea di integrare CircleClustering come **strato strutturale differenziabile** all’interno di un modello Deep Learning.
 
-Nasce quindi l’idea di integrare CircleClustering come **strato strutturale differenziabile** all’interno di un modello Deep Learning.
-
-## Obiettivo
+## Obiettivi
 
 Progettare un modello Deep Learning innovativo che:
 
 1. Apprenda uno spazio latente ottimale.
-2. Proietti dinamicamente le embedding su $S^1$.
+2. Proietti dinamicamente gli embedding su $S^1$.
 3. Integri un layer CircleClustering differenziabile.
 4. Ottimizzi congiuntamente rappresentazione e separazione.
 5. Inferisca automaticamente il numero di cluster.
 
 ## Idea Innovativa
 
-### 1️⃣ Embedding Learning
+### 1. Embedding Learning
 
 Dato un dataset $X \in \mathbb{R}^{n \times d}$:
 
@@ -41,9 +47,9 @@ $$
 
 dove $f_\theta$ è una rete neurale.
 
-### 2️⃣ Proiezione angolare learnable
+### 2. Proiezione angolare apprendibile
 
-Ogni embedding è mappata in:
+Ogni embedding è mappato in:
 
 $$
 \xi_i = (\cos \theta_i, \sin \theta_i)
@@ -57,7 +63,7 @@ $$
 
 dove $g_\phi$ è un MLP che produce angoli.
 
-### 3️⃣ Loss Circle-Based
+### 3. Loss Circle-Based
 
 Si utilizza la funzione costo originale:
 
@@ -68,64 +74,54 @@ $$
 ma con $w_{ij}$ appreso dinamicamente:
 
 $$
-w_{ij} = \text{sim}(Z_i, Z_j)
+w_{ij} = \operatorname{sim}(Z_i, Z_j)
 $$
 
 Il modello apprende sia la metrica che la disposizione su $S^1$.
 
-### 4️⃣ Differentiable Circle Optimization
+### 4. Differentiable Circle Optimization
 
-Invece di aggiornamento asincrono discreto, si usa:
+Invece dell’aggiornamento asincrono discreto, si utilizza:
 
-- Gradient descent su $\theta$
-- Oppure un layer neurale che approssima l’equilibrio dinamico
+- *gradient descent* su $\theta$;
+- oppure un layer neurale che approssima l’equilibrio dinamico.
 
-Questo rende l’intero sistema end-to-end.
-
----
+Questo rende l’intero sistema *end-to-end*.
 
 ## Architettura Proposta
 
 - Encoder (MLP / Transformer / GNN)
-- Angle projection head
-- Circle optimization layer
-- Density estimation head
-- Gaussian Mixture inference layer
-
----
+- *Angle projection head*
+- *Circle optimization layer*
+- *Density estimation head*
+- *Gaussian Mixture inference layer*
 
 ## Attività
 
 1. Formalizzazione matematica del problema differenziabile.
 2. Studio della stabilità del sistema in ambiente deep.
-3. Implementazione PyTorch del CircleLayer.
-4. Confronto con:
-   - KMeans
-   - Spectral Clustering
-   - Deep Embedded Clustering (DEC)
-   - Contrastive clustering
-5. Studio della scalabilità (GPU).
-
----
-
-## Contributi Scientifici Attesi
-
-- Primo modello Deep Learning con clustering geometrico su $S^1$.
-- Integrazione di funzione di Lyapunov in loss neurale.
-- Riduzione della necessità di iperparametri.
-- Inferenza strutturale del numero di cluster.
-- Possibile estensione a $S^k$ (ipersfere).
-
----
+3. Implementazione PyTorch del `CircleLayer`.
+4. Confronto sperimentale con:
+   - K-Means;
+   - Spectral Clustering;
+   - Deep Embedded Clustering (DEC);
+   - Contrastive Clustering.
+5. Studio della scalabilità su GPU.
 
 ## Dataset di Validazione
 
 - Benchmark sintetici (G2MG, H2MG)
-- UCI high-dimensional
+- Dataset UCI ad alta dimensionalità
 - Dataset multimodali
 - Embedding vision o motion forecasting
 
----
+## Contributi Scientifici Attesi
+
+- Primo modello Deep Learning con clustering geometrico su $S^1$.
+- Integrazione di una funzione di Lyapunov in una loss neurale.
+- Riduzione della necessità di iperparametri.
+- Inferenza strutturale del numero di cluster.
+- Possibile estensione a $S^k$ (ipersfere).
 
 ## Risultati Attesi
 
@@ -134,22 +130,16 @@ Questo rende l’intero sistema end-to-end.
 - Migliore interpretabilità geometrica.
 - Convergenza più regolare rispetto a DEC.
 
----
+## Impatto ed Estensioni Future
 
-## Estensioni Future
-
-- CircleClustering su manifolds generali.
-- Integrazione con metric learning.
+- CircleClustering su *manifold* generali.
+- Integrazione con *metric learning*.
 - Versione probabilistica bayesiana.
-- CircleClustering per segmentation.
+- Applicazione di CircleClustering alla segmentazione.
 
+## Riferimenti e Materiali
 
-### Papers: 
-- [tesi su circle clustering](papers/tesi_morgan_malavasi.pdf)
-- Uso di circle lcustering: @Boccignone2025BSPC
+- [Tesi su CircleClustering — M. Malavasi (PDF)](papers/tesi_morgan_malavasi.pdf)
+- Applicazione di CircleClustering al clustering spettrale: @Boccignone2025BSPC
 
-
-## References
-
-::: {#refs}
-:::
+Per i dettagli bibliografici completi si veda la sezione [Bibliografia](references.qmd).
