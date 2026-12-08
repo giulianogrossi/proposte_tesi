@@ -2,521 +2,1293 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Proposte tesi (LM)",
+    "title": "Proposte di Tesi (LM)",
     "section": "",
-    "text": "Intro\nLe tesi proposte nell’area Health, AI e Multimedia Analysis si articolano in due principali tipologie, pensate per valorizzare differenti inclinazioni e obiettivi formativi dello studente:\nEntrambe prevedono rigore scientifico, sviluppo software e validazione quantitativa, ma differiscono per enfasi e contesto operativo.",
+    "text": "Introduzione\nLe tesi di Laurea Magistrale proposte nell’area Health, AI e Multimedia Analysis presso il PHuSe Lab (Dipartimento di Informatica, Università degli Studi di Milano) si articolano in due principali tipologie, spesso combinate in un approccio integrato, per valorizzare inclinazioni e obiettivi formativi dello studente:\nEntrambe prevedono rigore scientifico, sviluppo software e validazione quantitativa, ma differiscono per enfasi e contesto operativo.",
     "crumbs": [
-      "Intro"
+      "Introduzione"
     ]
   },
   {
-    "objectID": "index.html#tesi-di-carattere-teorico",
-    "href": "index.html#tesi-di-carattere-teorico",
-    "title": "Proposte tesi (LM)",
-    "section": "1. Tesi di Carattere Teorico",
-    "text": "1. Tesi di Carattere Teorico\n\nSviluppo di Modelli di Deep Learning e AI Avanzata\nQueste tesi sono orientate alla progettazione e sviluppo di nuovi modelli computazionali, con particolare attenzione a:\n\nDeep Learning per segnali biomedici\nModelli multimodali (video, segnali fisiologici, testo clinico)\nArchitetture Transformer e reti neurali spettrali\nExplainable AI (XAI)\nMetric learning e self-supervised learning\nClustering non supervisionato e analisi spettrale\n\nL’obiettivo è contribuire allo sviluppo metodologico, introducendo nuove architetture o strategie di apprendimento con validazione su dataset di riferimento o clinici.\n\n\nCaratteristiche principali\n\nForte componente matematica e modellistica\n\nAnalisi teorica delle prestazioni\n\nStudio della generalizzazione e robustezza\n\nPossibile pubblicazione scientifica in ambito AI/ML\n\nIdeali per studenti interessati a:\n\nRicerca accademica\nDottorato\nSviluppo di algoritmi innovativi",
+    "objectID": "index.html#panoramica-delle-proposte",
+    "href": "index.html#panoramica-delle-proposte",
+    "title": "Proposte di Tesi (LM)",
+    "section": "Panoramica delle proposte",
+    "text": "Panoramica delle proposte\n\n\n\n\nProposta\nAmbito\nTipologia\nFocus principale\n\n\n\n\nLandmark 3D\nImaging 3D e clinica\nIntegrata\nLocalizzazione automatica di landmark anatomici 3D\n\n\nrPPG (1): Trapianto Cutaneo\nVision & Biomedicina\nSperimentale\nMonitoraggio non invasivo della vitalità nel trapianto cutaneo\n\n\nrPPG (2): Heatmap Perfusione\nVision · pyVHR\nIntegrata\nHeatmap spaziali di irrorazione e rilevazione necrosi su tessuto\n\n\nrPPG (3): App iPhone Remota\nMobile Health (iOS)\nSperimentale\nApp iPhone per acquisizione guidata e telemonitoraggio rPPG\n\n\nHealth (1): Digital Twin\nDigital Health · Multi-Agent\nSperimentale\nOrchestratore clinico explainable per Patient Digital Twin\n\n\nHealth (2): AI Federata\nDigital Health · Privacy\nSperimentale\nFramework federato Edge–Cloud–Blockchain privacy-preserving\n\n\nEdge AI (1): Patologia & TITAN\nComputational Pathology · Edge\nIntegrata\nInferenza locale offline di TITAN (WSI oncologiche) su GPU economica\n\n\nEdge AI (2): Workstation Clinica\nEdge AI Medica · GPU\nSperimentale\nFoundation model medici on-premise compressi al desk del medico\n\n\nEdge AI (3): Modelli Itineranti\nMulti-Site Privacy ML\nIntegrata\nSpostare i modelli (non i dati): Federated, Swarm e LoRA multi-sede\n\n\nHands 3D (1): Forecasting\nMotion Forecasting 3D\nIntegrata\nPredizione articolazione 3D della mano via DCT slow–fast\n\n\nHands 3D (2): Azioni\nAction Recognition 3D\nIntegrata\nClassificazione delle azioni della mano multi-scala\n\n\nMoto 3D (1): Interazione 3D\nInterazione 3D · PGA\nIntegrata\nManipolazione bimanuale, contatti mano–oggetto e interazione diadica\n\n\nMoto 3D (2): Riconoscimento\nAction Recognition 3D\nSperimentale\nClassificazione e early recognition con feature non euclidee\n\n\nMoto 3D (3): Occlusioni\nRobustezza & Inpainting 3D\nIntegrata\nRicostruzione e predizione con giunti mancanti e rumore RGB-D\n\n\nMoto 3D (4): Controllo Gaze\nVision Egocentrica · Gaze\nSperimentale\nCondizionamento e controllo del moto 3D tramite sguardo\n\n\nMoto 3D (5): Modelli Teorici\nGeometric Deep Learning\nTeorica\nAlgebre di Clifford/PGA, varietà prodotto e Flow Matching\n\n\nDeep CircleClustering\nDeep Learning & Geometria\nTeorica\nOttimizzazione differenziabile su \\(S^1\\) per clustering",
     "crumbs": [
-      "Intro"
+      "Introduzione"
     ]
   },
   {
-    "objectID": "index.html#tesi-di-carattere-sperimentale",
-    "href": "index.html#tesi-di-carattere-sperimentale",
-    "title": "Proposte tesi (LM)",
-    "section": "2. Tesi di Carattere Sperimentale",
-    "text": "2. Tesi di Carattere Sperimentale\n\nMultimedia, Analisi del Comportamento Umano e Salute\nQueste tesi sono focalizzate su applicazioni reali, spesso in collaborazione con strutture cliniche o laboratori sperimentali.\nAmbiti tipici:\n\nAnalisi video per salute e monitoraggio clinico\n\nRemote photoplethysmography (rPPG)\n\nAnalisi del comportamento umano da segnali audiovisivi\n\nValutazione dello stato emotivo o cognitivo\n\nMonitoraggio non invasivo in ambito sanitario\n\nSistemi intelligenti per ambienti smart healthcare\n\nL’attenzione è rivolta a:\n\nAcquisizione dati reali\n\nProgettazione pipeline completa (end-to-end)\n\nValidazione sperimentale su casi clinici o scenari realistici\n\nIntegrazione tra modelli AI e vincoli del mondo reale\n\n\n\nCaratteristiche principali\n\nForte componente applicativa\n\nCollaborazione interdisciplinare\n\nValutazione statistica su dati reali\n\nImpatto clinico o industriale\n\nIdeali per studenti interessati a:\n\nInnovazione tecnologica in ambito sanitario\n\nTrasferimento tecnologico\n\nIngegneria applicata e sviluppo prototipale",
+    "objectID": "index.html#tipologie-di-tesi",
+    "href": "index.html#tipologie-di-tesi",
+    "title": "Proposte di Tesi (LM)",
+    "section": "Tipologie di tesi",
+    "text": "Tipologie di tesi\n\n\n1. Tesi a carattere teorico\nSviluppo di modelli di Deep Learning e AI avanzata\nOrientate alla progettazione di nuovi modelli computazionali, con particolare attenzione a:\n\nDeep Learning per segnali biomedici\nModelli multimodali (video, segnali fisiologici, testo clinico)\nArchitetture Transformer e reti neurali spettrali\nExplainable AI (XAI)\nMetric learning e self-supervised learning\nClustering non supervisionato e analisi spettrale\n\nL’obiettivo è contribuire allo sviluppo metodologico, introducendo nuove architetture o strategie di apprendimento validate su dataset di riferimento o clinici.\nCaratteristiche principali: forte componente matematica e modellistica, analisi teorica delle prestazioni, studio di generalizzazione e robustezza, possibile pubblicazione scientifica in ambito AI/ML.\nIdeali per chi punta a: ricerca accademica, dottorato, sviluppo di algoritmi innovativi.\n\n\n2. Tesi a carattere sperimentale\nMultimedia, analisi del comportamento umano e salute\nFocalizzate su applicazioni reali, spesso in collaborazione con strutture cliniche o laboratori sperimentali:\n\nAnalisi video per salute e monitoraggio clinico\nRemote photoplethysmography (rPPG)\nAnalisi del comportamento umano da segnali audiovisivi\nValutazione dello stato emotivo o cognitivo\nMonitoraggio non invasivo in ambito sanitario\nSistemi intelligenti per ambienti smart healthcare\n\nL’attenzione è rivolta ad acquisizione di dati reali, progettazione di pipeline end-to-end, validazione sperimentale su casi clinici e integrazione tra modelli AI e vincoli reali.\nCaratteristiche principali: forte componente applicativa, collaborazione interdisciplinare, valutazione statistica su dati reali, impatto clinico o industriale.\nIdeali per chi punta a: innovazione tecnologica in ambito sanitario, trasferimento tecnologico, ingegneria applicata e prototipazione.",
     "crumbs": [
-      "Intro"
+      "Introduzione"
+    ]
+  },
+  {
+    "objectID": "index.html#approccio-integrato",
+    "href": "index.html#approccio-integrato",
+    "title": "Proposte di Tesi (LM)",
+    "section": "Approccio integrato",
+    "text": "Approccio integrato\nIn molti casi, le due dimensioni si integrano combinando lo sviluppo di modelli di deep learning innovativi con l’applicazione e la validazione su problemi reali in ambito salute o multimedia.\nQuesto consente allo studente di maturare competenze sia teoriche che sperimentali, con una formazione completa e spendibile in:\n\nricerca accademica\nindustria AI\nsettore biomedicale\ndigital health e telemedicina\n\nLe proposte di tesi vengono definite in modo personalizzato sulla base del profilo dello studente, delle competenze pregresse, degli interessi verso teoria o applicazione e degli obiettivi post-laurea.",
+    "crumbs": [
+      "Introduzione"
+    ]
+  },
+  {
+    "objectID": "index.html#contatti-e-candidatura",
+    "href": "index.html#contatti-e-candidatura",
+    "title": "Proposte di Tesi (LM)",
+    "section": "Contatti e candidatura",
+    "text": "Contatti e candidatura\n\n\n\n\n\n\nNotaCome proporre la propria candidatura\n\n\n\nPer informazioni o per concordare un colloquio conoscitivo, scrivere a grossi@di.unimi.it indicando:\n\nla proposta (o l’area tematica) di interesse;\nuna breve sintesi del proprio percorso, delle competenze tecniche e degli esami rilevanti sostenuti;\nla preferenza indicativa tra taglio teorico, sperimentale o integrato e la tempistica prevista.\n\nUfficio: Stanza 4016 (4° piano), Dipartimento di Informatica “Giovanni Degli Antoni”, Via Celoria 18, 20133 Milano · Laboratorio: PHuSe Lab.",
+    "crumbs": [
+      "Introduzione"
     ]
   },
   {
     "objectID": "landmarks.html",
     "href": "landmarks.html",
-    "title": "Landmarks 3D",
+    "title": "Landmark 3D",
     "section": "",
-    "text": "Titolo: Analisi Automatizzata di Landmark 3D per il Riconoscimento Anatomico e il Supporto alle Decisioni Cliniche",
+    "text": "Contesto\nL’analisi dei landmark anatomici tridimensionali rappresenta uno strumento fondamentale per la descrizione quantitativa della morfologia umana a partire da dati di imaging 3D (TC, CBCT, scansioni ottiche, nuvole di punti).\nL’identificazione automatica di punti anatomici di riferimento consente di:\nTuttavia, la variabilità anatomica e la complessità dei dati tridimensionali rendono ancora sfidante una localizzazione robusta e generalizzabile.",
     "crumbs": [
-      "Landmarks 3D"
+      "Biomedicina e Digital Health",
+      "Landmark 3D"
     ]
   },
   {
-    "objectID": "landmarks.html#contesto-e-motivazione",
-    "href": "landmarks.html#contesto-e-motivazione",
-    "title": "Landmarks 3D",
-    "section": "Contesto e Motivazione",
-    "text": "Contesto e Motivazione\nL’analisi dei landmark anatomici tridimensionali rappresenta uno strumento fondamentale per la descrizione quantitativa della morfologia umana a partire da dati di imaging 3D (TC, CBCT, scansioni ottiche, nuvole di punti).\nL’identificazione automatica di punti anatomici di riferimento consente di:\n\nmigliorare l’oggettività delle valutazioni cliniche;\nsupportare la pianificazione chirurgica;\nmonitorare l’evoluzione terapeutica;\nridurre la variabilità inter-operatore.\n\nTuttavia, la variabilità anatomica e la complessità dei dati tridimensionali rendono ancora sfidante una localizzazione robusta e generalizzabile.",
+    "objectID": "landmarks.html#contesto",
+    "href": "landmarks.html#contesto",
+    "title": "Landmark 3D",
+    "section": "",
+    "text": "migliorare l’oggettività delle valutazioni cliniche;\nsupportare la pianificazione chirurgica;\nmonitorare l’evoluzione terapeutica;\nridurre la variabilità inter-operatore.",
     "crumbs": [
-      "Landmarks 3D"
+      "Biomedicina e Digital Health",
+      "Landmark 3D"
     ]
   },
   {
-    "objectID": "landmarks.html#obiettivi-della-tesi",
-    "href": "landmarks.html#obiettivi-della-tesi",
-    "title": "Landmarks 3D",
-    "section": "Obiettivi della Tesi",
-    "text": "Obiettivi della Tesi\nL’obiettivo principale è progettare, implementare e validare un sistema automatico per la localizzazione di landmark 3D con applicazione in ambito clinico.\nObiettivi specifici:\n\nDefinizione di un set di landmark clinicamente rilevanti.\nImplementazione di modelli di machine learning per la localizzazione automatica.\nValutazione quantitativa rispetto a ground truth manuale.\nAnalisi delle metriche morfometriche derivate.",
+    "objectID": "landmarks.html#obiettivi",
+    "href": "landmarks.html#obiettivi",
+    "title": "Landmark 3D",
+    "section": "Obiettivi",
+    "text": "Obiettivi\nL’obiettivo principale è progettare, implementare e validare un sistema automatico per la localizzazione di landmark 3D con applicazione in ambito clinico.\nObiettivi specifici:\n\nDefinizione di un set di landmark clinicamente rilevanti.\nImplementazione di modelli di machine learning per la localizzazione automatica.\nValutazione quantitativa rispetto a ground truth manuale.\nAnalisi delle metriche morfometriche derivate.",
     "crumbs": [
-      "Landmarks 3D"
+      "Biomedicina e Digital Health",
+      "Landmark 3D"
     ]
   },
   {
     "objectID": "landmarks.html#stato-dellarte-sintesi",
     "href": "landmarks.html#stato-dellarte-sintesi",
-    "title": "Landmarks 3D",
+    "title": "Landmark 3D",
     "section": "Stato dell’Arte (Sintesi)",
-    "text": "Stato dell’Arte (Sintesi)\nLe principali metodologie includono:\n\nConvolutional Neural Networks 3D per dati volumetrici;\nArchitetture per point clouds (es. PointNet e varianti);\nModelli statistici di forma;\nApprocci multi-scala basati su regressione diretta delle coordinate.\n\nLe ricerche recenti mostrano risultati promettenti, ma persistono criticità in termini di robustezza, interpretabilità e trasferibilità clinica.",
+    "text": "Stato dell’Arte (Sintesi)\nLe principali metodologie includono:\n\nConvolutional Neural Networks 3D per dati volumetrici;\narchitetture per point clouds (es. PointNet e varianti);\nmodelli statistici di forma;\napprocci multi-scala basati su regressione diretta delle coordinate.\n\nLe ricerche recenti mostrano risultati promettenti, ma persistono criticità in termini di robustezza, interpretabilità e trasferibilità clinica.",
     "crumbs": [
-      "Landmarks 3D"
+      "Biomedicina e Digital Health",
+      "Landmark 3D"
     ]
   },
   {
-    "objectID": "landmarks.html#metodologia",
-    "href": "landmarks.html#metodologia",
-    "title": "Landmarks 3D",
-    "section": "Metodologia",
-    "text": "Metodologia\n\n1. Dataset e Preprocessing\n\nRaccolta e selezione di dataset 3D\nNormalizzazione spaziale\nSegmentazione delle strutture di interesse\nSuddivisione in training/validation/test\n\n\n\n2. Sviluppo del Modello\n\nProgettazione di architettura 3D (CNN o modello per nuvole di punti)\nAddestramento supervisionato\nOttimizzazione tramite funzione di perdita basata su distanza euclidea\n\n\n\n3. Analisi Clinica\n\nCalcolo di distanze e angoli anatomici\nValutazione di indici di simmetria\nDiscussione dell’impatto clinico",
+    "objectID": "landmarks.html#attività",
+    "href": "landmarks.html#attività",
+    "title": "Landmark 3D",
+    "section": "Attività",
+    "text": "Attività\n\n1. Dataset e Preprocessing\n\nRaccolta e selezione di dataset 3D.\nNormalizzazione spaziale.\nSegmentazione delle strutture di interesse.\nSuddivisione in training, validation e test.\n\n\n\n2. Sviluppo del Modello\n\nProgettazione di un’architettura 3D (CNN o modello per nuvole di punti).\nAddestramento supervisionato.\nOttimizzazione tramite funzione di perdita basata su distanza euclidea.\n\n\n\n3. Analisi Clinica\n\nCalcolo di distanze e angoli anatomici.\nValutazione di indici di simmetria.\nDiscussione dell’impatto clinico.",
     "crumbs": [
-      "Landmarks 3D"
+      "Biomedicina e Digital Health",
+      "Landmark 3D"
     ]
   },
   {
     "objectID": "landmarks.html#risultati-attesi",
     "href": "landmarks.html#risultati-attesi",
-    "title": "Landmarks 3D",
+    "title": "Landmark 3D",
     "section": "Risultati Attesi",
-    "text": "Risultati Attesi\n\nSistema prototipale per localizzazione automatica di landmark 3D\nValutazione quantitativa delle prestazioni\nAnalisi critica dell’applicabilità clinica",
+    "text": "Risultati Attesi\n\nSistema prototipale per la localizzazione automatica di landmark 3D.\nValutazione quantitativa delle prestazioni.\nAnalisi critica dell’applicabilità clinica.",
     "crumbs": [
-      "Landmarks 3D"
+      "Biomedicina e Digital Health",
+      "Landmark 3D"
     ]
   },
   {
-    "objectID": "landmarks.html#impatto-atteso",
-    "href": "landmarks.html#impatto-atteso",
-    "title": "Landmarks 3D",
-    "section": "Impatto Atteso",
-    "text": "Impatto Atteso\nIl progetto mira a contribuire allo sviluppo di strumenti computazionali a supporto della diagnosi e pianificazione terapeutica basati su analisi morfometrica automatizzata.",
-    "crumbs": [
-      "Landmarks 3D"
-    ]
-  },
-  {
-    "objectID": "health1.html",
-    "href": "health1.html",
-    "title": "Health (1)",
-    "section": "",
-    "text": "Titolo: Architettura Multi-Agent per Patient Digital Twin: Progettazione e Validazione di un Orchestratore Clinico Explainable",
-    "crumbs": [
-      "Health (1)"
-    ]
-  },
-  {
-    "objectID": "health1.html#contesto",
-    "href": "health1.html#contesto",
-    "title": "Health (1)",
-    "section": "Contesto",
-    "text": "Contesto\nIl progetto AI-HealthGuard propone un ecosistema multi-agent basato su Patient Digital Twins (PDT), in cui agenti intelligenti coordinano modelli multimodali per supportare diagnosi, simulazione terapeutica e monitoraggio continuo.\nIn questo paradigma, il Patient Digital Twin Agent mantiene la rappresentazione dinamica del paziente e orchestra servizi AI esterni (Med-MLLM, modelli imaging, omics, segnali fisiologici).",
-    "crumbs": [
-      "Health (1)"
-    ]
-  },
-  {
-    "objectID": "health1.html#obiettivo",
-    "href": "health1.html#obiettivo",
-    "title": "Health (1)",
-    "section": "Obiettivo",
-    "text": "Obiettivo\nProgettare e implementare un prototipo di Orchestrator Agent capace di:\n\ndecomporre task clinici complessi in sotto-task multimodali;\ninterrogare modelli specialistici;\nintegrare risultati in modo coerente e interpretabile;\nfornire spiegazioni causali e feature-based.",
-    "crumbs": [
-      "Health (1)"
-    ]
-  },
-  {
-    "objectID": "health1.html#attività",
-    "href": "health1.html#attività",
-    "title": "Health (1)",
-    "section": "Attività",
-    "text": "Attività\n\nModellazione architetturale dell’agente PDT.\nImplementazione pipeline multi-agent (simulata o su dataset reale).\nIntegrazione di moduli di Explainable AI (XAI):\n\nfeature attribution (es. SHAP-like),\nquery controfattuali.\n\nValutazione su caso studio (es. oncologia o neurodegenerazione).",
-    "crumbs": [
-      "Health (1)"
-    ]
-  },
-  {
-    "objectID": "health1.html#risultati-attesi",
-    "href": "health1.html#risultati-attesi",
-    "title": "Health (1)",
-    "section": "Risultati Attesi",
-    "text": "Risultati Attesi\n\nPrototipo funzionante di agente orchestratore.\nValutazione di performance e qualità esplicativa.\nAnalisi critica dell’applicabilità clinica.",
-    "crumbs": [
-      "Health (1)"
-    ]
-  },
-  {
-    "objectID": "health1.html#impatto",
-    "href": "health1.html#impatto",
-    "title": "Health (1)",
+    "objectID": "landmarks.html#impatto",
+    "href": "landmarks.html#impatto",
+    "title": "Landmark 3D",
     "section": "Impatto",
-    "text": "Impatto\nContributo alla formalizzazione di architetture Patient Digital Twin explainable e clinician-in-the-loop.",
+    "text": "Impatto\nIl progetto mira a contribuire allo sviluppo di strumenti computazionali a supporto della diagnosi e della pianificazione terapeutica basati su analisi morfometrica automatizzata.",
     "crumbs": [
-      "Health (1)"
-    ]
-  },
-  {
-    "objectID": "health2.html",
-    "href": "health2.html",
-    "title": "Heatlh (2)",
-    "section": "",
-    "text": "Titolo: Infrastruttura Federata e Privacy-Preserving per l’Addestramento di Modelli AI in Sanità: Progettazione e Valutazione di un Framework Edge–Cloud–Blockchain",
-    "crumbs": [
-      "Heatlh (2)"
-    ]
-  },
-  {
-    "objectID": "health2.html#contesto",
-    "href": "health2.html#contesto",
-    "title": "Heatlh (2)",
-    "section": "Contesto",
-    "text": "Contesto\nAI-HealthGuard prevede un’infrastruttura federata europea in cui i dati sanitari rimangono localmente (Edge Layer), mentre solo aggiornamenti di modello vengono aggregati nel Cloud, con tracciabilità garantita da blockchain permissioned.\nL’obiettivo è garantire: - sovranità del dato, - compliance GDPR, - auditabilità e trasparenza.",
-    "crumbs": [
-      "Heatlh (2)"
-    ]
-  },
-  {
-    "objectID": "health2.html#obiettivo",
-    "href": "health2.html#obiettivo",
-    "title": "Heatlh (2)",
-    "section": "Obiettivo",
-    "text": "Obiettivo\nProgettare e valutare un framework federato privacy-preserving che integri:\n\nFederated Learning;\ntecniche di Differential Privacy;\nregistrazione e audit tramite blockchain permissioned.",
-    "crumbs": [
-      "Heatlh (2)"
-    ]
-  },
-  {
-    "objectID": "health2.html#attività",
-    "href": "health2.html#attività",
-    "title": "Heatlh (2)",
-    "section": "Attività",
-    "text": "Attività\n\nImplementazione prototipale di pipeline federata (simulazione multi-nodo).\nApplicazione di meccanismi di privacy (rumore DP su gradienti).\nSimulazione di smart contract per logging e controllo accessi.\nAnalisi di:\n\nperformance del modello globale,\ntrade-off privacy-accuratezza,\ncosti computazionali.",
-    "crumbs": [
-      "Heatlh (2)"
-    ]
-  },
-  {
-    "objectID": "health2.html#risultati-attesi",
-    "href": "health2.html#risultati-attesi",
-    "title": "Heatlh (2)",
-    "section": "Risultati Attesi",
-    "text": "Risultati Attesi\n\nFramework dimostrativo edge–cloud.\nValutazione quantitativa di robustezza e compliance-by-design.\nLinee guida per implementazione su scala europea.",
-    "crumbs": [
-      "Heatlh (2)"
-    ]
-  },
-  {
-    "objectID": "health2.html#impatto",
-    "href": "health2.html#impatto",
-    "title": "Heatlh (2)",
-    "section": "Impatto",
-    "text": "Impatto\nContributo alla definizione di infrastrutture AI sanitarie sovrane, interoperabili e regolamentazione-ready.",
-    "crumbs": [
-      "Heatlh (2)"
+      "Biomedicina e Digital Health",
+      "Landmark 3D"
     ]
   },
   {
     "objectID": "rppg.html",
     "href": "rppg.html",
-    "title": "RPPG e segnali vitali",
+    "title": "rPPG (1): Trapianto Cutaneo",
     "section": "",
-    "text": "Titolo: Monitoraggio Non Invasivo della Vitalità nel Trapianto Cutaneo tramite rPPG e Analisi Spettrale Explainable",
+    "text": "Contesto\nNel contesto della chirurgia plastica e ricostruttiva (es. Humanitas), il monitoraggio precoce della vitalità del trapianto cutaneo è fondamentale per prevenire complicanze quali ischemia, congestione venosa e necrosi del graft.\nLa valutazione clinica attuale si basa principalmente su:\nTali metodi presentano limiti di soggettività e non sempre consentono un’identificazione precoce del deterioramento della perfusione.\nLa remote photoplethysmography (rPPG) permette di stimare in modo contactless le variazioni del volume ematico attraverso l’analisi delle variazioni cromatiche cutanee nel dominio RGB. Recenti studi dimostrano che l’analisi spettrale (PSD) e la selezione adattiva di patch migliorano significativamente la robustezza del segnale pulsatile, anche in presenza di rumore e movimenti (Boccignone et al. 2025).\nApplicare tali tecniche al trapianto cutaneo consente di stimare un indice quantitativo di perfusione microvascolare del graft.",
     "crumbs": [
-      "RPPG e segnali vitali"
+      "Biomedicina e Digital Health",
+      "rPPG (1): Trapianto Cutaneo"
     ]
   },
   {
     "objectID": "rppg.html#contesto",
     "href": "rppg.html#contesto",
-    "title": "RPPG e segnali vitali",
-    "section": "Contesto",
-    "text": "Contesto\nNel contesto della chirurgia plastica e ricostruttiva (es. Humanitas), il monitoraggio precoce della vitalità del trapianto cutaneo è fondamentale per prevenire complicanze quali ischemia, congestione venosa e necrosi del graft.\nLa valutazione clinica attuale si basa principalmente su:\n\nosservazione visiva (colore, turgore),\ntemperatura locale,\ntest capillari,\neventuali tecniche Doppler.\n\nTali metodi presentano limiti di soggettività e non sempre consentono un’identificazione precoce del deterioramento della perfusione.\nLa remote photoplethysmography (rPPG) permette di stimare in modo contactless le variazioni del volume ematico attraverso l’analisi delle variazioni cromatiche cutanee nel dominio RGB. Recenti studi dimostrano che l’analisi spettrale (PSD) e la selezione adattiva di patch migliorano significativamente la robustezza del segnale pulsatile, anche in presenza di rumore e movimenti &lt;\nApplicare tali tecniche al trapianto cutaneo consente di stimare un indice quantitativo di perfusione microvascolare del graft.",
+    "title": "rPPG (1): Trapianto Cutaneo",
+    "section": "",
+    "text": "osservazione visiva (colore, turgore);\ntemperatura locale;\ntest capillari;\neventuali tecniche Doppler.",
     "crumbs": [
-      "RPPG e segnali vitali"
+      "Biomedicina e Digital Health",
+      "rPPG (1): Trapianto Cutaneo"
     ]
   },
   {
-    "objectID": "rppg.html#obiettivo",
-    "href": "rppg.html#obiettivo",
-    "title": "RPPG e segnali vitali",
-    "section": "Obiettivo",
-    "text": "Obiettivo\nProgettare e validare un sistema rPPG non invasivo per:\n\nStimare la perfusione ematica del trapianto cutaneo.\nIdentificare precocemente condizioni di ipoperfusione o ischemia.\nDefinire un indice quantitativo di vitalità del graft basato su analisi spettrale e coerenza inter-patch.\nIntegrare un modello explainable per supportare la decisione clinica.",
+    "objectID": "rppg.html#obiettivi",
+    "href": "rppg.html#obiettivi",
+    "title": "rPPG (1): Trapianto Cutaneo",
+    "section": "Obiettivi",
+    "text": "Obiettivi\nProgettare e validare un sistema rPPG non invasivo per:\n\nStimare la perfusione ematica del trapianto cutaneo.\nIdentificare precocemente condizioni di ipoperfusione o ischemia.\nDefinire un indice quantitativo di vitalità del graft basato su analisi spettrale e coerenza inter-patch.\nIntegrare un modello explainable per supportare la decisione clinica.",
     "crumbs": [
-      "RPPG e segnali vitali"
+      "Biomedicina e Digital Health",
+      "rPPG (1): Trapianto Cutaneo"
     ]
   },
   {
     "objectID": "rppg.html#attività",
     "href": "rppg.html#attività",
-    "title": "RPPG e segnali vitali",
+    "title": "rPPG (1): Trapianto Cutaneo",
     "section": "Attività",
-    "text": "Attività\n\nAcquisizione dati clinici\n\nVideo RGB ad alta risoluzione del graft.\nROI: area trapiantata + area cutanea sana di controllo.\nRaccolta ground truth (valutazione clinica, Doppler).\n\nEstrazione del segnale rPPG\n\nSegmentazione in patch multiple sull’area del graft.\nMedia spaziale dei segnali RGB.\nNormalizzazione temporale e filtraggio banda cardiaca (\\(0.65–4\\) Hz).\n\nAnalisi spettrale\n\nCalcolo PSD tramite metodo di Welch.\nIdentificazione del picco pulsatile.\nStima ampiezza e coerenza spettrale.\n\nClustering e selezione adattiva\n\nSeparazione patch coerenti/incoerenti tramite clustering PSD.\nIdentificazione del cluster “buona perfusione”.\n\nValidazione clinica\n\nAnalisi sensibilità/specificità.\nCurve ROC.\nConfronto con outcome clinici reali.",
+    "text": "Attività\n\nAcquisizione dati clinici\n\nVideo RGB ad alta risoluzione del graft.\nROI: area trapiantata + area cutanea sana di controllo.\nRaccolta ground truth (valutazione clinica, Doppler).\n\nEstrazione del segnale rPPG\n\nSegmentazione in patch multiple sull’area del graft.\nMedia spaziale dei segnali RGB.\nNormalizzazione temporale e filtraggio nella banda cardiaca (0.65–4 Hz).\n\nAnalisi spettrale\n\nCalcolo PSD tramite metodo di Welch.\nIdentificazione del picco pulsatile.\nStima di ampiezza e coerenza spettrale.\n\nClustering e selezione adattiva\n\nSeparazione di patch coerenti e incoerenti tramite clustering PSD.\nIdentificazione del cluster a “buona perfusione”.\n\nValidazione clinica\n\nAnalisi di sensibilità e specificità.\nCurve ROC.\nConfronto con outcome clinici reali.",
     "crumbs": [
-      "RPPG e segnali vitali"
+      "Biomedicina e Digital Health",
+      "rPPG (1): Trapianto Cutaneo"
     ]
   },
   {
     "objectID": "rppg.html#risultati-attesi",
     "href": "rppg.html#risultati-attesi",
-    "title": "RPPG e segnali vitali",
+    "title": "rPPG (1): Trapianto Cutaneo",
     "section": "Risultati Attesi",
-    "text": "Risultati Attesi\n\nPrototipo software per monitoraggio bedside del graft.\nDimostrazione della correlazione tra indice rPPG e vitalità clinica.\nIdentificazione precoce di graft failure.\nRiduzione della soggettività nella valutazione post-operatoria.\nModello interpretabile e explainable per uso clinico.",
+    "text": "Risultati Attesi\n\nPrototipo software per monitoraggio bedside del graft.\nDimostrazione della correlazione tra indice rPPG e vitalità clinica.\nIdentificazione precoce di graft failure.\nRiduzione della soggettività nella valutazione post-operatoria.\nModello interpretabile ed explainable per uso clinico.",
     "crumbs": [
-      "RPPG e segnali vitali"
+      "Biomedicina e Digital Health",
+      "rPPG (1): Trapianto Cutaneo"
     ]
   },
   {
     "objectID": "rppg.html#impatto",
     "href": "rppg.html#impatto",
-    "title": "RPPG e segnali vitali",
+    "title": "rPPG (1): Trapianto Cutaneo",
     "section": "Impatto",
-    "text": "Impatto\n\nMiglioramento della sicurezza post-operatoria.\nRiduzione di reinterventi tardivi.\nIntroduzione di monitoraggio continuo non invasivo.\nPotenziale estensione a:\n\nlembi microchirurgici,\ntrapianti complessi,\ntelemonitoraggio domiciliare.\n\n\nIl progetto rappresenta un ponte tra ingegneria biomedica, computer vision e chirurgia ricostruttiva, con applicazione diretta in contesto ospedaliero ad alta specializzazione.\n\nPapers:\n\nBoccignone et al. (2020)\nBoccignone et al. (2022)\nBoccignone et al. (2025)",
+    "text": "Impatto\n\nMiglioramento della sicurezza post-operatoria.\nRiduzione di reinterventi tardivi.\nIntroduzione di monitoraggio continuo non invasivo.\nPotenziale estensione a:\n\nlembi microchirurgici;\ntrapianti complessi;\ntelemonitoraggio domiciliare.\n\n\nIl progetto rappresenta un ponte tra ingegneria biomedica, computer vision e chirurgia ricostruttiva, con applicazione diretta in contesto ospedaliero ad alta specializzazione.",
     "crumbs": [
-      "RPPG e segnali vitali"
+      "Biomedicina e Digital Health",
+      "rPPG (1): Trapianto Cutaneo"
     ]
   },
   {
-    "objectID": "rppg.html#references",
-    "href": "rppg.html#references",
-    "title": "RPPG e segnali vitali",
-    "section": "References",
-    "text": "References\n\n\nBoccignone, Giuseppe, Donatello Conte, Vittorio Cuculo, Alessandro\nD’Amelio, Giuliano Grossi, and Raffaella Lanzarotti. 2020. “An\nOpen Framework for Remote-PPG Methods and Their Assessment.”\nIEEE Access 8: 216083–103. https://doi.org/10.1109/ACCESS.2020.3040936.\n\n\n———. 2025. “Enhancing rPPG Pulse-Signal Recovery by Facial\nSampling and PSD Clustering.” Biomedical Signal Processing\nand Control 101: 107158. https://doi.org/10.1016/j.bspc.2024.107158.\n\n\nBoccignone, Giuseppe, Donatello Conte, Vittorio Cuculo, Alessandro\nD’Amelio, Giuliano Grossi, Raffaella Lanzarotti, and Edoardo Mortara.\n2022. “pyVHR: A Python Framework for Remote\nPhotoplethysmography.” PeerJ Computer Science 8: e929.\nhttps://peerj.com/articles/cs-929/.",
+    "objectID": "rppg.html#riferimenti-e-materiali",
+    "href": "rppg.html#riferimenti-e-materiali",
+    "title": "rPPG (1): Trapianto Cutaneo",
+    "section": "Riferimenti e Materiali",
+    "text": "Riferimenti e Materiali\n\nFramework open-source del laboratorio: github.com/phuselab/pyVHR.\nBoccignone et al. (2020) — framework aperto per la valutazione di metodi rPPG.\nBoccignone et al. (2022) — libreria Python pyVHR per fotopletismografia remota.\nBoccignone et al. (2025) — campionamento facciale e clustering PSD per il recupero del segnale pulsatile.\n\nVedi anche le proposte correlate rPPG (2): Heatmap Perfusione e rPPG (3): App iPhone Remota. Per i dettagli bibliografici completi si veda la sezione Bibliografia.\n\n\n\n\nBoccignone, Giuseppe, Donatello Conte, Vittorio Cuculo, Alessandro D’Amelio, Giuliano Grossi, e Raffaella Lanzarotti. 2020. «An Open Framework for Remote-PPG Methods and Their Assessment». IEEE Access 8: 216083–103. https://doi.org/10.1109/ACCESS.2020.3040936.\n\n\n———. 2025. «Enhancing rPPG pulse-signal recovery by facial sampling and PSD Clustering». Biomedical Signal Processing and Control 101: 107158. https://doi.org/10.1016/j.bspc.2024.107158.\n\n\nBoccignone, Giuseppe, Donatello Conte, Vittorio Cuculo, Alessandro D’Amelio, Giuliano Grossi, Raffaella Lanzarotti, e Edoardo Mortara. 2022. «pyVHR: a Python framework for remote photoplethysmography». PeerJ Computer Science 8: e929. https://peerj.com/articles/cs-929/.",
     "crumbs": [
-      "RPPG e segnali vitali"
+      "Biomedicina e Digital Health",
+      "rPPG (1): Trapianto Cutaneo"
+    ]
+  },
+  {
+    "objectID": "rppg_heatmap.html",
+    "href": "rppg_heatmap.html",
+    "title": "rPPG (2): Heatmap Perfusione",
+    "section": "",
+    "text": "Contesto\nIl framework open-source pyVHR (Python framework for Virtual Heart Rate), sviluppato presso il PHuSe Lab, fornisce un’infrastruttura modulare CPU/GPU (NumPy, CuPy e PyTorch) per valutare metodi classici e deep di fotopletismografia remota (rPPG) (CHROM, POS, LGI, GREEN, PBV, ICA, PCA, OMIT, ecc.) con estrazione olistica o a patch (Boccignone et al. 2020, 2022).\nMentre pyVHR nasce per stimare una frequenza cardiaca globale a partire dal volto, in ambito clinico (trapianti cutanei, lembi microchirurgici, ferite croniche, ustioni) è fondamentale ottenere una mappa spaziale (heatmap) dell’irrorazione microvascolare sull’intera superficie del tessuto, per localizzare precocemente zone ipoperfuse/ischemiche o potenzialmente necrotiche e distinguerle dal tessuto vitale.",
+    "crumbs": [
+      "Biomedicina e Digital Health",
+      "rPPG (2): Heatmap Perfusione"
+    ]
+  },
+  {
+    "objectID": "rppg_heatmap.html#obiettivi",
+    "href": "rppg_heatmap.html#obiettivi",
+    "title": "rPPG (2): Heatmap Perfusione",
+    "section": "Obiettivi",
+    "text": "Obiettivi\nLa tesi estende la proposta rPPG (1): Trapianto Cutaneo con un focus operativo su estensione del framework pyVHR e mappatura spaziale:\n\nObiettivo base: adattare la pipeline a patch di pyVHR a ROI tissutali arbitrarie (non facciali), confrontare i principali metodi rPPG disponibili e generare heatmap spaziali di perfusione (statiche e sovrapposte al video) capaci di distinguere aree irrorate da aree prive di segnale pulsatile.\nEstensioni opzionali:\n\nCompensare micro-movimenti della camera o del paziente (tracking di punti chiave / optical flow / omografia locale) e variazioni di illuminazione ambientale.\nSfruttare il backend GPU di pyVHR (CuPy / PyTorch) per elaborare griglie dense di centinaia di patch in tempo near real-time.\nAffiancare alla heatmap una mappa di confidenza / qualità e segmentare automaticamente le zone a rischio tramite thresholding adattivo o clustering spettrale (Boccignone et al. 2025), riducendo i falsi positivi di necrosi.\nEsporre la pipeline come modulo/API Python pulito, pronto per essere integrato nell’App iPhone Remota.",
+    "crumbs": [
+      "Biomedicina e Digital Health",
+      "rPPG (2): Heatmap Perfusione"
+    ]
+  },
+  {
+    "objectID": "rppg_heatmap.html#attività",
+    "href": "rppg_heatmap.html#attività",
+    "title": "rPPG (2): Heatmap Perfusione",
+    "section": "Attività",
+    "text": "Attività\n\nAnalisi e adattamento di pyVHR\n\nStudio dell’architettura modulare di phuselab/pyVHR (estrazione pelle/ROI, trasformazione RGB → BVP, stima BPM/PSD, backend CPU/GPU).\nSostituzione dell’estrattore facciale con maschere ROI generiche (poligoni manuali, segmentazione semi-automatica o superpixel) più una ROI sana di controllo.\n\nEstrazione multi-patch e benchmark metodi rPPG\n\nDefinizione di griglie dense di patch sovrapposte con studio del compromesso risoluzione spaziale vs SNR (dimensione della patch).\nConfronto sistematico dei metodi rPPG (POS, CHROM, LGI, GREEN, PBV, ICA, PCA, OMIT) su video RGB acquisiti in condizioni controllate (es. cute sana, occlusione/compressione vascolare temporanea, artefatti sintetici e, ove disponibili, dati clinici anonimizzati).\n\nIndici di perfusione e costruzione della heatmap\n\nCalcolo per ogni patch della PSD (metodo di Welch) nella banda cardiaca (0.65–4 Hz), dell’ampiezza del picco pulsatile, dello Spectral SNR e della coerenza in frequenza/fase rispetto alla ROI sana di controllo.\nInterpolazione spaziale (Gaussian/bilinear smoothing), mappatura cromatica percettivamente uniforme e generazione di maschere/contorni per evidenziare aree irrorate, ipoperfuse e potenzialmente necrotiche.\n\nValidazione quantitativa e profilazione prestazioni\n\nAnalisi di sensibilità/specificità, curve ROC/AUC e stabilità temporale della mappa su finestre scorrevoli.\nMisura dei tempi di calcolo CPU vs GPU al crescere del numero di patch e impacchettamento del codice come servizio riutilizzabile.",
+    "crumbs": [
+      "Biomedicina e Digital Health",
+      "rPPG (2): Heatmap Perfusione"
+    ]
+  },
+  {
+    "objectID": "rppg_heatmap.html#risultati-attesi",
+    "href": "rppg_heatmap.html#risultati-attesi",
+    "title": "rPPG (2): Heatmap Perfusione",
+    "section": "Risultati Attesi",
+    "text": "Risultati Attesi\n\nEstensione open-source / modulare di pyVHR per analisi rPPG spaziale su tessuti arbitrari.\nPipeline riproducibile per la generazione di heatmap di perfusione con maschere di allerta e indici di qualità/confidenza.\nBenchmark comparativo dei metodi rPPG rispetto a risoluzione spaziale, rumore, luce e tempi di esecuzione.",
+    "crumbs": [
+      "Biomedicina e Digital Health",
+      "rPPG (2): Heatmap Perfusione"
+    ]
+  },
+  {
+    "objectID": "rppg_heatmap.html#impatto",
+    "href": "rppg_heatmap.html#impatto",
+    "title": "rPPG (2): Heatmap Perfusione",
+    "section": "Impatto",
+    "text": "Impatto\n\nSupporto visivo immediato e contactless al clinico nella valutazione di lembi, innesti cutanei e lesioni tissutali.\nBase algoritmica diretta per il telemonitoraggio remoto via smartphone (cfr. rPPG (3): App iPhone Remota).",
+    "crumbs": [
+      "Biomedicina e Digital Health",
+      "rPPG (2): Heatmap Perfusione"
+    ]
+  },
+  {
+    "objectID": "rppg_heatmap.html#riferimenti-e-materiali",
+    "href": "rppg_heatmap.html#riferimenti-e-materiali",
+    "title": "rPPG (2): Heatmap Perfusione",
+    "section": "Riferimenti e Materiali",
+    "text": "Riferimenti e Materiali\n\nRepository open-source del framework: github.com/phuselab/pyVHR.\nBoccignone et al. (2020) — framework aperto per la valutazione di metodi rPPG.\nBoccignone et al. (2022) — descrizione architetturale di pyVHR.\nBoccignone et al. (2025) — campionamento a patch e clustering PSD per irrobustire il segnale pulsatile.\n\nPer i dettagli bibliografici completi si veda la sezione Bibliografia.\n\n\n\n\nBoccignone, Giuseppe, Donatello Conte, Vittorio Cuculo, Alessandro D’Amelio, Giuliano Grossi, e Raffaella Lanzarotti. 2020. «An Open Framework for Remote-PPG Methods and Their Assessment». IEEE Access 8: 216083–103. https://doi.org/10.1109/ACCESS.2020.3040936.\n\n\n———. 2025. «Enhancing rPPG pulse-signal recovery by facial sampling and PSD Clustering». Biomedical Signal Processing and Control 101: 107158. https://doi.org/10.1016/j.bspc.2024.107158.\n\n\nBoccignone, Giuseppe, Donatello Conte, Vittorio Cuculo, Alessandro D’Amelio, Giuliano Grossi, Raffaella Lanzarotti, e Edoardo Mortara. 2022. «pyVHR: a Python framework for remote photoplethysmography». PeerJ Computer Science 8: e929. https://peerj.com/articles/cs-929/.",
+    "crumbs": [
+      "Biomedicina e Digital Health",
+      "rPPG (2): Heatmap Perfusione"
+    ]
+  },
+  {
+    "objectID": "rppg_iphone.html",
+    "href": "rppg_iphone.html",
+    "title": "rPPG (3): App iPhone Remota",
+    "section": "",
+    "text": "Contesto\nTrasferire le tecniche di mappatura della perfusione tissutale basate su pyVHR fuori dal laboratorio — al letto del paziente in reparto o al domicilio durante il follow-up post-operatorio — richiede uno strumento portatile, guidato e affidabile. Lo smartphone (in particolare iPhone, grazie a sensori ottici omogenei e al controllo fine offerto da AVFoundation) è il candidato ideale per il telemonitoraggio contactless.\nTuttavia, l’acquisizione rPPG da smartphone introduce sfide tecniche specifiche: gli automatismi fotografici (auto-esposizione, bilanciamento automatico del bianco, autofocus e tone mapping) e la compressione video aggressiva possono distruggere le deboli micro-variazioni cromatiche legate al polso ematico. È quindi necessaria un’app dedicata che controlli rigorosamente la camera, guidi l’utente e integri la pipeline di elaborazione remota (o ibrida on-device).",
+    "crumbs": [
+      "Biomedicina e Digital Health",
+      "rPPG (3): App iPhone Remota"
+    ]
+  },
+  {
+    "objectID": "rppg_iphone.html#obiettivi",
+    "href": "rppg_iphone.html#obiettivi",
+    "title": "rPPG (3): App iPhone Remota",
+    "section": "Obiettivi",
+    "text": "Obiettivi\nLa tesi si affianca alla proposta rPPG (2): Heatmap Perfusione (con possibilità di svolgimento indipendente oppure coordinato tra due studenti):\n\nObiettivo base: progettare e realizzare un prototipo di app iPhone (Swift / SwiftUI) per acquisire video RGB in condizioni controllate, selezionare la ROI del tessuto, inviare in modo sicuro l’acquisizione a un backend remoto basato su pyVHR e visualizzare la heatmap di irrorazione/necrosi sovrapposta all’immagine del tessuto.\nEstensioni opzionali:\n\nElaborazione on-device (offline): porting su iPhone di un metodo rPPG leggero (POS o CHROM) tramite Accelerate/vDSP, Metal o Core ML per ottenere una prima stima di perfusione senza connessione.\nStudio dell’impatto della compressione video: confronto quantitativo tra streaming/upload a diversi bitrate e codec (H.264, HEVC, frame raw/lossless su ROI ritagliata) sulla qualità della heatmap.\nAllineamento assistito e AR: utilizzo di Vision / ARKit per guidare distanza e angolazione e mantenere allineata la heatmap tra acquisizioni successive (giorno 1 → giorno 14).",
+    "crumbs": [
+      "Biomedicina e Digital Health",
+      "rPPG (3): App iPhone Remota"
+    ]
+  },
+  {
+    "objectID": "rppg_iphone.html#attività",
+    "href": "rppg_iphone.html#attività",
+    "title": "rPPG (3): App iPhone Remota",
+    "section": "Attività",
+    "text": "Attività\n\nModulo di acquisizione controllata su iOS (AVFoundation)\n\nBlocco esplicito di esposizione (AE), bilanciamento del bianco (AWB) e fuoco (AF), frequenza di campionamento costante (30/60 fps) e configurazione di bitrate/codec.\nInterfaccia guidata in SwiftUI: riquadro di riferimento, controllo automatico di luminosità, riflessi speculari e stabilità della mano (accelerometro/giroscopio), selezione della ROI tissutale e della zona sana di controllo.\n\nBackend remoto pyVHR e comunicazione sicura\n\nRealizzazione di un servizio Python (es. FastAPI + coda asincrona / WebSocket di stato) che esegue pyVHR (CPU/GPU) e restituisce heatmap (PNG/mappa numerica JSON), indici di perfusione/qualità e tracce BVP/PSD per patch.\nComunicazione cifrata HTTPS/TLS, autenticazione, pseudonimizzazione dei metadati e principi privacy-by-design (GDPR).\n\nVisualizzazione interattiva e storico clinico\n\nOverlay della heatmap sull’immagine/video del tessuto con cursore di opacità e legenda chiara (irrorato / ipoperfuso / rischio necrosi).\nIspezione interattiva (tap su un punto della mappa per visualizzare la curva pulsatile e lo spettro PSD locale).\nCronologia delle acquisizioni per paziente ed esportazione di un report sintetico (PDF/immagini) condivisibile con il medico.\n\nTest sperimentali, usabilità e benchmark\n\nValidazione tecnica end-to-end su acquisizioni reali con iPhone (cute sana, diverse luci, mano libera vs treppiede, test di compressione vascolare temporanea).\nMisura di latenza di upload ed elaborazione, dimensione dei file, consumo energetico e test di usabilità su utenti non esperti.",
+    "crumbs": [
+      "Biomedicina e Digital Health",
+      "rPPG (3): App iPhone Remota"
+    ]
+  },
+  {
+    "objectID": "rppg_iphone.html#risultati-attesi",
+    "href": "rppg_iphone.html#risultati-attesi",
+    "title": "rPPG (3): App iPhone Remota",
+    "section": "Risultati Attesi",
+    "text": "Risultati Attesi\n\nPrototipo funzionante di app iPhone (Swift/SwiftUI) integrato con backend remoto pyVHR.\nValutazione quantitativa dei parametri di acquisizione iOS (blocco camera, codec/bitrate, illuminazione) per preservare il segnale rPPG.\nDocumentazione architetturale, specifiche API e reportistica pronta per una futura validazione clinica pilota.",
+    "crumbs": [
+      "Biomedicina e Digital Health",
+      "rPPG (3): App iPhone Remota"
+    ]
+  },
+  {
+    "objectID": "rppg_iphone.html#impatto",
+    "href": "rppg_iphone.html#impatto",
+    "title": "rPPG (3): App iPhone Remota",
+    "section": "Impatto",
+    "text": "Impatto\n\nTelemonitoraggio domiciliare post-operatorio non invasivo di trapianti cutanei, lembi e ferite croniche.\nRiduzione dei controlli ambulatoriali non necessari e segnalazione precoce al clinico di segni di sofferenza vascolare.\nPrototipo concreto a forte valore applicativo e di trasferimento tecnologico (digital health).",
+    "crumbs": [
+      "Biomedicina e Digital Health",
+      "rPPG (3): App iPhone Remota"
+    ]
+  },
+  {
+    "objectID": "rppg_iphone.html#riferimenti-e-materiali",
+    "href": "rppg_iphone.html#riferimenti-e-materiali",
+    "title": "rPPG (3): App iPhone Remota",
+    "section": "Riferimenti e Materiali",
+    "text": "Riferimenti e Materiali\n\nRepository open-source del framework backend: github.com/phuselab/pyVHR.\nBoccignone et al. (2020) — framework aperto per la valutazione di metodi rPPG.\nBoccignone et al. (2022) — pyVHR, architettura Python per fotopletismografia remota.\nBoccignone et al. (2025) — campionamento a patch e clustering PSD.\n\nPer i dettagli bibliografici completi si veda la sezione Bibliografia.\n\n\n\n\nBoccignone, Giuseppe, Donatello Conte, Vittorio Cuculo, Alessandro D’Amelio, Giuliano Grossi, e Raffaella Lanzarotti. 2020. «An Open Framework for Remote-PPG Methods and Their Assessment». IEEE Access 8: 216083–103. https://doi.org/10.1109/ACCESS.2020.3040936.\n\n\n———. 2025. «Enhancing rPPG pulse-signal recovery by facial sampling and PSD Clustering». Biomedical Signal Processing and Control 101: 107158. https://doi.org/10.1016/j.bspc.2024.107158.\n\n\nBoccignone, Giuseppe, Donatello Conte, Vittorio Cuculo, Alessandro D’Amelio, Giuliano Grossi, Raffaella Lanzarotti, e Edoardo Mortara. 2022. «pyVHR: a Python framework for remote photoplethysmography». PeerJ Computer Science 8: e929. https://peerj.com/articles/cs-929/.",
+    "crumbs": [
+      "Biomedicina e Digital Health",
+      "rPPG (3): App iPhone Remota"
+    ]
+  },
+  {
+    "objectID": "health1.html",
+    "href": "health1.html",
+    "title": "Health (1): Digital Twin",
+    "section": "",
+    "text": "Contesto\nIl progetto AI-HealthGuard propone un ecosistema multi-agent basato su Patient Digital Twins (PDT), in cui agenti intelligenti coordinano modelli multimodali per supportare diagnosi, simulazione terapeutica e monitoraggio continuo.\nIn questo paradigma, il Patient Digital Twin Agent mantiene la rappresentazione dinamica del paziente e orchestra servizi AI esterni (Med-MLLM, modelli di imaging, dati omics, segnali fisiologici).",
+    "crumbs": [
+      "Biomedicina e Digital Health",
+      "Health (1): Digital Twin"
+    ]
+  },
+  {
+    "objectID": "health1.html#obiettivi",
+    "href": "health1.html#obiettivi",
+    "title": "Health (1): Digital Twin",
+    "section": "Obiettivi",
+    "text": "Obiettivi\nProgettare e implementare un prototipo di Orchestrator Agent capace di:\n\ndecomporre task clinici complessi in sotto-task multimodali;\ninterrogare modelli specialistici;\nintegrare i risultati in modo coerente e interpretabile;\nfornire spiegazioni causali e feature-based.",
+    "crumbs": [
+      "Biomedicina e Digital Health",
+      "Health (1): Digital Twin"
+    ]
+  },
+  {
+    "objectID": "health1.html#attività",
+    "href": "health1.html#attività",
+    "title": "Health (1): Digital Twin",
+    "section": "Attività",
+    "text": "Attività\n\nModellazione architetturale dell’agente PDT e dei flussi di orchestrazione.\nImplementazione della pipeline multi-agent (simulata o su dataset reale).\nIntegrazione di moduli di Explainable AI (XAI):\n\nfeature attribution (es. SHAP-like);\nquery controfattuali.\n\nValutazione su caso studio (es. oncologia o neurodegenerazione).",
+    "crumbs": [
+      "Biomedicina e Digital Health",
+      "Health (1): Digital Twin"
+    ]
+  },
+  {
+    "objectID": "health1.html#risultati-attesi",
+    "href": "health1.html#risultati-attesi",
+    "title": "Health (1): Digital Twin",
+    "section": "Risultati Attesi",
+    "text": "Risultati Attesi\n\nPrototipo funzionante di agente orchestratore.\nValutazione di performance e qualità esplicativa.\nAnalisi critica dell’applicabilità clinica.",
+    "crumbs": [
+      "Biomedicina e Digital Health",
+      "Health (1): Digital Twin"
+    ]
+  },
+  {
+    "objectID": "health1.html#impatto",
+    "href": "health1.html#impatto",
+    "title": "Health (1): Digital Twin",
+    "section": "Impatto",
+    "text": "Impatto\nContributo alla formalizzazione di architetture Patient Digital Twin explainable e clinician-in-the-loop.",
+    "crumbs": [
+      "Biomedicina e Digital Health",
+      "Health (1): Digital Twin"
+    ]
+  },
+  {
+    "objectID": "health2.html",
+    "href": "health2.html",
+    "title": "Health (2): AI Federata",
+    "section": "",
+    "text": "Contesto\nAI-HealthGuard prevede un’infrastruttura federata europea in cui i dati sanitari rimangono localmente (Edge Layer), mentre nel Cloud vengono aggregati esclusivamente gli aggiornamenti di modello, con tracciabilità garantita da blockchain permissioned.\nL’obiettivo è garantire:",
+    "crumbs": [
+      "Biomedicina e Digital Health",
+      "Health (2): AI Federata"
+    ]
+  },
+  {
+    "objectID": "health2.html#contesto",
+    "href": "health2.html#contesto",
+    "title": "Health (2): AI Federata",
+    "section": "",
+    "text": "sovranità del dato;\ncompliance GDPR;\nauditabilità e trasparenza.",
+    "crumbs": [
+      "Biomedicina e Digital Health",
+      "Health (2): AI Federata"
+    ]
+  },
+  {
+    "objectID": "health2.html#obiettivi",
+    "href": "health2.html#obiettivi",
+    "title": "Health (2): AI Federata",
+    "section": "Obiettivi",
+    "text": "Obiettivi\nProgettare e valutare un framework federato privacy-preserving che integri:\n\nFederated Learning;\ntecniche di Differential Privacy;\nregistrazione e audit tramite blockchain permissioned.",
+    "crumbs": [
+      "Biomedicina e Digital Health",
+      "Health (2): AI Federata"
+    ]
+  },
+  {
+    "objectID": "health2.html#attività",
+    "href": "health2.html#attività",
+    "title": "Health (2): AI Federata",
+    "section": "Attività",
+    "text": "Attività\n\nPipeline federata: implementazione prototipale con simulazione multi-nodo.\nMeccanismi di privacy: applicazione di rumore Differential Privacy sui gradienti.\nAudit e governance: simulazione di smart contract per logging e controllo degli accessi.\nAnalisi sperimentale:\n\nperformance del modello globale;\ntrade-off privacy–accuratezza;\ncosti computazionali.",
+    "crumbs": [
+      "Biomedicina e Digital Health",
+      "Health (2): AI Federata"
+    ]
+  },
+  {
+    "objectID": "health2.html#risultati-attesi",
+    "href": "health2.html#risultati-attesi",
+    "title": "Health (2): AI Federata",
+    "section": "Risultati Attesi",
+    "text": "Risultati Attesi\n\nFramework dimostrativo edge–cloud.\nValutazione quantitativa di robustezza e compliance-by-design.\nLinee guida per l’implementazione su scala europea.",
+    "crumbs": [
+      "Biomedicina e Digital Health",
+      "Health (2): AI Federata"
+    ]
+  },
+  {
+    "objectID": "health2.html#impatto",
+    "href": "health2.html#impatto",
+    "title": "Health (2): AI Federata",
+    "section": "Impatto",
+    "text": "Impatto\nContributo alla definizione di infrastrutture AI sanitarie sovrane, interoperabili e regulation-ready.",
+    "crumbs": [
+      "Biomedicina e Digital Health",
+      "Health (2): AI Federata"
+    ]
+  },
+  {
+    "objectID": "edge_pathology.html",
+    "href": "edge_pathology.html",
+    "title": "Edge AI (1): Patologia & TITAN",
+    "section": "",
+    "text": "Contesto\nI foundation model multimodali per la patologia computazionale — come TITAN (Transformer-based pathology Image and Text Alignment Network, MahmoodLab, pre-addestrato su oltre 335.000 Whole Slide Images e referti clinici) (Ding et al. 2025) — permettono di ottenere rappresentazioni dell’intero vetrino oncologico utili per classificazione zero-shot e few-shot, ricerca di tumori rari, stima prognostica e supporto alla refertazione.\nTuttavia, l’elaborazione di vetrini istologici gigapixel (\\(100{,}000 \\times 100{,}000\\) pixel) viene tipicamente eseguita su cluster cloud o GPU datacenter molto costose. Negli ospedali, caricare dati istologici dei pazienti su server esterni è spesso vietato o impraticabile per privacy, sovranità del dato e banda di rete. Portare questi modelli direttamente al desk dell’anatomopatologo, su una workstation locale a basso costo dotata di GPU consumer o edge (es. NVIDIA RTX 8–24 GB, NVIDIA Jetson Orin, Apple Silicon), è una sfida strategica tra AI medica ed efficienza computazionale.",
+    "crumbs": [
+      "Edge AI e Patologia Computazionale",
+      "Edge AI (1): Patologia & TITAN"
+    ]
+  },
+  {
+    "objectID": "edge_pathology.html#obiettivi",
+    "href": "edge_pathology.html#obiettivi",
+    "title": "Edge AI (1): Patologia & TITAN",
+    "section": "Obiettivi",
+    "text": "Obiettivi\n\nObiettivo base: allestire e profilare una pipeline end-to-end 100% locale e offline per analisi WSI basata sulla suite TITAN (o su foundation model patologici open-weights affini) su hardware con GPU economica, misurando accuratezza, latenza per vetrino, picco di memoria VRAM e spazio disco su dataset pubblici (es. TCGA, CAMELYON16).\nEstensioni opzionali:\n\nCompressione e accelerazione: applicare quantizzazione (FP16, BF16, INT8, INT4), compilazione/runtime veloci (ONNX Runtime, TensorRT, torch.compile) e valutare il trade-off tra velocità/VRAM e qualità diagnostica (zero-shot / linear probing).\nOttimizzazione out-of-core e tiling selettivo: elaborazione in streaming delle patch, filtraggio intelligente dello sfondo/artefatti, caching degli embedding su SSD locale e riduzione dei token ridondanti.\nDistillazione o interfaccia clinica locale: distillare un modello student leggero oppure realizzare un semplice viewer web locale per mostrare mappe di attenzione sul vetrino e retrieval di casi simili senza connessione internet.",
+    "crumbs": [
+      "Edge AI e Patologia Computazionale",
+      "Edge AI (1): Patologia & TITAN"
+    ]
+  },
+  {
+    "objectID": "edge_pathology.html#attività",
+    "href": "edge_pathology.html#attività",
+    "title": "Edge AI (1): Patologia & TITAN",
+    "section": "Attività",
+    "text": "Attività\n\nStudio dell’ecosistema WSI e della suite TITAN\n\nAnalisi della pipeline mahmoodlab/TITAN (segmentazione del tessuto, estrazione di patch e relative feature, aggregazione slide-level multimodale).\nSelezione di un task oncologico riproducibile su dataset pubblici (es. sottotipizzazione tumorale, rilevazione metastasi o retrieval cross-modale immagine–testo).\n\nProfiling su hardware a basso costo\n\nMisura dei colli di bottiglia (I/O disco su file WSI, estrazione patch, memoria VRAM nello slide encoder, tempo di inferenza e consumo energetico).\nGestione streaming / batching adattivo per evitare out-of-memory su GPU da 8–16 GB.\n\nOttimizzazione per inferenza edge\n\nConfronto tra precisione piena (FP32), mista (FP16/BF16) e quantizzata (INT8/INT4).\nTest di accelerazione tramite torch.compile, ONNX Runtime o TensorRT e campionamento selettivo delle patch.\n\nValutazione quantitativa e qualitativa\n\nMetriche cliniche/ML: Balanced Accuracy, AUROC, F1-score, Recall@K (retrieval), stabilità delle mappe di attenzione.\nMetriche di sistema: tempo totale per vetrino (s), picco VRAM (GB), throughput (patch/s), consumo (Wh/vetrino).",
+    "crumbs": [
+      "Edge AI e Patologia Computazionale",
+      "Edge AI (1): Patologia & TITAN"
+    ]
+  },
+  {
+    "objectID": "edge_pathology.html#risultati-attesi",
+    "href": "edge_pathology.html#risultati-attesi",
+    "title": "Edge AI (1): Patologia & TITAN",
+    "section": "Risultati Attesi",
+    "text": "Risultati Attesi\n\nPipeline riproducibile e documentata per inferenza computational pathology totalmente privata e locale.\nAnalisi rigorosa del compromesso accuratezza diagnostica vs compressione vs costo hardware.\nLinee guida pratiche per il dimensionamento di una workstation on-premise di reparto.",
+    "crumbs": [
+      "Edge AI e Patologia Computazionale",
+      "Edge AI (1): Patologia & TITAN"
+    ]
+  },
+  {
+    "objectID": "edge_pathology.html#impatto",
+    "href": "edge_pathology.html#impatto",
+    "title": "Edge AI (1): Patologia & TITAN",
+    "section": "Impatto",
+    "text": "Impatto\n\nDemocratizzazione dell’AI oncologica avanzata anche in ospedali e laboratori senza cluster HPC.\nTutela integrale della privacy del paziente (zero cloud upload, conformità GDPR).\nConnessione diretta con le strategie di apprendimento multi-sede senza spostamento dati (cfr. Edge AI (3): Modelli Itineranti).",
+    "crumbs": [
+      "Edge AI e Patologia Computazionale",
+      "Edge AI (1): Patologia & TITAN"
+    ]
+  },
+  {
+    "objectID": "edge_pathology.html#riferimenti-e-materiali",
+    "href": "edge_pathology.html#riferimenti-e-materiali",
+    "title": "Edge AI (1): Patologia & TITAN",
+    "section": "Riferimenti e Materiali",
+    "text": "Riferimenti e Materiali\n\nRepository ufficiale TITAN: github.com/mahmoodlab/TITAN (pesi su Hugging Face soggetti a registrazione accademica non commerciale).\nDing et al. (2025) — TITAN: a multimodal whole-slide foundation model for pathology (Nature Medicine, 2025).\nVedi anche le proposte correlate Edge AI (2): Workstation Clinica ed Edge AI (3): Modelli Itineranti.\n\nPer i dettagli bibliografici completi si veda la sezione Bibliografia.\n\n\n\n\nDing, Tong, Sophia J. Wagner, Andrew H. Song, Richard J. Chen, et al. 2025. «A multimodal whole-slide foundation model for pathology». Nature Medicine 31: 3749–61. https://doi.org/10.1038/s41591-025-03982-3.",
+    "crumbs": [
+      "Edge AI e Patologia Computazionale",
+      "Edge AI (1): Patologia & TITAN"
+    ]
+  },
+  {
+    "objectID": "edge_med_fm.html",
+    "href": "edge_med_fm.html",
+    "title": "Edge AI (2): Workstation Clinica",
+    "section": "",
+    "text": "Contesto\nL’esigenza di portare modelli foundation e SOTA direttamente sulla scrivania del medico — evitando il trasferimento di dati sensibili verso servizi cloud commerciali — riguarda l’intera medicina moderna: radiologia (RX, TC, RM), dermatologia, oftalmologia, cardiologia/segnali biomedici (ECG, segnali fisiologici) e analisi multimodale di referti e cartelle cliniche.\nOggi esistono numerosi modelli open-weights (vision encoder, Vision-Language Model e LLM biomedici) eseguibili in locale, ma il loro utilizzo reale in ambulatorio o reparto richiede ingegnerizzazione attenta: riduzione di memoria e latenza su hardware accessibile con GPU a bordo (mini-PC/workstation con GPU 8–24 GB VRAM, Apple Silicon con memoria unificata, schede edge NVIDIA Jetson), isolamento di rete (air-gapped), spiegabilità delle risposte e costi sostenibili.",
+    "crumbs": [
+      "Edge AI e Patologia Computazionale",
+      "Edge AI (2): Workstation Clinica"
+    ]
+  },
+  {
+    "objectID": "edge_med_fm.html#obiettivi",
+    "href": "edge_med_fm.html#obiettivi",
+    "title": "Edge AI (2): Workstation Clinica",
+    "section": "Obiettivi",
+    "text": "Obiettivi\n\nObiettivo base: scegliere uno o due ambiti clinici (su dataset pubblici anonimizzati), selezionare 2–3 modelli open-weights SOTA/fondazionali, eseguirne il deploy completamente offline e containerizzato su hardware economico con GPU e confrontarne in modo sistematico accuratezza, latenza, VRAM e costo al variare della quantizzazione.\nEstensioni opzionali:\n\nAdattamento locale leggero: fine-tuning su pochi casi con LoRA / QLoRA o linear probing direttamente sulla workstation locale (senza server remoti).\nRAG clinico privato: indicizzazione locale (database vettoriale offline) di linee guida cliniche e referti anonimizzati per ridurre le allucinazioni e fornire citazioni verificabili.\nInterfaccia clinician-in-the-loop & audit: piccola web app locale (Gradio / Streamlit / FastAPI) con evidenze visive/testuali, mappa di confidenza e registro locale di audit (compliance GDPR by design).\nAnalisi energetica ed economica: confronto quantitativo (Watt, Wh/query, latenza, TCO) tra edge locale e API/GPU cloud.",
+    "crumbs": [
+      "Edge AI e Patologia Computazionale",
+      "Edge AI (2): Workstation Clinica"
+    ]
+  },
+  {
+    "objectID": "edge_med_fm.html#attività",
+    "href": "edge_med_fm.html#attività",
+    "title": "Edge AI (2): Workstation Clinica",
+    "section": "Attività",
+    "text": "Attività\n\nScelta del dominio medico e dei modelli candidati\n\nDefinizione dello scenario applicativo (es. RX torace / imaging 2D-3D, lesioni dermatologiche, segnali ECG, oppure estrazione strutturata / sintesi di referti clinici) e dei relativi benchmark pubblici.\nSelezione di modelli open-weights con licenze compatibili e taglie scalabili (piccola, media, grande).\n\nOttimizzazione e quantizzazione edge\n\nConversione ed esecuzione con formati e runtime dedicati: FP16/BF16, INT8, INT4 (GGUF, AWQ, bitsandbytes), ONNX Runtime, TensorRT, llama.cpp o MLX.\nVerifica dell’assenza di chiamate di rete esterne (modalità air-gapped / container Docker riproducibile).\n\nBenchmark qualità vs efficienza\n\nMisura del degrado di accuratezza/calibrazione introdotto dalla quantizzazione rispetto al modello a piena precisione.\nProfiling di time-to-first-token / tempo per immagine, throughput, picco RAM/VRAM e consumo energetico su almeno due profili hardware (es. laptop/mini-PC edge vs GPU desktop consumer).\n\nPrototipo applicativo e adattamento locale (opz.)\n\nSviluppo di una dashboard locale intuitiva per l’utente clinico con moduli XAI/citazioni o test di adattamento LoRA/RAG.",
+    "crumbs": [
+      "Edge AI e Patologia Computazionale",
+      "Edge AI (2): Workstation Clinica"
+    ]
+  },
+  {
+    "objectID": "edge_med_fm.html#risultati-attesi",
+    "href": "edge_med_fm.html#risultati-attesi",
+    "title": "Edge AI (2): Workstation Clinica",
+    "section": "Risultati Attesi",
+    "text": "Risultati Attesi\n\nStack software modulare, containerizzato e 100% offline, facilmente replicabile per altri reparti/domini medici.\nTabella/pareto di confronto chiaro tra qualità clinica, livello di quantizzazione, latenza, VRAM e costo hardware.\nPrototipo dimostrativo pronto per essere testato al desk del medico.",
+    "crumbs": [
+      "Edge AI e Patologia Computazionale",
+      "Edge AI (2): Workstation Clinica"
+    ]
+  },
+  {
+    "objectID": "edge_med_fm.html#impatto",
+    "href": "edge_med_fm.html#impatto",
+    "title": "Edge AI (2): Workstation Clinica",
+    "section": "Impatto",
+    "text": "Impatto\n\nAdozione sicura, economica e autonoma di AI avanzata in ambulatori, ospedali periferici e contesti a connettività limitata.\nPieno controllo sulla privacy dei pazienti e tracciabilità delle inferenze locali.\nBase infrastrutturale compatibile con architetture multi-agent locali (cfr. Health (1): Digital Twin) e scenari computational pathology (cfr. Edge AI (1): Patologia & TITAN).",
+    "crumbs": [
+      "Edge AI e Patologia Computazionale",
+      "Edge AI (2): Workstation Clinica"
+    ]
+  },
+  {
+    "objectID": "edge_med_fm.html#riferimenti-e-materiali",
+    "href": "edge_med_fm.html#riferimenti-e-materiali",
+    "title": "Edge AI (2): Workstation Clinica",
+    "section": "Riferimenti e Materiali",
+    "text": "Riferimenti e Materiali\n\nDing et al. (2025) — esempio di riferimento di foundation model multimodale clinico (computational pathology).\nVedi anche le proposte correlate Edge AI (1): Patologia & TITAN, Edge AI (3): Modelli Itineranti e Health (1): Digital Twin.\nDataset pubblici, hardware GPU di laboratorio e supporto alla scelta dei modelli saranno definiti con il PHuSe Lab in base agli interessi dello studente.\n\nPer i dettagli bibliografici completi si veda la sezione Bibliografia.\n\n\n\n\nDing, Tong, Sophia J. Wagner, Andrew H. Song, Richard J. Chen, et al. 2025. «A multimodal whole-slide foundation model for pathology». Nature Medicine 31: 3749–61. https://doi.org/10.1038/s41591-025-03982-3.",
+    "crumbs": [
+      "Edge AI e Patologia Computazionale",
+      "Edge AI (2): Workstation Clinica"
+    ]
+  },
+  {
+    "objectID": "edge_moving_models.html",
+    "href": "edge_moving_models.html",
+    "title": "Edge AI (3): Modelli Itineranti",
+    "section": "",
+    "text": "Contesto\nIn ambito medico, la maggior parte dei dataset clinici più preziosi è frammentata tra ospedali diversi e non può essere centralizzata per vincoli normativi (GDPR), etici, di proprietà intellettuale e di sicurezza. La soluzione è ribaltare il paradigma classico: invece di spostare i dati verso il modello, si sposta il modello verso ogni sede ospedaliera, eseguendo l’addestramento localmente sull’hardware con GPU disponibile in reparto.\nQuesto principio (model-to-data) può essere realizzato con architetture diverse — Federated Learning, Swarm / Decentralized Learning peer-to-peer e Institutional Incremental / Cyclic Weight Transfer (dove il modello “viaggia” da un ospedale al successivo) — ed è oggi molto più praticabile su hardware a basso costo grazie ai foundation model (come TITAN in patologia o encoder visivi/clinici pre-addestrati (Ding et al. 2025)): invece di scambiare miliardi di parametri, basta trasferire piccoli adattatori (LoRA / PEFT) o teste di aggregazione leggera (es. MIL).",
+    "crumbs": [
+      "Edge AI e Patologia Computazionale",
+      "Edge AI (3): Modelli Itineranti"
+    ]
+  },
+  {
+    "objectID": "edge_moving_models.html#obiettivi",
+    "href": "edge_moving_models.html#obiettivi",
+    "title": "Edge AI (3): Modelli Itineranti",
+    "section": "Obiettivi",
+    "text": "Obiettivi\nLa proposta estende in chiave algoritmica e multi-paradigma Health (2): AI Federata:\n\nObiettivo base: realizzare una simulazione multi-sede realistica (3–5 ospedali con distribuzioni non-IID, scanner/protocolli differenti e risorse GPU limitate) su dataset medici pubblici, confrontando sistematicamente:\n\naddestramento centralizzato (upper bound ideale);\naddestramento isolato in una sola sede (lower bound);\nFederated Learning (FedAvg / FedProx);\nModello itinerante / trasferimento ciclico (Cyclic Weight Transfer / Institutional Incremental Learning) e Swarm peer-to-peer.\n\nEstensioni opzionali:\n\nAdattamento parameter-efficient su foundation model: congelare il backbone e far viaggiare esclusivamente adattatori LoRA o aggregatori Multiple Instance Learning (MIL) su embedding di vetrini pre-estratti (riducendo traffico di rete e VRAM di ordini di grandezza).\nGestione di domain shift e catastrophic forgetting: regolarizzazione (es. EWC, FedProx, normalizzazione di dominio) per evitare che il modello dimentichi i dati degli ospedali visitati in precedenza.\nPrivacy formale & simulazione realistica: integrazione di Differential Privacy (DP-SGD), valutazione del rischio di leakage e deploy su nodi containerizzati (Docker + framework come Flower) con simulazione di banda limitata.",
+    "crumbs": [
+      "Edge AI e Patologia Computazionale",
+      "Edge AI (3): Modelli Itineranti"
+    ]
+  },
+  {
+    "objectID": "edge_moving_models.html#attività",
+    "href": "edge_moving_models.html#attività",
+    "title": "Edge AI (3): Modelli Itineranti",
+    "section": "Attività",
+    "text": "Attività\n\nCostruzione dello scenario multi-sede non-IID\n\nSelezione di un benchmark medico naturalmente suddiviso per centro ospedaliero (es. CAMELYON17-WILDS, coorti TCGA per centro di raccolta, FLamby o MedMNIST con split eterogeneo).\nAnalisi dello sbilanciamento di classe e del domain shift tra sedi.\n\nImplementazione dei paradigmi model-to-data\n\nPipeline unificata in PyTorch (opzionalmente con Flower) per eseguire Centralized, Local-only, Federated (FedAvg/FedProx), Swarm P2P e Cyclic Weight Transfer.\nConfronto tra scambio dell’intero modello e scambio di soli adattatori LoRA / teste MIL sopra feature di foundation model.\n\nMitigazione delle criticità cliniche\n\nTest dell’ordine di visita delle sedi nel trasferimento ciclico (stabilità e forgetting).\nStrategie leggere di regolarizzazione e personalizzazione locale per sede (personalized FL / fine-tuning finale locale).\n\nValutazione quantitativa\n\nMetriche predittive: accuratezza/AUROC in-distribution (sulle sedi partecipanti) e generalizzazione out-of-distribution su un ospedale unseen lasciato come test.\nMetriche di sistema e privacy: MB trasferiti per round, tempo di addestramento su GPU economica, picco VRAM, trade-off privacy (\\(\\varepsilon\\)) vs utilità.",
+    "crumbs": [
+      "Edge AI e Patologia Computazionale",
+      "Edge AI (3): Modelli Itineranti"
+    ]
+  },
+  {
+    "objectID": "edge_moving_models.html#risultati-attesi",
+    "href": "edge_moving_models.html#risultati-attesi",
+    "title": "Edge AI (3): Modelli Itineranti",
+    "section": "Risultati Attesi",
+    "text": "Risultati Attesi\n\nStudio comparativo chiaro e riproducibile tra apprendimento centralizzato, locale, federato, swarm e itinerante su dati clinici eterogenei.\nDimostrazione dell’efficacia dello scambio di soli adattatori (LoRA / MIL) per addestrare modelli di qualità su hardware ospedaliero a basso costo.\nPrototipo modulare e pacchetto di linee guida per collaborazioni multi-centriche privacy-preserving.",
+    "crumbs": [
+      "Edge AI e Patologia Computazionale",
+      "Edge AI (3): Modelli Itineranti"
+    ]
+  },
+  {
+    "objectID": "edge_moving_models.html#impatto",
+    "href": "edge_moving_models.html#impatto",
+    "title": "Edge AI (3): Modelli Itineranti",
+    "section": "Impatto",
+    "text": "Impatto\n\nCollaborazione scientifica tra ospedali (inclusi centri piccoli o periferici) su patologie rare e oncologia senza mai esportare dati dei pazienti.\nRiduzione drastica di barriere legali (GDPR), costi di banda e dipendenza da infrastrutture cloud centralizzate.\nIntegrazione naturale con Edge AI (1): Patologia & TITAN, Edge AI (2): Workstation Clinica e Health (2): AI Federata.",
+    "crumbs": [
+      "Edge AI e Patologia Computazionale",
+      "Edge AI (3): Modelli Itineranti"
+    ]
+  },
+  {
+    "objectID": "edge_moving_models.html#riferimenti-e-materiali",
+    "href": "edge_moving_models.html#riferimenti-e-materiali",
+    "title": "Edge AI (3): Modelli Itineranti",
+    "section": "Riferimenti e Materiali",
+    "text": "Riferimenti e Materiali\n\nDing et al. (2025) — foundation model multimodale per la patologia computazionale (caso d’uso di riferimento per embedding locali + adattatori condivisi).\nVedi anche le proposte correlate Health (2): AI Federata, Edge AI (1): Patologia & TITAN ed Edge AI (2): Workstation Clinica.\n\nPer i dettagli bibliografici completi si veda la sezione Bibliografia.\n\n\n\n\nDing, Tong, Sophia J. Wagner, Andrew H. Song, Richard J. Chen, et al. 2025. «A multimodal whole-slide foundation model for pathology». Nature Medicine 31: 3749–61. https://doi.org/10.1038/s41591-025-03982-3.",
+    "crumbs": [
+      "Edge AI e Patologia Computazionale",
+      "Edge AI (3): Modelli Itineranti"
     ]
   },
   {
     "objectID": "hands1.html",
     "href": "hands1.html",
-    "title": "hands 3D (1)",
+    "title": "Hands 3D (1): Forecasting",
     "section": "",
-    "text": "Titolo: Predizione dell’Articolazione 3D della Mano tramite Decomposizione Spettrale Slow–Fast",
+    "text": "Contesto\nLa predizione dell’articolazione 3D della mano è un problema emergente distinto dal full-body motion forecasting. La mano presenta:\nRecenti lavori mostrano che la decomposizione in dominio frequenziale (DCT) con modellazione slow–fast migliora la coerenza temporale e riduce l’errore MPJPE.\nIl problema è formulato come: dato un segmento osservato \\(X_{1:T_{in}}\\), predire le configurazioni future \\(Y_{1:T_{out}}\\).",
     "crumbs": [
-      "hands 3D (1)"
+      "Moto Articolato 3D",
+      "Hands 3D (1): Forecasting"
     ]
   },
   {
     "objectID": "hands1.html#contesto",
     "href": "hands1.html#contesto",
-    "title": "hands 3D (1)",
-    "section": "Contesto",
-    "text": "Contesto\nLa predizione dell’articolazione 3D della mano è un problema emergente distinto dal full-body motion forecasting.\nLa mano presenta:\n\ndinamiche ad alta dimensionalità (oltre 20 DOF),\ncoesistenza di movimenti lenti globali (polso/palmo),\nmovimenti rapidi e asincroni delle dita.\n\nRecenti lavori mostrano che la decomposizione in dominio frequenziale (DCT) con modellazione slow–fast migliora la coerenza temporale e riduce l’errore MPJPE.\nIl problema è formulato come:\nDato un segmento osservato \\(X_{1:T_{in}}\\), predire le configurazioni future \\(Y_{1:T_{out}}\\).",
+    "title": "Hands 3D (1): Forecasting",
+    "section": "",
+    "text": "dinamiche ad alta dimensionalità (oltre 20 DOF);\ncoesistenza di movimenti lenti globali (polso/palmo);\nmovimenti rapidi e asincroni delle dita.",
     "crumbs": [
-      "hands 3D (1)"
+      "Moto Articolato 3D",
+      "Hands 3D (1): Forecasting"
     ]
   },
   {
-    "objectID": "hands1.html#obiettivo",
-    "href": "hands1.html#obiettivo",
-    "title": "hands 3D (1)",
-    "section": "Obiettivo",
-    "text": "Obiettivo\nProgettare e validare un modello di forecasting 3D della mano che:\n\nDisentangli dinamiche slow (wrist/palm) e fast (finger articulation).\nOperi in dominio DCT con gating adattivo.\nMantenga efficienza computazionale real-time.\nMigliori la coerenza biomeccanica delle traiettorie predette.",
+    "objectID": "hands1.html#obiettivi",
+    "href": "hands1.html#obiettivi",
+    "title": "Hands 3D (1): Forecasting",
+    "section": "Obiettivi",
+    "text": "Obiettivi\nProgettare e validare un modello di forecasting 3D della mano che:\n\nDisentangli dinamiche slow (wrist/palm) e fast (finger articulation).\nOperi in dominio DCT con gating adattivo.\nMantenga efficienza computazionale real-time.\nMigliori la coerenza biomeccanica delle traiettorie predette.",
     "crumbs": [
-      "hands 3D (1)"
+      "Moto Articolato 3D",
+      "Hands 3D (1): Forecasting"
     ]
   },
   {
     "objectID": "hands1.html#attività",
     "href": "hands1.html#attività",
-    "title": "hands 3D (1)",
+    "title": "Hands 3D (1): Forecasting",
     "section": "Attività",
-    "text": "Attività\n\nFormalizzazione del problema\n\nRappresentazione traiettorie \\(P_{1:T} \\in \\mathbb{R}^{N \\times T}\\)\nResidual prediction rispetto all’ultimo frame osservato.\n\nProgettazione architettura\n\nProiezione DCT tipo-II\nDual-path slow/fast\nSigmoid spectral gates: \\[\ng_s(\\nu), \\quad g_f(\\nu)\n\\]\nFusione convessa learnable: \\[\n\\hat{C} = m \\odot \\hat{C}_s + (1-m)\\odot \\hat{C}_f\n\\]\n\nFunzione di costo\n\nMPJPE\nRegularizzazione lunghezze ossee\nCoerenza velocità articolare\n\nValutazione sperimentale\n\nDataset pubblici (AssemblyHands, H2O, FPHA, BigHand2.2M)\nAnalisi ablation (numero coefficienti DCT, rimozione gating, ecc.)\nConfronto con MLP, Transformer, GNN.",
+    "text": "Attività\n\nFormalizzazione del problema\n\nRappresentazione delle traiettorie \\(P_{1:T} \\in \\mathbb{R}^{N \\times T}\\).\nResidual prediction rispetto all’ultimo frame osservato.\n\nProgettazione architettura\n\nProiezione DCT tipo-II.\nDual-path slow/fast.\nSigmoid spectral gates: \\[\ng_s(\\nu), \\quad g_f(\\nu)\n\\]\nFusione convessa apprendibile: \\[\n\\hat{C} = m \\odot \\hat{C}_s + (1-m)\\odot \\hat{C}_f\n\\]\n\nFunzione di costo\n\nMPJPE.\nRegolarizzazione delle lunghezze ossee.\nCoerenza della velocità articolare.\n\nValutazione sperimentale\n\nDataset pubblici (AssemblyHands, H2O, FPHA, BigHand2.2M).\nAnalisi ablation (numero di coefficienti DCT, rimozione del gating, ecc.).\nConfronto con MLP, Transformer e GNN.",
     "crumbs": [
-      "hands 3D (1)"
+      "Moto Articolato 3D",
+      "Hands 3D (1): Forecasting"
     ]
   },
   {
     "objectID": "hands1.html#risultati-attesi",
     "href": "hands1.html#risultati-attesi",
-    "title": "hands 3D (1)",
+    "title": "Hands 3D (1): Forecasting",
     "section": "Risultati Attesi",
-    "text": "Risultati Attesi\n\nRiduzione MPJPE rispetto a baseline MLP/Transformer.\nMaggiore coerenza temporale nelle traiettorie.\nDimostrazione che la decomposizione frequenziale è un bias efficace.\nModello lightweight (&lt;5 ms latency).",
+    "text": "Risultati Attesi\n\nRiduzione dell’errore MPJPE rispetto a baseline MLP/Transformer.\nMaggiore coerenza temporale nelle traiettorie.\nDimostrazione dell’efficacia della decomposizione frequenziale come inductive bias.\nModello lightweight (latenza \\(&lt; 5\\text{ ms}\\)).",
     "crumbs": [
-      "hands 3D (1)"
+      "Moto Articolato 3D",
+      "Hands 3D (1): Forecasting"
     ]
   },
   {
     "objectID": "hands1.html#impatto",
     "href": "hands1.html#impatto",
-    "title": "hands 3D (1)",
+    "title": "Hands 3D (1): Forecasting",
     "section": "Impatto",
     "text": "Impatto\n\nApplicazioni in robotica collaborativa.\nAnticipazione del grasp.\nHuman–robot interaction.\nTelemanipolazione e realtà virtuale.",
     "crumbs": [
-      "hands 3D (1)"
+      "Moto Articolato 3D",
+      "Hands 3D (1): Forecasting"
     ]
   },
   {
     "objectID": "hands2.html",
     "href": "hands2.html",
-    "title": "Hands 3D (2)",
+    "title": "Hands 3D (2): Azioni",
     "section": "",
-    "text": "Titolo: Classificazione delle Azioni delle Mani tramite Modellazione Multi-Scala e Analisi Spettrale",
+    "text": "Contesto\nLa classificazione delle azioni della mano (es. pick, rotate, unscrew, remove) è cruciale per:\nLe azioni della mano sono caratterizzate da:\nLa modellazione frequenziale slow–fast ha mostrato efficacia nella cattura delle dinamiche articolari.",
     "crumbs": [
-      "Hands 3D (2)"
+      "Moto Articolato 3D",
+      "Hands 3D (2): Azioni"
     ]
   },
   {
     "objectID": "hands2.html#contesto",
     "href": "hands2.html#contesto",
-    "title": "Hands 3D (2)",
-    "section": "Contesto",
-    "text": "Contesto\nLa classificazione delle azioni della mano (es. pick, rotate, unscrew, remove) è cruciale per:\n\nriconoscimento di attività egocentriche,\nrobotica assistiva,\nmonitoraggio comportamentale,\nambienti smart healthcare.\n\nLe azioni della mano sono caratterizzate da:\n\npattern temporali multi-scala,\ncomponenti lente (configurazione globale),\ncomponenti veloci (micro-articolazioni delle dita).\n\nLa modellazione frequenziale slow–fast ha mostrato efficacia nella cattura delle dinamiche articolari.",
+    "title": "Hands 3D (2): Azioni",
+    "section": "",
+    "text": "riconoscimento di attività egocentriche;\nrobotica assistiva;\nmonitoraggio comportamentale;\nambienti smart healthcare.\n\n\n\npattern temporali multi-scala;\ncomponenti lente (configurazione globale);\ncomponenti veloci (micro-articolazioni delle dita).",
     "crumbs": [
-      "Hands 3D (2)"
+      "Moto Articolato 3D",
+      "Hands 3D (2): Azioni"
     ]
   },
   {
-    "objectID": "hands2.html#obiettivo",
-    "href": "hands2.html#obiettivo",
-    "title": "Hands 3D (2)",
-    "section": "Obiettivo",
-    "text": "Obiettivo\nSviluppare un sistema di classificazione delle azioni delle mani che:\n\nUtilizzi decomposizione spettrale multi-scala.\nCombini informazioni lente e rapide.\nMigliori robustezza in scenari egocentrici.\nSia efficiente per applicazioni real-time.",
+    "objectID": "hands2.html#obiettivi",
+    "href": "hands2.html#obiettivi",
+    "title": "Hands 3D (2): Azioni",
+    "section": "Obiettivi",
+    "text": "Obiettivi\nSviluppare un sistema di classificazione delle azioni delle mani che:\n\nUtilizzi decomposizione spettrale multi-scala.\nCombini informazioni lente e rapide.\nMigliori la robustezza in scenari egocentrici.\nSia efficiente per applicazioni real-time.",
     "crumbs": [
-      "Hands 3D (2)"
+      "Moto Articolato 3D",
+      "Hands 3D (2): Azioni"
     ]
   },
   {
     "objectID": "hands2.html#attività",
     "href": "hands2.html#attività",
-    "title": "Hands 3D (2)",
+    "title": "Hands 3D (2): Azioni",
     "section": "Attività",
-    "text": "Attività\n\nPreprocessing\n\nNormalizzazione wrist-centered.\nSegmentazione temporale.\nProiezione DCT delle traiettorie articolari.\n\nArchitettura\n\nFeature extraction slow/fast.\nGating frequenziale adattivo.\nAggregazione temporale (MLP o temporal pooling).\nTest confronto con:\n\nLSTM\nTransformer\nGNN\n\n\nLoss e Metriche\n\nCross-Entropy loss\nAccuracy\nF1-score\nConfusion matrix per analisi errori.\n\nAnalisi interpretabilità\n\nStudio frequenze discriminanti per ogni azione.\nSaliency su giunti più rilevanti.",
+    "text": "Attività\n\nPreprocessing\n\nNormalizzazione wrist-centered.\nSegmentazione temporale.\nProiezione DCT delle traiettorie articolari.\n\nArchitettura\n\nFeature extraction slow/fast.\nGating frequenziale adattivo.\nAggregazione temporale (MLP o temporal pooling).\nConfronto con:\n\nLSTM;\nTransformer;\nGNN.\n\n\nLoss e metriche\n\nCross-Entropy loss.\nAccuracy e F1-score.\nMatrice di confusione per analisi degli errori.\n\nAnalisi di interpretabilità\n\nStudio delle frequenze discriminanti per ogni azione.\nSaliency sui giunti più rilevanti.",
     "crumbs": [
-      "Hands 3D (2)"
+      "Moto Articolato 3D",
+      "Hands 3D (2): Azioni"
     ]
   },
   {
     "objectID": "hands2.html#risultati-attesi",
     "href": "hands2.html#risultati-attesi",
-    "title": "Hands 3D (2)",
+    "title": "Hands 3D (2): Azioni",
     "section": "Risultati Attesi",
-    "text": "Risultati Attesi\n\nMiglioramento accuracy rispetto a modelli puramente temporali.\nIdentificazione di firme spettrali caratteristiche per azioni specifiche.\nSistema efficiente per embedded deployment.",
+    "text": "Risultati Attesi\n\nMiglioramento dell’accuracy rispetto a modelli puramente temporali.\nIdentificazione di firme spettrali caratteristiche per azioni specifiche.\nSistema efficiente per embedded deployment.",
     "crumbs": [
-      "Hands 3D (2)"
+      "Moto Articolato 3D",
+      "Hands 3D (2): Azioni"
     ]
   },
   {
     "objectID": "hands2.html#impatto",
     "href": "hands2.html#impatto",
-    "title": "Hands 3D (2)",
+    "title": "Hands 3D (2): Azioni",
     "section": "Impatto",
-    "text": "Impatto\n\nAnalisi comportamento umano.\nMonitoraggio riabilitazione motoria.\nRiconoscimento attività manuali in ambito sanitario.\nApplicazioni AR/VR e gaming.",
+    "text": "Impatto\n\nAnalisi del comportamento umano.\nMonitoraggio della riabilitazione motoria.\nRiconoscimento di attività manuali in ambito sanitario.\nApplicazioni AR/VR e gaming.",
     "crumbs": [
-      "Hands 3D (2)"
+      "Moto Articolato 3D",
+      "Hands 3D (2): Azioni"
+    ]
+  },
+  {
+    "objectID": "motion_interaction.html",
+    "href": "motion_interaction.html",
+    "title": "Moto 3D (1): Interazione 3D",
+    "section": "",
+    "text": "Contesto\nLa maggior parte dei modelli di predizione del moto articolato 3D tratta un singolo scheletro isolato in coordinate euclidee \\(\\mathbb{R}^{3J}\\), trascurando sia la rigidità anatomica delle ossa (bone-length drift) sia il contesto fisico dell’interazione. Negli scenari realistici — manipolazione bimanuale, interazione mano–oggetto, supporto su piani d’appoggio o interazione diadica tra due persone — più catene cinematiche indipendenti evolvono in modo fortemente accoppiato.\nDue strumenti geometrici offrono un inductive bias naturale per questo problema:",
+    "crumbs": [
+      "Moto Articolato 3D",
+      "Moto 3D (1): Interazione 3D"
+    ]
+  },
+  {
+    "objectID": "motion_interaction.html#contesto",
+    "href": "motion_interaction.html#contesto",
+    "title": "Moto 3D (1): Interazione 3D",
+    "section": "",
+    "text": "embedding iperbolici (su iperboloide o palla di Poincaré), che rappresentano alberi e foreste cinematiche multi-radice catturando la co-articolazione tra arti distinti e tra agenti diversi;\nAlgebra Geometrica Proiettiva (PGA) \\(\\mathrm{Cl}^+(3,0,1)\\), che unifica rotazioni e traslazioni rigide su \\(\\mathrm{SE}(3)\\) mediante motori e permette di esprimere in modo diretto punti, rette e piani di contatto con la scena e gli oggetti.",
+    "crumbs": [
+      "Moto Articolato 3D",
+      "Moto 3D (1): Interazione 3D"
+    ]
+  },
+  {
+    "objectID": "motion_interaction.html#obiettivi",
+    "href": "motion_interaction.html#obiettivi",
+    "title": "Moto 3D (1): Interazione 3D",
+    "section": "Obiettivi",
+    "text": "Obiettivi\nLa proposta è strutturata in modo modulare, con un obiettivo base accessibile e possibili estensioni avanzate:\n\nObiettivo base: adattare e valutare una pipeline di predizione con cinematica diretta (FK) esatta (lunghezze ossee invarianti) su uno scenario di interazione multi-radice (manipolazione bimanuale oppure interazione diadica tra due persone), confrontandola con baseline euclidee.\nEstensioni opzionali:\n\nIntegrare vincoli geometrici semplici di contatto con la scena (es. piano del tavolo / suolo, posa 3D o bounding box di oggetti manipolati) sfruttando distanze/incidenze in \\(\\mathrm{SE}(3)\\) o PGA.\nIntrodurre termini di penalizzazione o barriere per ridurre compenetrazioni mano–mano, mano–oggetto o tra due agenti.\nAnalizzare l’attenzione cross-arto / cross-agente per quantificare il grado di coordinazione durante l’interazione.",
+    "crumbs": [
+      "Moto Articolato 3D",
+      "Moto 3D (1): Interazione 3D"
+    ]
+  },
+  {
+    "objectID": "motion_interaction.html#attività",
+    "href": "motion_interaction.html#attività",
+    "title": "Moto 3D (1): Interazione 3D",
+    "section": "Attività",
+    "text": "Attività\n\nFamiliarizzazione e setup sperimentale\n\nStudio della rappresentazione cinematica multi-radice e del codice base sviluppato in laboratorio.\nSelezione di uno scenario focale tra: manipolazione bimanuale (AssemblyHands, H2O) o interazione diadica (NTU-RGB+D 50J).\n\nBaseline e modello geometrico\n\nImplementazione/esecuzione di baseline euclidee (coordinate 3D non vincolate) e confronto con un modello FK a lunghezza ossea invariante.\nValutazione quantitativa di accuratezza globale e relativa tra le due radici (es. distanza relativa tra polsi o tra bacini).\n\nModellazione dell’interazione e dei contatti\n\nAggiunta di informazioni geometriche sull’oggetto/scena (piani d’appoggio, centroidi o pose 3D di oggetti) nel condizionamento del modello.\nDefinizione di una loss leggera di contatto / anti-compenetrazione (o incidenza punto–piano in PGA).\n\nValutazione quantitativa e qualitativa\n\nMetriche: ADE/FDE deterministico e Best-of-K, bone-length drift, errore di posizione relativa, tasso di penetrazione / errore di contatto.\nVisualizzazioni 3D qualitative di casi di successo e di fallimento.",
+    "crumbs": [
+      "Moto Articolato 3D",
+      "Moto 3D (1): Interazione 3D"
+    ]
+  },
+  {
+    "objectID": "motion_interaction.html#risultati-attesi",
+    "href": "motion_interaction.html#risultati-attesi",
+    "title": "Moto 3D (1): Interazione 3D",
+    "section": "Risultati Attesi",
+    "text": "Risultati Attesi\n\nConfronto chiaro e riproducibile tra approcci euclidei e geometrici in scenari di interazione 3D.\nRiduzione del drift anatomico (prossimo a zero con FK esatta) e maggiore coerenza spaziale nei contatti mano–mano, mano–oggetto o inter-persona.\nCodice modulare e visualizzazioni 3D utili per l’estensione a scenari reali (AR/VR o robotica).",
+    "crumbs": [
+      "Moto Articolato 3D",
+      "Moto 3D (1): Interazione 3D"
+    ]
+  },
+  {
+    "objectID": "motion_interaction.html#impatto",
+    "href": "motion_interaction.html#impatto",
+    "title": "Moto 3D (1): Interazione 3D",
+    "section": "Impatto",
+    "text": "Impatto\n\nCollaborazione uomo–robot (handover, assemblaggio condiviso, anticipazione del grasp).\nRealtà aumentata/virtuale e interazione naturale bimanuale con oggetti 3D.\nAnalisi del comportamento sociale e dell’interazione interpersonale.",
+    "crumbs": [
+      "Moto Articolato 3D",
+      "Moto 3D (1): Interazione 3D"
+    ]
+  },
+  {
+    "objectID": "motion_interaction.html#riferimenti-e-materiali",
+    "href": "motion_interaction.html#riferimenti-e-materiali",
+    "title": "Moto 3D (1): Interazione 3D",
+    "section": "Riferimenti e Materiali",
+    "text": "Riferimenti e Materiali\n\nAgnelli, Grossi, e Lin (2026b) — decomposizione frequenziale slow–fast per il forecasting della mano 3D.\nAgnelli, Grossi, e Lin (2026a) — diffusione residua anisotropa in dominio spaziale e frequenziale.\nSuite pubblica di benchmark: structured-priors-3d-hand-motion-forecasting.\nCodice prototipale e note metodologiche interne sui modelli in algebra geometrica e varietà prodotto saranno forniti dal PHuSe Lab all’avvio della tesi.\n\nPer i dettagli bibliografici completi si veda la sezione Bibliografia.\n\n\n\n\nAgnelli, Francesco, Giuliano Grossi, e Jianyi Lin. 2026a. «Forecasting 3D Hand Motion with Spatial and Frequency Anisotropic Residual Diffusion». In Proceedings of the European Conference on Computer Vision Workshops (ECCVW).\n\n\n———. 2026b. «Slow–Fast Frequency Decomposition for Forecasting Human Hand Articulation». Pattern Recognition Letters 210: 96–101. https://doi.org/10.1016/j.patrec.2026.09.041.",
+    "crumbs": [
+      "Moto Articolato 3D",
+      "Moto 3D (1): Interazione 3D"
+    ]
+  },
+  {
+    "objectID": "motion_recognition.html",
+    "href": "motion_recognition.html",
+    "title": "Moto 3D (2): Riconoscimento",
+    "section": "",
+    "text": "Contesto\nGli encoder sviluppati per la predizione generativa del moto 3D apprendono rappresentazioni compatte e fisicamente informate della cinematica umana: relazioni gerarchiche tra giunti in spazio iperbolico (\\(\\mathbb{B}_\\kappa^d\\) o iperboloide di Lorentz), coefficienti spettrali DCT che separano movimenti globali lenti da micro-articolazioni rapide, velocità angolari intrinseche su \\(\\mathrm{SO}(3)\\) e un profilo temporale di esecuzione (clock) che descrive il ritmo dell’azione sulla varietà di Fisher–Rao \\(\\mathbb{S}_+^{H-1}\\).\nTali rappresentazioni sono naturalmente adatte a compiti di riconoscimento e classificazione di azioni e gesti 3D (mani singole, manipolazione bimanuale o corpo intero), ma finora sono state esplorate quasi esclusivamente per il forecasting. In particolare, disaccoppiare la geometria della traiettoria dalla velocità di esecuzione permette una classificazione più robusta quando lo stesso gesto viene eseguito più lentamente o più rapidamente da soggetti diversi.",
+    "crumbs": [
+      "Moto Articolato 3D",
+      "Moto 3D (2): Riconoscimento"
+    ]
+  },
+  {
+    "objectID": "motion_recognition.html#obiettivi",
+    "href": "motion_recognition.html#obiettivi",
+    "title": "Moto 3D (2): Riconoscimento",
+    "section": "Obiettivi",
+    "text": "Obiettivi\n\nObiettivo base: valutare se le feature geometriche e spettrali non euclidee migliorano la classificazione di azioni 3D rispetto a rappresentazioni euclidee standard, applicando una testa di classificazione semplice (lineare o MLP) su uno o due dataset pubblici.\nEstensioni opzionali:\n\nEarly action recognition (anticipazione): classificare l’azione osservando solo un prefisso temporale parziale (es. 20%, 40%, 60%, 80% della sequenza).\nTransfer / pre-training auto-supervisionato: confrontare un encoder addestrato from scratch con uno pre-addestrato sul compito di motion forecasting (anche in regime few-shot con poche etichette).\nRobustezza alla velocità e interpretabilità: testare l’invarianza a riscalamenti temporali e analizzare saliency su giunti, frequenze DCT e profilo di clock.",
+    "crumbs": [
+      "Moto Articolato 3D",
+      "Moto 3D (2): Riconoscimento"
+    ]
+  },
+  {
+    "objectID": "motion_recognition.html#attività",
+    "href": "motion_recognition.html#attività",
+    "title": "Moto 3D (2): Riconoscimento",
+    "section": "Attività",
+    "text": "Attività\n\nPreparazione dei dataset e protocollo\n\nSelezione di uno o due benchmark pubblici tra: FPHA, H2O, AssemblyHands (azioni manuali/bimanuali) e NTU-RGB+D (azioni full-body e diadiche).\nDefinizione di split riproducibili (cross-subject / cross-view) e di eventuali prefissi temporali per early recognition.\n\nEstrazione di feature e confronto rappresentazioni\n\nConfronto sistematico tra input in coordinate 3D euclidee, feature spettrali DCT, embedding gerarchici iperbolici e feature di velocità/ritmo (clock).\nImplementazione di classificatori leggeri (MLP, temporal pooling, linear probing) sopra gli encoder esistenti.\n\nStudio di ablation e robustezza\n\nValutazione con variazioni sintetiche di velocità di esecuzione (time warping / sottocampionamento) e rotazioni globali della camera.\nAnalisi dell’impatto del pre-training tramite forecasting in presenza di dati etichettati ridotti.\n\nAnalisi degli errori e interpretabilità\n\nMetriche: Accuracy (Top-1 / Top-5), Macro F1-score, matrice di confusione, curva Accuracy vs percentuale di sequenza osservata, latenza di inferenza.\nIdentificazione delle coppie di azioni più confuse e delle componenti (giunti/frequenze) più discriminanti.",
+    "crumbs": [
+      "Moto Articolato 3D",
+      "Moto 3D (2): Riconoscimento"
+    ]
+  },
+  {
+    "objectID": "motion_recognition.html#risultati-attesi",
+    "href": "motion_recognition.html#risultati-attesi",
+    "title": "Moto 3D (2): Riconoscimento",
+    "section": "Risultati Attesi",
+    "text": "Risultati Attesi\n\nStudio sperimentale chiaro sull’efficacia delle rappresentazioni geometriche per il riconoscimento di azioni 3D.\nClassificatore compatto, veloce (real-time) e resistente a variazioni di velocità e orientamento.\nAnalisi interpretabile delle firme cinematiche e spettrali associate alle diverse classi di gesto/azione.",
+    "crumbs": [
+      "Moto Articolato 3D",
+      "Moto 3D (2): Riconoscimento"
+    ]
+  },
+  {
+    "objectID": "motion_recognition.html#impatto",
+    "href": "motion_recognition.html#impatto",
+    "title": "Moto 3D (2): Riconoscimento",
+    "section": "Impatto",
+    "text": "Impatto\n\nInterfacce gestuali 3D per realtà aumentata/virtuale e controllo hands-free.\nMonitoraggio di attività in ambito riabilitativo, ergonomico e smart healthcare.\nRiconoscimento di procedure manuali e assemblaggio in contesti industriali assistiti.",
+    "crumbs": [
+      "Moto Articolato 3D",
+      "Moto 3D (2): Riconoscimento"
+    ]
+  },
+  {
+    "objectID": "motion_recognition.html#riferimenti-e-materiali",
+    "href": "motion_recognition.html#riferimenti-e-materiali",
+    "title": "Moto 3D (2): Riconoscimento",
+    "section": "Riferimenti e Materiali",
+    "text": "Riferimenti e Materiali\n\nAgnelli, Grossi, e Lin (2026b) — decomposizione frequenziale slow–fast per il moto della mano 3D.\nAgnelli, Grossi, e Lin (2026a) — rappresentazioni spettrali e diffusione per il forecasting articolato.\nSuite pubblica di riferimento: structured-priors-3d-hand-motion-forecasting.\nCodice e pesi prototipali degli encoder geometrici saranno messi a disposizione dal PHuSe Lab.\n\nPer i dettagli bibliografici completi si veda la sezione Bibliografia.\n\n\n\n\nAgnelli, Francesco, Giuliano Grossi, e Jianyi Lin. 2026a. «Forecasting 3D Hand Motion with Spatial and Frequency Anisotropic Residual Diffusion». In Proceedings of the European Conference on Computer Vision Workshops (ECCVW).\n\n\n———. 2026b. «Slow–Fast Frequency Decomposition for Forecasting Human Hand Articulation». Pattern Recognition Letters 210: 96–101. https://doi.org/10.1016/j.patrec.2026.09.041.",
+    "crumbs": [
+      "Moto Articolato 3D",
+      "Moto 3D (2): Riconoscimento"
+    ]
+  },
+  {
+    "objectID": "motion_occlusion.html",
+    "href": "motion_occlusion.html",
+    "title": "Moto 3D (3): Occlusioni",
+    "section": "",
+    "text": "Contesto\nNei benchmark di laboratorio (optical motion capture), gli scheletri 3D sono puliti e completi. Al contrario, nelle acquisizioni reali da camere RGB o sensori RGB-D (es. Kinect, camere egocentriche durante la manipolazione di oggetti), il segnale presenta frequentemente:\nI modelli basati su cinematica diretta (FK) esatta, sintesi spettrale liscia (DCT in algebra di Lie) e clock temporali monotoni garantiscono nativamente la validità anatomica delle pose prodotte; tuttavia, in presenza di osservazioni rumorose o incomplete, è necessario stimare in modo robusto le lunghezze ossee dai soli frame affidabili e combinare la varietà rigida con un modello di incertezza del sensore.",
+    "crumbs": [
+      "Moto Articolato 3D",
+      "Moto 3D (3): Occlusioni"
+    ]
+  },
+  {
+    "objectID": "motion_occlusion.html#contesto",
+    "href": "motion_occlusion.html#contesto",
+    "title": "Moto 3D (3): Occlusioni",
+    "section": "",
+    "text": "auto-occlusioni e occlusioni da oggetti (es. dita coperte dal palmo o dall’utensile impugnato);\nblackout temporali di uno o più frame dovuti a perdita di tracking;\nrumore di misura che viola la rigidità anatomica delle ossa.",
+    "crumbs": [
+      "Moto Articolato 3D",
+      "Moto 3D (3): Occlusioni"
+    ]
+  },
+  {
+    "objectID": "motion_occlusion.html#obiettivi",
+    "href": "motion_occlusion.html#obiettivi",
+    "title": "Moto 3D (3): Occlusioni",
+    "section": "Obiettivi",
+    "text": "Obiettivi\n\nObiettivo base: progettare un protocollo riproducibile di occlusione e rumore su dataset pubblici 3D e valutare la capacità di un modello con prior geometrico/FK di ricostruire i giunti mancanti (inpainting) e predire il futuro (forecasting), confrontandolo con interpolazioni semplici e baseline euclidee.\nEstensioni opzionali:\n\nIntrodurre maschere di visibilità e pesi di confidenza per giunto nell’encoder e nella funzione di costo (es. likelihood di osservazione attorno alla varietà a lunghezze ossee costanti \\(\\mathcal{M}_{\\ell(X)}\\)).\nGestire l’incertezza delle parti occluse generando ipotesi multiple plausibili (Best-of-K) coerenti con la parte visibile dello scheletro.\nValutare il comportamento su rumore RGB-D reale (es. NTU-RGB+D) oltre che su corruzioni sintetiche controllate.",
+    "crumbs": [
+      "Moto Articolato 3D",
+      "Moto 3D (3): Occlusioni"
+    ]
+  },
+  {
+    "objectID": "motion_occlusion.html#attività",
+    "href": "motion_occlusion.html#attività",
+    "title": "Moto 3D (3): Occlusioni",
+    "section": "Attività",
+    "text": "Attività\n\nDefinizione del benchmark di degrado\n\nImplementazione di schemi realistici di corruzione su dataset pubblici (AssemblyHands, H2O, Human3.6M, NTU-RGB+D):\n\ndropout casuale di singoli giunti;\nocclusione strutturata di intere dita o di un arto;\nblackout di finestre temporali contigue;\nrumore spaziale additivo e outlier di tracking.\n\n\nAdattamento della pipeline di ricostruzione e predizione\n\nStima robusta (mediana) delle lunghezze ossee sui soli segmenti visibili e non corrotti.\nModifica dell’encoder (mascheramento in ingresso / token di visibilità) e della loss (pesata per confidenza / visibilità).\n\nModello di osservazione per sensori rumorosi\n\nConfronto tra vincolo rigido puro e formulazione con observation likelihood (che separa lo stato anatomico latente dalla misura rumorosa del sensore).\n\nValutazione sperimentale\n\nAnalisi delle curve di degrado al crescere della percentuale di occlusione (es. 10%–50%).\nMetriche distinte su giunti visibili vs occlusi: MPJPE, ADE/FDE, Best-of-K, bone-length drift, fluidità temporale (velocity/acceleration error).",
+    "crumbs": [
+      "Moto Articolato 3D",
+      "Moto 3D (3): Occlusioni"
+    ]
+  },
+  {
+    "objectID": "motion_occlusion.html#risultati-attesi",
+    "href": "motion_occlusion.html#risultati-attesi",
+    "title": "Moto 3D (3): Occlusioni",
+    "section": "Risultati Attesi",
+    "text": "Risultati Attesi\n\nBenchmark modulare e riutilizzabile per testare la robustezza alle occlusioni di modelli di moto 3D.\nMiglioramento netto rispetto a interpolazione lineare/spline e reti euclidee, azzerando deformazioni anatomiche implausibili.\nAnalisi chiara del compromesso tra rigidità esatta e adattamento al rumore di sensore.",
+    "crumbs": [
+      "Moto Articolato 3D",
+      "Moto 3D (3): Occlusioni"
+    ]
+  },
+  {
+    "objectID": "motion_occlusion.html#impatto",
+    "href": "motion_occlusion.html#impatto",
+    "title": "Moto 3D (3): Occlusioni",
+    "section": "Impatto",
+    "text": "Impatto\n\nApplicabilità concreta di modelli di tracking e forecasting 3D con camere economiche e in ambienti non controllati.\nMaggiore affidabilità per interazione egocentrica mano–oggetto, tele-riabilitazione domiciliare e visori AR/VR.",
+    "crumbs": [
+      "Moto Articolato 3D",
+      "Moto 3D (3): Occlusioni"
+    ]
+  },
+  {
+    "objectID": "motion_occlusion.html#riferimenti-e-materiali",
+    "href": "motion_occlusion.html#riferimenti-e-materiali",
+    "title": "Moto 3D (3): Occlusioni",
+    "section": "Riferimenti e Materiali",
+    "text": "Riferimenti e Materiali\n\nAgnelli, Grossi, e Lin (2026b) — modellazione spettrale slow–fast per la mano 3D.\nAgnelli, Grossi, e Lin (2026a) — diffusione residua anisotropa per forecasting della mano.\nRepository di riferimento: structured-priors-3d-hand-motion-forecasting.\nModelli geometrici base del PHuSe Lab forniti per la sperimentazione.\n\nPer i dettagli bibliografici completi si veda la sezione Bibliografia.\n\n\n\n\nAgnelli, Francesco, Giuliano Grossi, e Jianyi Lin. 2026a. «Forecasting 3D Hand Motion with Spatial and Frequency Anisotropic Residual Diffusion». In Proceedings of the European Conference on Computer Vision Workshops (ECCVW).\n\n\n———. 2026b. «Slow–Fast Frequency Decomposition for Forecasting Human Hand Articulation». Pattern Recognition Letters 210: 96–101. https://doi.org/10.1016/j.patrec.2026.09.041.",
+    "crumbs": [
+      "Moto Articolato 3D",
+      "Moto 3D (3): Occlusioni"
+    ]
+  },
+  {
+    "objectID": "motion_gaze.html",
+    "href": "motion_gaze.html",
+    "title": "Moto 3D (4): Controllo Gaze",
+    "section": "",
+    "text": "Contesto\nNella coordinazione visuo-motoria umana, lo sguardo (eye gaze) anticipa l’azione motoria di centinaia di millisecondi: prima di afferrare un oggetto, spostarsi in una stanza o avviare una sequenza di assemblaggio, fissiamo il punto di interesse. Quando un modello generativo predice il futuro partendo dalla sola storia scheletrica, molte intenzioni restano intrinsecamente ambigue.\nNei moderni visori AR/VR e dispositivi egocentrici (es. smart glasses), il raggio 3D di gaze è disponibile in tempo reale. Integrarlo all’interno di un’architettura geometrica per il moto 3D consente un controllo naturale e intuitivo su due livelli:",
+    "crumbs": [
+      "Moto Articolato 3D",
+      "Moto 3D (4): Controllo Gaze"
+    ]
+  },
+  {
+    "objectID": "motion_gaze.html#contesto",
+    "href": "motion_gaze.html#contesto",
+    "title": "Moto 3D (4): Controllo Gaze",
+    "section": "",
+    "text": "spaziale / intenzionale: orientare la scelta della modalità nel prior latente a mistura verso l’oggetto o la direzione fissata;\ntemporale: modulare il ritmo di esecuzione (clock) distinguendo tra esplorazione/esitazione visiva e avvio deciso del movimento.",
+    "crumbs": [
+      "Moto Articolato 3D",
+      "Moto 3D (4): Controllo Gaze"
+    ]
+  },
+  {
+    "objectID": "motion_gaze.html#obiettivi",
+    "href": "motion_gaze.html#obiettivi",
+    "title": "Moto 3D (4): Controllo Gaze",
+    "section": "Obiettivi",
+    "text": "Obiettivi\n\nObiettivo base: integrare il vettore 3D di gaze (o il punto di fissazione stimato) come segnale di condizionamento leggero in un modello di predizione del moto 3D con cinematica esatta, quantificando il guadagno rispetto al modello blind (senza sguardo).\nEstensioni opzionali:\n\nConfrontare strategie semplici di fusione: concatenazione, modulazione FiLM e cross-attention tra storia motoria e finestra di gaze.\nCondizionare separatamente la modalità spaziale (prior a mistura) e il ritmo temporale (clock su varietà di Fisher–Rao \\(\\mathbb{S}_+^{H-1}\\)) su indicatori semplici di fissazione e saccade.\nTest di controllo controfattuale: modificare artificialmente la direzione del gaze in inferenza per verificare se la traiettoria 3D generata sterza in modo coerente verso il nuovo target.",
+    "crumbs": [
+      "Moto Articolato 3D",
+      "Moto 3D (4): Controllo Gaze"
+    ]
+  },
+  {
+    "objectID": "motion_gaze.html#attività",
+    "href": "motion_gaze.html#attività",
+    "title": "Moto 3D (4): Controllo Gaze",
+    "section": "Attività",
+    "text": "Attività\n\nAnalisi e preparazione dei dati egocentrici\n\nSelezione di un dataset pubblico contenente pose 3D e eye gaze sincronizzato (es. GIMO, Ego-Exo4D, Aria Digital Twin, HOT3D).\nAllineamento temporale e spaziale tra sistema di riferimento della testa/camera, raggio di gaze 3D e scheletro.\n\nEstrazione di feature semplici dallo sguardo\n\nDirezione unitaria del raggio 3D, velocità angolare oculare (distinzione fissazioni / saccadi) ed eventuale punto di intersezione con scena/oggetti.\nAnalisi esplorativa del ritardo medio (lead time) tra fissazione e movimento della mano o del corpo.\n\nIntegrazione nel modello di forecasting\n\nImplementazione della baseline senza gaze.\nAggiunta dei moduli di condizionamento (concatenazione, FiLM, cross-attention) sul prior latente e, opzionalmente, sul modulo di clock temporale.\n\nValutazione sperimentale e test di controllabilità\n\nMetriche di predizione: ADE/FDE deterministico e Best-of-K a diversi orizzonti temporali (breve, medio e lungo termine), bone-length drift.\nAblation con gaze ritardato, rumoroso o permutato (per misurare il reale contributo informativo) e prove qualitative di controllo controfattuale del target.",
+    "crumbs": [
+      "Moto Articolato 3D",
+      "Moto 3D (4): Controllo Gaze"
+    ]
+  },
+  {
+    "objectID": "motion_gaze.html#risultati-attesi",
+    "href": "motion_gaze.html#risultati-attesi",
+    "title": "Moto 3D (4): Controllo Gaze",
+    "section": "Risultati Attesi",
+    "text": "Risultati Attesi\n\nDimostrazione quantitativa della riduzione di ambiguità a medio/lungo orizzonte grazie al segnale di sguardo.\nConfronto chiaro tra meccanismi leggeri di condizionamento compatibili con esecuzione real-time.\nPrototipo dimostrativo di generazione/anticipazione del moto guidata dal gaze.",
+    "crumbs": [
+      "Moto Articolato 3D",
+      "Moto 3D (4): Controllo Gaze"
+    ]
+  },
+  {
+    "objectID": "motion_gaze.html#impatto",
+    "href": "motion_gaze.html#impatto",
+    "title": "Moto 3D (4): Controllo Gaze",
+    "section": "Impatto",
+    "text": "Impatto\n\nInterazione predittiva e a bassissima latenza in realtà aumentata/virtuale.\nTecnologie assistive e interfacce gaze-driven per utenti con mobilità ridotta.\nRobotica collaborativa capace di anticipare l’intenzione umana prima del contatto fisico.",
+    "crumbs": [
+      "Moto Articolato 3D",
+      "Moto 3D (4): Controllo Gaze"
+    ]
+  },
+  {
+    "objectID": "motion_gaze.html#riferimenti-e-materiali",
+    "href": "motion_gaze.html#riferimenti-e-materiali",
+    "title": "Moto 3D (4): Controllo Gaze",
+    "section": "Riferimenti e Materiali",
+    "text": "Riferimenti e Materiali\n\nAgnelli, Grossi, e Lin (2026b) — modellazione spettrale slow–fast per la predizione del moto della mano.\nAgnelli, Grossi, e Lin (2026a) — forecasting generativo 3D in dominio spaziale e frequenziale.\nSuite pubblica di riferimento: structured-priors-3d-hand-motion-forecasting.\nCodice base dei modelli geometrici e supporto per il preprocessing dei dataset egocentrici a cura del PHuSe Lab.\n\nPer i dettagli bibliografici completi si veda la sezione Bibliografia.\n\n\n\n\nAgnelli, Francesco, Giuliano Grossi, e Jianyi Lin. 2026a. «Forecasting 3D Hand Motion with Spatial and Frequency Anisotropic Residual Diffusion». In Proceedings of the European Conference on Computer Vision Workshops (ECCVW).\n\n\n———. 2026b. «Slow–Fast Frequency Decomposition for Forecasting Human Hand Articulation». Pattern Recognition Letters 210: 96–101. https://doi.org/10.1016/j.patrec.2026.09.041.",
+    "crumbs": [
+      "Moto Articolato 3D",
+      "Moto 3D (4): Controllo Gaze"
+    ]
+  },
+  {
+    "objectID": "motion_theory.html",
+    "href": "motion_theory.html",
+    "title": "Moto 3D (5): Modelli Teorici",
+    "section": "",
+    "text": "Contesto\nIl moto articolato 3D intreccia tre strutture intrinsecamente non euclidee: la gerarchia ad albero dello scheletro (adatta a spazi a curvatura negativa), le trasformazioni rigide dei segmenti anatomici (gruppi di Lie \\(\\mathrm{SO}(3)\\) e \\(\\mathrm{SE}(3)\\)) e il ritmo temporale non stazionario di esecuzione (parametrizzabile come densità/distribuzione monotona).\nL’attività di ricerca del laboratorio esplora due paradigmi complementari:",
+    "crumbs": [
+      "Modelli Geometrici e Teorici",
+      "Moto 3D (5): Modelli Teorici"
+    ]
+  },
+  {
+    "objectID": "motion_theory.html#contesto",
+    "href": "motion_theory.html#contesto",
+    "title": "Moto 3D (5): Modelli Teorici",
+    "section": "",
+    "text": "Algebre di Clifford e Algebra Geometrica Proiettiva (PGA): unificazione di gerarchia iperbolica \\(\\mathrm{Cl}(d,1)\\) e cinematica rigida \\(\\mathrm{Cl}^+(3,0,1)\\) sotto un’unica primitiva algebrica — il prodotto sandwich \\(X \\mapsto S X \\tilde{S}\\) — con sintesi spettrale DCT direttamente in algebra di Lie.\nVarietà prodotto riemanniane e Flow Matching: fattorizzazione esplicita in uno spazio prodotto \\(\\mathbb{B}_\\kappa^{d_s} \\times \\mathrm{SO}(3)^E \\times \\mathbb{S}_+^{H-1}\\), dove il clock temporale è generato in pochi passi tramite Conditional Flow Matching intrinseco con metrica di Fisher–Rao.",
+    "crumbs": [
+      "Modelli Geometrici e Teorici",
+      "Moto 3D (5): Modelli Teorici"
+    ]
+  },
+  {
+    "objectID": "motion_theory.html#obiettivi",
+    "href": "motion_theory.html#obiettivi",
+    "title": "Moto 3D (5): Modelli Teorici",
+    "section": "Obiettivi",
+    "text": "Obiettivi\nLa tesi è concepita con un percorso teorico-sperimentale mirato: in accordo con il relatore, lo studente sceglie uno (o due) tra i seguenti filoni e lo sviluppa rigorosamente, dalla formalizzazione matematica alla verifica controllata in PyTorch:\n\nCarte di rotazione e distorsione temporale: confronto analitico e numerico tra rappresentazioni 6D con ortogonalizzazione di Gram–Schmidt frame-wise, quaternioni, exponential map su \\(\\mathfrak{so}(3)\\) e motori/bivettori in \\(\\mathfrak{spin}(3,0,1)\\), studiandone la stabilità dei gradienti e la distorsione di velocità su orizzonti lunghi.\nGeometria iperbolica per grafi cinematici: confronto tra modelli di Poincaré (\\(\\mathbb{B}_\\kappa^d\\)) e di Lorentz / iperboloide (\\(\\mathcal{H}_\\kappa^d\\)), curvatura fissa vs apprendibile (o multi-curvatura per arto) e ruolo dei termini di olonomia cross-arto.\nGenerazione rapida su varietà (Flow Matching & Optimal Transport): studio di nuovi schemi di integrazione, accoppiamenti geodetici e campi di velocità riemanniani su \\(\\mathrm{SO}(3)^E\\), \\(\\mathrm{SE}(3)\\) o sull’ortante sferico di Fisher–Rao \\(\\mathbb{S}_+^{H-1}\\) per ridurre exposure bias e numero di passi (NFE).\nVincoli anatomici ed equivarianza: integrazione di coni articolari fisiologici (limiti di flessione/torsione) tramite barriere riemanniane o proiezioni differenziabili, e studio della rottura controllata di simmetria (es. parità / gravità rispetto a \\(\\mathrm{SO}(3)\\) e \\(\\mathrm{SE}(3)\\)).\nSintesi tra i due paradigmi: accoppiamento di un decoder rigido in algebra geometrica (PGA) con un clock temporale stocastico di Fisher–Rao.",
+    "crumbs": [
+      "Modelli Geometrici e Teorici",
+      "Moto 3D (5): Modelli Teorici"
+    ]
+  },
+  {
+    "objectID": "motion_theory.html#attività",
+    "href": "motion_theory.html#attività",
+    "title": "Moto 3D (5): Modelli Teorici",
+    "section": "Attività",
+    "text": "Attività\n\nRassegna e formalizzazione matematica\n\nStudio guidato dei fondamenti necessari (varietà riemanniane, gruppi/algebre di Lie oppure algebre di Clifford/PGA, Conditional Flow Matching).\nDefinizione precisa di una proprietà teorica da analizzare (es. invarianza, stabilità del gradiente, bound di errore o distorsione metrica).\n\nPrototipazione controllata\n\nVerifica iniziale su problemi sintetici o a bassa dimensionalità (pendoli articolati, singola catena cinematica, curve geodetiche) per isolare il comportamento matematico.\nImplementazione di un modulo PyTorch pulito, differenziabile e numericamente stabile (es. guardie di Taylor vicino alle singolarità).\n\nValidazione su benchmark reali\n\nIntegrazione del modulo proposto nella codebase del laboratorio e valutazione ablation controllata su dataset standard (es. AssemblyHands, FPHA, Human3.6M, AMASS).\nAnalisi di accuratezza, diversità generativa, drift anatomico, stabilità numerica e costo computazionale.",
+    "crumbs": [
+      "Modelli Geometrici e Teorici",
+      "Moto 3D (5): Modelli Teorici"
+    ]
+  },
+  {
+    "objectID": "motion_theory.html#risultati-attesi",
+    "href": "motion_theory.html#risultati-attesi",
+    "title": "Moto 3D (5): Modelli Teorici",
+    "section": "Risultati Attesi",
+    "text": "Risultati Attesi\n\nFormulazione matematica rigorosa (con dimostrazioni/proposizioni o analisi asintotica) del meccanismo o modello studiato.\nImplementazione PyTorch modulare e numericamente robusta, accompagnata da ablation chiare.\nPossibile contributo a una pubblicazione scientifica del gruppo in ambito AI / Machine Learning / Computer Vision.",
+    "crumbs": [
+      "Modelli Geometrici e Teorici",
+      "Moto 3D (5): Modelli Teorici"
+    ]
+  },
+  {
+    "objectID": "motion_theory.html#impatto",
+    "href": "motion_theory.html#impatto",
+    "title": "Moto 3D (5): Modelli Teorici",
+    "section": "Impatto",
+    "text": "Impatto\n\nAvanzamento metodologico nel Geometric Deep Learning applicato a sistemi dinamici strutturati.\nEstendibilità diretta a domini affini: robotica articolata, biomolecole/proteine, fisica computazionale e grafica 3D.\nOttima preparazione per un percorso di dottorato di ricerca o ruoli R&D in AI.",
+    "crumbs": [
+      "Modelli Geometrici e Teorici",
+      "Moto 3D (5): Modelli Teorici"
+    ]
+  },
+  {
+    "objectID": "motion_theory.html#riferimenti-e-materiali",
+    "href": "motion_theory.html#riferimenti-e-materiali",
+    "title": "Moto 3D (5): Modelli Teorici",
+    "section": "Riferimenti e Materiali",
+    "text": "Riferimenti e Materiali\n\nAgnelli, Grossi, e Lin (2026b) — decomposizione frequenziale slow–fast per il forecasting articolato 3D.\nAgnelli, Grossi, e Lin (2026a) — diffusione residua anisotropa su sequenze 3D.\nSuite pubblica di benchmark: structured-priors-3d-hand-motion-forecasting.\nNote teoriche, preprint interni e codice prototipale forniti dal PHuSe Lab (co-supervisione con i ricercatori del gruppo).\n\nPer i dettagli bibliografici completi si veda la sezione Bibliografia.\n\n\n\n\nAgnelli, Francesco, Giuliano Grossi, e Jianyi Lin. 2026a. «Forecasting 3D Hand Motion with Spatial and Frequency Anisotropic Residual Diffusion». In Proceedings of the European Conference on Computer Vision Workshops (ECCVW).\n\n\n———. 2026b. «Slow–Fast Frequency Decomposition for Forecasting Human Hand Articulation». Pattern Recognition Letters 210: 96–101. https://doi.org/10.1016/j.patrec.2026.09.041.",
+    "crumbs": [
+      "Modelli Geometrici e Teorici",
+      "Moto 3D (5): Modelli Teorici"
     ]
   },
   {
     "objectID": "deep_clustering.html",
     "href": "deep_clustering.html",
-    "title": "Deep clustering",
+    "title": "Deep CircleClustering",
     "section": "",
-    "text": "Titolo: Deep CircleClustering: Integration of Optimisation on \\(S^1\\) in Deep Learning Architectures for Self-Consistent Clustering",
+    "text": "Contesto\nL’algoritmo CircleClustering introduce un paradigma innovativo di clustering non supervisionato basato sulla proiezione dei dati su un cerchio unitario e su un sistema dinamico discreto con dinamica asincrona che converge a un minimo locale di una funzione di costo definita su \\([0, 2\\pi]^L\\).\nI punti chiave dell’approccio sono:\nTuttavia, l’algoritmo opera su una matrice di similarità predefinita e non apprende una rappresentazione ottimale dei dati. Nasce quindi l’idea di integrare CircleClustering come strato strutturale differenziabile all’interno di un modello Deep Learning.",
     "crumbs": [
-      "Deep clustering"
+      "Modelli Geometrici e Teorici",
+      "Deep CircleClustering"
     ]
   },
   {
     "objectID": "deep_clustering.html#contesto",
     "href": "deep_clustering.html#contesto",
-    "title": "Deep clustering",
-    "section": "Contesto",
-    "text": "Contesto\nL’algoritmo CircleClustering introduce un paradigma innovativo di clustering non supervisionato basato sulla proiezione dei dati su un cerchio unitario e su un sistema dinamico discreto con dinamica asincrona che converge a un minimo locale di una funzione di costo definita su \\([0,2\\pi]^L\\)\nI punti chiave dell’approccio sono:\n\nRiduzione della dimensionalità su \\(S^1\\)\nSeparazione geometrica tramite angoli\nInferenza automatica del numero di cluster\nFunzione di Lyapunov come criterio di stabilità\n\nTuttavia, l’algoritmo opera su una matrice di similarità predefinita e non apprende una rappresentazione ottimale dei dati.\nNasce quindi l’idea di integrare CircleClustering come strato strutturale differenziabile all’interno di un modello Deep Learning.",
+    "title": "Deep CircleClustering",
+    "section": "",
+    "text": "riduzione della dimensionalità su \\(S^1\\);\nseparazione geometrica tramite angoli;\ninferenza automatica del numero di cluster;\nfunzione di Lyapunov come criterio di stabilità.",
     "crumbs": [
-      "Deep clustering"
+      "Modelli Geometrici e Teorici",
+      "Deep CircleClustering"
     ]
   },
   {
-    "objectID": "deep_clustering.html#obiettivo",
-    "href": "deep_clustering.html#obiettivo",
-    "title": "Deep clustering",
-    "section": "Obiettivo",
-    "text": "Obiettivo\nProgettare un modello Deep Learning innovativo che:\n\nApprenda uno spazio latente ottimale.\nProietti dinamicamente le embedding su \\(S^1\\).\nIntegri un layer CircleClustering differenziabile.\nOttimizzi congiuntamente rappresentazione e separazione.\nInferisca automaticamente il numero di cluster.",
+    "objectID": "deep_clustering.html#obiettivi",
+    "href": "deep_clustering.html#obiettivi",
+    "title": "Deep CircleClustering",
+    "section": "Obiettivi",
+    "text": "Obiettivi\nProgettare un modello Deep Learning innovativo che:\n\nApprenda uno spazio latente ottimale.\nProietti dinamicamente gli embedding su \\(S^1\\).\nIntegri un layer CircleClustering differenziabile.\nOttimizzi congiuntamente rappresentazione e separazione.\nInferisca automaticamente il numero di cluster.",
     "crumbs": [
-      "Deep clustering"
+      "Modelli Geometrici e Teorici",
+      "Deep CircleClustering"
     ]
   },
   {
     "objectID": "deep_clustering.html#idea-innovativa",
     "href": "deep_clustering.html#idea-innovativa",
-    "title": "Deep clustering",
+    "title": "Deep CircleClustering",
     "section": "Idea Innovativa",
-    "text": "Idea Innovativa\n\n1️⃣ Embedding Learning\nDato un dataset \\(X \\in \\mathbb{R}^{n \\times d}\\):\n\\[\nZ = f_\\theta(X)\n\\]\ndove \\(f_\\theta\\) è una rete neurale.\n\n\n2️⃣ Proiezione angolare learnable\nOgni embedding è mappata in:\n\\[\n\\xi_i = (\\cos \\theta_i, \\sin \\theta_i)\n\\]\ncon:\n\\[\n\\theta_i = g_\\phi(Z_i)\n\\]\ndove \\(g_\\phi\\) è un MLP che produce angoli.\n\n\n3️⃣ Loss Circle-Based\nSi utilizza la funzione costo originale:\n\\[\nJ(\\theta) = \\frac{1}{2} \\sum_{i&lt;j} w_{ij} \\cos(\\theta_i - \\theta_j)\n\\]\nma con \\(w_{ij}\\) appreso dinamicamente:\n\\[\nw_{ij} = \\text{sim}(Z_i, Z_j)\n\\]\nIl modello apprende sia la metrica che la disposizione su \\(S^1\\).\n\n\n4️⃣ Differentiable Circle Optimization\nInvece di aggiornamento asincrono discreto, si usa:\n\nGradient descent su \\(\\theta\\)\nOppure un layer neurale che approssima l’equilibrio dinamico\n\nQuesto rende l’intero sistema end-to-end.",
+    "text": "Idea Innovativa\n\n1. Embedding Learning\nDato un dataset \\(X \\in \\mathbb{R}^{n \\times d}\\):\n\\[\nZ = f_\\theta(X)\n\\]\ndove \\(f_\\theta\\) è una rete neurale.\n\n\n2. Proiezione angolare apprendibile\nOgni embedding è mappato in:\n\\[\n\\xi_i = (\\cos \\theta_i, \\sin \\theta_i)\n\\]\ncon:\n\\[\n\\theta_i = g_\\phi(Z_i)\n\\]\ndove \\(g_\\phi\\) è un MLP che produce angoli.\n\n\n3. Loss Circle-Based\nSi utilizza la funzione costo originale:\n\\[\nJ(\\theta) = \\frac{1}{2} \\sum_{i&lt;j} w_{ij} \\cos(\\theta_i - \\theta_j)\n\\]\nma con \\(w_{ij}\\) appreso dinamicamente:\n\\[\nw_{ij} = \\operatorname{sim}(Z_i, Z_j)\n\\]\nIl modello apprende sia la metrica che la disposizione su \\(S^1\\).\n\n\n4. Differentiable Circle Optimization\nInvece dell’aggiornamento asincrono discreto, si utilizza:\n\ngradient descent su \\(\\theta\\);\noppure un layer neurale che approssima l’equilibrio dinamico.\n\nQuesto rende l’intero sistema end-to-end.",
     "crumbs": [
-      "Deep clustering"
+      "Modelli Geometrici e Teorici",
+      "Deep CircleClustering"
     ]
   },
   {
     "objectID": "deep_clustering.html#architettura-proposta",
     "href": "deep_clustering.html#architettura-proposta",
-    "title": "Deep clustering",
+    "title": "Deep CircleClustering",
     "section": "Architettura Proposta",
     "text": "Architettura Proposta\n\nEncoder (MLP / Transformer / GNN)\nAngle projection head\nCircle optimization layer\nDensity estimation head\nGaussian Mixture inference layer",
     "crumbs": [
-      "Deep clustering"
+      "Modelli Geometrici e Teorici",
+      "Deep CircleClustering"
     ]
   },
   {
     "objectID": "deep_clustering.html#attività",
     "href": "deep_clustering.html#attività",
-    "title": "Deep clustering",
+    "title": "Deep CircleClustering",
     "section": "Attività",
-    "text": "Attività\n\nFormalizzazione matematica del problema differenziabile.\nStudio della stabilità del sistema in ambiente deep.\nImplementazione PyTorch del CircleLayer.\nConfronto con:\n\nKMeans\nSpectral Clustering\nDeep Embedded Clustering (DEC)\nContrastive clustering\n\nStudio della scalabilità (GPU).",
+    "text": "Attività\n\nFormalizzazione matematica del problema differenziabile.\nStudio della stabilità del sistema in ambiente deep.\nImplementazione PyTorch del CircleLayer.\nConfronto sperimentale con:\n\nK-Means;\nSpectral Clustering;\nDeep Embedded Clustering (DEC);\nContrastive Clustering.\n\nStudio della scalabilità su GPU.",
     "crumbs": [
-      "Deep clustering"
-    ]
-  },
-  {
-    "objectID": "deep_clustering.html#contributi-scientifici-attesi",
-    "href": "deep_clustering.html#contributi-scientifici-attesi",
-    "title": "Deep clustering",
-    "section": "Contributi Scientifici Attesi",
-    "text": "Contributi Scientifici Attesi\n\nPrimo modello Deep Learning con clustering geometrico su \\(S^1\\).\nIntegrazione di funzione di Lyapunov in loss neurale.\nRiduzione della necessità di iperparametri.\nInferenza strutturale del numero di cluster.\nPossibile estensione a \\(S^k\\) (ipersfere).",
-    "crumbs": [
-      "Deep clustering"
+      "Modelli Geometrici e Teorici",
+      "Deep CircleClustering"
     ]
   },
   {
     "objectID": "deep_clustering.html#dataset-di-validazione",
     "href": "deep_clustering.html#dataset-di-validazione",
-    "title": "Deep clustering",
+    "title": "Deep CircleClustering",
     "section": "Dataset di Validazione",
-    "text": "Dataset di Validazione\n\nBenchmark sintetici (G2MG, H2MG)\nUCI high-dimensional\nDataset multimodali\nEmbedding vision o motion forecasting",
+    "text": "Dataset di Validazione\n\nBenchmark sintetici (G2MG, H2MG)\nDataset UCI ad alta dimensionalità\nDataset multimodali\nEmbedding vision o motion forecasting",
     "crumbs": [
-      "Deep clustering"
+      "Modelli Geometrici e Teorici",
+      "Deep CircleClustering"
+    ]
+  },
+  {
+    "objectID": "deep_clustering.html#contributi-scientifici-attesi",
+    "href": "deep_clustering.html#contributi-scientifici-attesi",
+    "title": "Deep CircleClustering",
+    "section": "Contributi Scientifici Attesi",
+    "text": "Contributi Scientifici Attesi\n\nPrimo modello Deep Learning con clustering geometrico su \\(S^1\\).\nIntegrazione di una funzione di Lyapunov in una loss neurale.\nRiduzione della necessità di iperparametri.\nInferenza strutturale del numero di cluster.\nPossibile estensione a \\(S^k\\) (ipersfere).",
+    "crumbs": [
+      "Modelli Geometrici e Teorici",
+      "Deep CircleClustering"
     ]
   },
   {
     "objectID": "deep_clustering.html#risultati-attesi",
     "href": "deep_clustering.html#risultati-attesi",
-    "title": "Deep clustering",
+    "title": "Deep CircleClustering",
     "section": "Risultati Attesi",
     "text": "Risultati Attesi\n\nMigliore robustezza rispetto a metodi deep classici.\nStabilità numerica superiore.\nMigliore interpretabilità geometrica.\nConvergenza più regolare rispetto a DEC.",
     "crumbs": [
-      "Deep clustering"
+      "Modelli Geometrici e Teorici",
+      "Deep CircleClustering"
     ]
   },
   {
-    "objectID": "deep_clustering.html#estensioni-future",
-    "href": "deep_clustering.html#estensioni-future",
-    "title": "Deep clustering",
-    "section": "Estensioni Future",
-    "text": "Estensioni Future\n\nCircleClustering su manifolds generali.\nIntegrazione con metric learning.\nVersione probabilistica bayesiana.\nCircleClustering per segmentation.\n\n\nPapers:\n\ntesi su circle clustering\nUso di circle lcustering: Boccignone et al. (2025)",
+    "objectID": "deep_clustering.html#impatto-ed-estensioni-future",
+    "href": "deep_clustering.html#impatto-ed-estensioni-future",
+    "title": "Deep CircleClustering",
+    "section": "Impatto ed Estensioni Future",
+    "text": "Impatto ed Estensioni Future\n\nCircleClustering su manifold generali.\nIntegrazione con metric learning.\nVersione probabilistica bayesiana.\nApplicazione di CircleClustering alla segmentazione.",
     "crumbs": [
-      "Deep clustering"
+      "Modelli Geometrici e Teorici",
+      "Deep CircleClustering"
     ]
   },
   {
-    "objectID": "deep_clustering.html#references",
-    "href": "deep_clustering.html#references",
-    "title": "Deep clustering",
-    "section": "References",
-    "text": "References\n\n\nBoccignone, Giuseppe, Donatello Conte, Vittorio Cuculo, Alessandro D’Amelio, Giuliano Grossi, and Raffaella Lanzarotti. 2025. “Enhancing rPPG Pulse-Signal Recovery by Facial Sampling and PSD Clustering.” Biomedical Signal Processing and Control 101: 107158. https://doi.org/10.1016/j.bspc.2024.107158.",
+    "objectID": "deep_clustering.html#riferimenti-e-materiali",
+    "href": "deep_clustering.html#riferimenti-e-materiali",
+    "title": "Deep CircleClustering",
+    "section": "Riferimenti e Materiali",
+    "text": "Riferimenti e Materiali\n\nTesi su CircleClustering — M. Malavasi (PDF)\nApplicazione di CircleClustering al clustering spettrale: Boccignone et al. (2025)\n\nPer i dettagli bibliografici completi si veda la sezione Bibliografia.\n\n\n\n\nBoccignone, Giuseppe, Donatello Conte, Vittorio Cuculo, Alessandro D’Amelio, Giuliano Grossi, e Raffaella Lanzarotti. 2025. «Enhancing rPPG pulse-signal recovery by facial sampling and PSD Clustering». Biomedical Signal Processing and Control 101: 107158. https://doi.org/10.1016/j.bspc.2024.107158.",
     "crumbs": [
-      "Deep clustering"
+      "Modelli Geometrici e Teorici",
+      "Deep CircleClustering"
+    ]
+  },
+  {
+    "objectID": "references.html",
+    "href": "references.html",
+    "title": "Bibliografia",
+    "section": "",
+    "text": "Agnelli, Francesco, Giuliano Grossi, and Jianyi Lin. 2026a.\n“Forecasting 3D Hand Motion with Spatial and Frequency Anisotropic\nResidual Diffusion.” In Proceedings of the European\nConference on Computer Vision Workshops (ECCVW).\n\n\n———. 2026b. “Slow–Fast Frequency Decomposition for Forecasting\nHuman Hand Articulation.” Pattern Recognition Letters\n210: 96–101. https://doi.org/10.1016/j.patrec.2026.09.041.\n\n\nBoccignone, Giuseppe, Donatello Conte, Vittorio Cuculo, Alessandro\nD’Amelio, Giuliano Grossi, and Raffaella Lanzarotti. 2020. “An\nOpen Framework for Remote-PPG Methods and Their Assessment.”\nIEEE Access 8: 216083–103. https://doi.org/10.1109/ACCESS.2020.3040936.\n\n\n———. 2025. “Enhancing rPPG Pulse-Signal Recovery by Facial\nSampling and PSD Clustering.” Biomedical Signal Processing\nand Control 101: 107158. https://doi.org/10.1016/j.bspc.2024.107158.\n\n\nBoccignone, Giuseppe, Donatello Conte, Vittorio Cuculo, Alessandro\nD’Amelio, Giuliano Grossi, Raffaella Lanzarotti, and Edoardo Mortara.\n2022. “pyVHR: A Python Framework for Remote\nPhotoplethysmography.” PeerJ Computer Science 8: e929.\nhttps://peerj.com/articles/cs-929/.\n\n\nDing, Tong, Sophia J. Wagner, Andrew H. Song, Richard J. Chen, et al.\n2025. “A Multimodal Whole-Slide Foundation Model for\nPathology.” Nature Medicine 31: 3749–61. https://doi.org/10.1038/s41591-025-03982-3.",
+    "crumbs": [
+      "Bibliografia"
     ]
   }
 ]

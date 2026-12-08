@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="it" xml:lang="it"><head>
 
 <meta charset="utf-8">
 <meta name="generator" content="quarto-1.8.24">
@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Hands 3D (2) – Proposte tesi (LM)</title>
+<title>Hands 3D (2): Azioni – Proposte di Tesi (LM)</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -30,7 +30,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
-<link href="./deep_clustering.html" rel="next">
+<link href="./motion_interaction.html" rel="next">
 <link href="./hands1.html" rel="prev">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
@@ -39,10 +39,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dc55a5b9e770e841cd82e46aadbfb9b0.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dc55a5b9e770e841cd82e46aadbfb9b0.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b651517ce65839d647a86e2780455cfb.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dc55a5b9e770e841cd82e46aadbfb9b0.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-99913b7803b80b0c1d2b970a25816663.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-0cb890f2144bda7d33d2f257857d33c7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-a59d4f2a61a2846df8e4a4e42cb39684.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-0cb890f2144bda7d33d2f257857d33c7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -57,36 +61,38 @@ ul.task-list li input[type="checkbox"] {
   ],
   "show-item-context": false,
   "language": {
-    "search-no-results-text": "No results",
-    "search-matching-documents-text": "matching documents",
-    "search-copy-link-title": "Copy link to search",
-    "search-hide-matches-text": "Hide additional matches",
-    "search-more-match-text": "more match in this document",
-    "search-more-matches-text": "more matches in this document",
-    "search-clear-button-title": "Clear",
-    "search-text-placeholder": "",
-    "search-detached-cancel-button-title": "Cancel",
-    "search-submit-button-title": "Submit",
-    "search-label": "Search"
+    "search-no-results-text": "Nessun risultato",
+    "search-matching-documents-text": "documenti trovati",
+    "search-copy-link-title": "Copiare il link nella ricerca",
+    "search-hide-matches-text": "Nascondere i risultati aggiuntivi",
+    "search-more-match-text": "ci sono altri risultati in questo documento",
+    "search-more-matches-text": "ulteriori risultati in questo documento",
+    "search-clear-button-title": "Pulire",
+    "search-text-placeholder": "Cerca...",
+    "search-detached-cancel-button-title": "Cancellare",
+    "search-submit-button-title": "Inviare",
+    "search-label": "Ricerca"
   }
 }</script>
+<style>html{ scroll-behavior: smooth; }</style>
 
 
+<link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="nav-sidebar floating quarto-light">
+<body class="nav-sidebar docked quarto-light">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
   <nav class="quarto-secondary-nav">
     <div class="container-fluid d-flex">
-      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Attiva/disattiva la barra laterale" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./hands2.html">Hands 3D (2)</a></li></ol></nav>
-        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./hands1.html">Moto Articolato 3D</a></li><li class="breadcrumb-item"><a href="./hands2.html">Hands 3D (2): Azioni</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Attiva/disattiva la barra laterale" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
-      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+      <button type="button" class="btn quarto-search-button" aria-label="Ricerca" onclick="window.quartoOpenSearch();">
         <i class="bi bi-search"></i>
       </button>
     </div>
@@ -95,17 +101,21 @@ ul.task-list li input[type="checkbox"] {
 <!-- content -->
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
 <!-- sidebar -->
-  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
     <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
       <a href="./index.html" class="sidebar-logo-link">
       </a>
     <div class="sidebar-title mb-0 py-0">
-      <a href="./">Proposte tesi (LM)</a> 
+      <a href="./">Proposte di Tesi (LM)</a> 
+        <div class="sidebar-tools-main">
+    <a href="https://github.com/giulianogrossi/proposte_tesi" title="Eseguire il codice" class="quarto-navigation-tool px-1" aria-label="Eseguire il codice"><i class="bi bi-github"></i></a>
+    <a href="./proposte_tesi_LM.pdf" title="Download PDF" class="quarto-navigation-tool px-1" aria-label="Download PDF"><i class="bi bi-file-pdf"></i></a>
+</div>
     </div>
       </div>
         <div class="mt-2 flex-shrink-0 align-items-center">
         <div class="sidebar-search">
-        <div id="quarto-search" class="" title="Search"></div>
+        <div id="quarto-search" class="" title="Ricerca"></div>
         </div>
         </div>
     <div class="sidebar-menu-container"> 
@@ -113,49 +123,159 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Intro</span></a>
+ <span class="menu-text">Introduzione</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Biomedicina e Digital Health</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Attiva/disattiva sezione">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./landmarks.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Landmarks 3D</span></a>
+ <span class="menu-text">Landmark 3D</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./health1.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Health (1)</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./health2.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Heatlh (2)</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./rppg.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">RPPG e segnali vitali</span></a>
+ <span class="menu-text">rPPG (1): Trapianto Cutaneo</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./rppg_heatmap.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">rPPG (2): Heatmap Perfusione</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./rppg_iphone.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">rPPG (3): App iPhone Remota</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./health1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Health (1): Digital Twin</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./health2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Health (2): AI Federata</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Edge AI e Patologia Computazionale</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Attiva/disattiva sezione">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./edge_pathology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Edge AI (1): Patologia &amp; TITAN</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./edge_med_fm.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Edge AI (2): Workstation Clinica</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./edge_moving_models.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Edge AI (3): Modelli Itineranti</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Moto Articolato 3D</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Attiva/disattiva sezione">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./hands1.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">hands 3D (1)</span></a>
+ <span class="menu-text">Hands 3D (1): Forecasting</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./hands2.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text">Hands 3D (2)</span></a>
+ <span class="menu-text">Hands 3D (2): Azioni</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./motion_interaction.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Moto 3D (1): Interazione 3D</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./motion_recognition.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Moto 3D (2): Riconoscimento</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./motion_occlusion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Moto 3D (3): Occlusioni</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./motion_gaze.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Moto 3D (4): Controllo Gaze</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">Modelli Geometrici e Teorici</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Attiva/disattiva sezione">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./motion_theory.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Moto 3D (5): Modelli Teorici</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./deep_clustering.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Deep clustering</span></a>
+ <span class="menu-text">Deep CircleClustering</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Bibliografia</span></a>
   </div>
 </li>
     </ul>
@@ -165,12 +285,11 @@ ul.task-list li input[type="checkbox"] {
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         <nav id="TOC" role="doc-toc" class="toc-active">
-    <h2 id="toc-title">Table of contents</h2>
+    <h2 id="toc-title">In questa pagina</h2>
    
   <ul>
-  <li><a href="#titolo-classificazione-delle-azioni-delle-mani-tramite-modellazione-multi-scala-e-analisi-spettrale" id="toc-titolo-classificazione-delle-azioni-delle-mani-tramite-modellazione-multi-scala-e-analisi-spettrale" class="nav-link active" data-scroll-target="#titolo-classificazione-delle-azioni-delle-mani-tramite-modellazione-multi-scala-e-analisi-spettrale"><em>Titolo</em>: Classificazione delle Azioni delle Mani tramite Modellazione Multi-Scala e Analisi Spettrale</a></li>
-  <li><a href="#contesto" id="toc-contesto" class="nav-link" data-scroll-target="#contesto">Contesto</a></li>
-  <li><a href="#obiettivo" id="toc-obiettivo" class="nav-link" data-scroll-target="#obiettivo">Obiettivo</a></li>
+  <li><a href="#contesto" id="toc-contesto" class="nav-link active" data-scroll-target="#contesto">Contesto</a></li>
+  <li><a href="#obiettivi" id="toc-obiettivi" class="nav-link" data-scroll-target="#obiettivi">Obiettivi</a></li>
   <li><a href="#attività" id="toc-attività" class="nav-link" data-scroll-target="#attività">Attività</a></li>
   <li><a href="#risultati-attesi" id="toc-risultati-attesi" class="nav-link" data-scroll-target="#risultati-attesi">Risultati Attesi</a></li>
   <li><a href="#impatto" id="toc-impatto" class="nav-link" data-scroll-target="#impatto">Impatto</a></li>
@@ -180,9 +299,9 @@ ul.task-list li input[type="checkbox"] {
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
-<header id="title-block-header" class="quarto-title-block default">
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./hands1.html">Moto Articolato 3D</a></li><li class="breadcrumb-item"><a href="./hands2.html">Hands 3D (2): Azioni</a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title">Hands 3D (2)</h1>
+<h1 class="title">Hands 3D (2): Azioni</h1>
 </div>
 
 
@@ -199,35 +318,66 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="titolo-classificazione-delle-azioni-delle-mani-tramite-modellazione-multi-scala-e-analisi-spettrale" class="level2">
-<h2 class="anchored" data-anchor-id="titolo-classificazione-delle-azioni-delle-mani-tramite-modellazione-multi-scala-e-analisi-spettrale"><em>Titolo</em>: Classificazione delle Azioni delle Mani tramite Modellazione Multi-Scala e Analisi Spettrale</h2>
-<p><img src="images/hands3D.png" class="img-fluid"></p>
-</section>
+<div class="thesis-title">
+<p><strong><span class="thesis-kicker">Titolo proposto:</span></strong> Classificazione delle Azioni delle Mani tramite Modellazione Multi-Scala e Analisi Spettrale</p>
+</div>
+<div class="thesis-meta">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Tipologia</th>
+<th style="text-align: left;">Ambito</th>
+<th style="text-align: left;">Competenze chiave</th>
+<th style="text-align: left;">Livello</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><span class="tag tag-integrata">Integrata</span></td>
+<td style="text-align: left;">Action Recognition 3D · Analisi Spettrale</td>
+<td style="text-align: left;">Python, Deep Learning, analisi spettrale (DCT)</td>
+<td style="text-align: left;">Laurea Magistrale</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/hands3D.png" class="img-fluid figure-img" style="width:96.0%" alt="Diagramma architetturale a doppio ramo slow e fast nel dominio DCT con gate frequenziali adattivi e blocchi residui per la modellazione delle dinamiche articolari 3D della mano."></p>
+<figcaption>Schema di decomposizione spettrale slow–fast nel dominio DCT adattabile all’estrazione di feature per la classificazione delle azioni.</figcaption>
+</figure>
+</div>
 <section id="contesto" class="level2">
 <h2 class="anchored" data-anchor-id="contesto">Contesto</h2>
-<p>La classificazione delle azioni della mano (es. pick, rotate, unscrew, remove) è cruciale per:</p>
+<p>La classificazione delle azioni della mano (es. <em>pick</em>, <em>rotate</em>, <em>unscrew</em>, <em>remove</em>) è cruciale per:</p>
 <ul>
-<li>riconoscimento di attività egocentriche,</li>
-<li>robotica assistiva,</li>
-<li>monitoraggio comportamentale,</li>
-<li>ambienti smart healthcare.</li>
+<li>riconoscimento di attività egocentriche;</li>
+<li>robotica assistiva;</li>
+<li>monitoraggio comportamentale;</li>
+<li>ambienti <em>smart healthcare</em>.</li>
 </ul>
 <p>Le azioni della mano sono caratterizzate da:</p>
 <ul>
-<li>pattern temporali multi-scala,</li>
-<li>componenti lente (configurazione globale),</li>
+<li>pattern temporali multi-scala;</li>
+<li>componenti lente (configurazione globale);</li>
 <li>componenti veloci (micro-articolazioni delle dita).</li>
 </ul>
-<p>La modellazione frequenziale slow–fast ha mostrato efficacia nella cattura delle dinamiche articolari.</p>
+<p>La modellazione frequenziale <em>slow–fast</em> ha mostrato efficacia nella cattura delle dinamiche articolari.</p>
 </section>
-<section id="obiettivo" class="level2">
-<h2 class="anchored" data-anchor-id="obiettivo">Obiettivo</h2>
+<section id="obiettivi" class="level2">
+<h2 class="anchored" data-anchor-id="obiettivi">Obiettivi</h2>
 <p>Sviluppare un sistema di classificazione delle azioni delle mani che:</p>
 <ol type="1">
 <li>Utilizzi decomposizione spettrale multi-scala.</li>
 <li>Combini informazioni lente e rapide.</li>
-<li>Migliori robustezza in scenari egocentrici.</li>
-<li>Sia efficiente per applicazioni real-time.</li>
+<li>Migliori la robustezza in scenari egocentrici.</li>
+<li>Sia efficiente per applicazioni <em>real-time</em>.</li>
 </ol>
 </section>
 <section id="attività" class="level2">
@@ -235,50 +385,49 @@ ul.task-list li input[type="checkbox"] {
 <ol type="1">
 <li><strong>Preprocessing</strong>
 <ul>
-<li>Normalizzazione wrist-centered.</li>
+<li>Normalizzazione <em>wrist-centered</em>.</li>
 <li>Segmentazione temporale.</li>
 <li>Proiezione DCT delle traiettorie articolari.</li>
 </ul></li>
 <li><strong>Architettura</strong>
 <ul>
-<li>Feature extraction slow/fast.</li>
+<li><em>Feature extraction</em> slow/fast.</li>
 <li>Gating frequenziale adattivo.</li>
-<li>Aggregazione temporale (MLP o temporal pooling).</li>
-<li>Test confronto con:
+<li>Aggregazione temporale (MLP o <em>temporal pooling</em>).</li>
+<li>Confronto con:
 <ul>
-<li>LSTM</li>
-<li>Transformer</li>
-<li>GNN</li>
+<li>LSTM;</li>
+<li>Transformer;</li>
+<li>GNN.</li>
 </ul></li>
 </ul></li>
-<li><strong>Loss e Metriche</strong>
+<li><strong>Loss e metriche</strong>
 <ul>
-<li>Cross-Entropy loss</li>
-<li>Accuracy</li>
-<li>F1-score</li>
-<li>Confusion matrix per analisi errori.</li>
+<li><em>Cross-Entropy loss</em>.</li>
+<li>Accuracy e F1-score.</li>
+<li>Matrice di confusione per analisi degli errori.</li>
 </ul></li>
-<li><strong>Analisi interpretabilità</strong>
+<li><strong>Analisi di interpretabilità</strong>
 <ul>
-<li>Studio frequenze discriminanti per ogni azione.</li>
-<li>Saliency su giunti più rilevanti.</li>
+<li>Studio delle frequenze discriminanti per ogni azione.</li>
+<li><em>Saliency</em> sui giunti più rilevanti.</li>
 </ul></li>
 </ol>
 </section>
 <section id="risultati-attesi" class="level2">
 <h2 class="anchored" data-anchor-id="risultati-attesi">Risultati Attesi</h2>
 <ul>
-<li>Miglioramento accuracy rispetto a modelli puramente temporali.</li>
+<li>Miglioramento dell’accuracy rispetto a modelli puramente temporali.</li>
 <li>Identificazione di firme spettrali caratteristiche per azioni specifiche.</li>
-<li>Sistema efficiente per embedded deployment.</li>
+<li>Sistema efficiente per <em>embedded deployment</em>.</li>
 </ul>
 </section>
 <section id="impatto" class="level2">
 <h2 class="anchored" data-anchor-id="impatto">Impatto</h2>
 <ul>
-<li>Analisi comportamento umano.</li>
-<li>Monitoraggio riabilitazione motoria.</li>
-<li>Riconoscimento attività manuali in ambito sanitario.</li>
+<li>Analisi del comportamento umano.</li>
+<li>Monitoraggio della riabilitazione motoria.</li>
+<li>Riconoscimento di attività manuali in ambito sanitario.</li>
 <li>Applicazioni AR/VR e gaming.</li>
 </ul>
 
@@ -311,12 +460,12 @@ ul.task-list li input[type="checkbox"] {
       // flash "checked"
       button.classList.add('code-copy-button-checked');
       var currentTitle = button.getAttribute("title");
-      button.setAttribute("title", "Copied!");
+      button.setAttribute("title", "Copiato!");
       let tooltip;
       if (window.bootstrap) {
         button.setAttribute("data-bs-toggle", "tooltip");
         button.setAttribute("data-bs-placement", "left");
-        button.setAttribute("data-bs-title", "Copied!");
+        button.setAttribute("data-bs-title", "Copiato!");
         tooltip = new bootstrap.Tooltip(button, 
           { trigger: "manual", 
             customClass: "code-copy-button-tooltip",
@@ -373,6 +522,11 @@ ul.task-list li input[type="checkbox"] {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
         }
       }
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
@@ -688,19 +842,33 @@ ul.task-list li input[type="checkbox"] {
   </script>
 <nav class="page-navigation">
   <div class="nav-page nav-page-previous">
-      <a href="./hands1.html" class="pagination-link" aria-label="hands 3D (1)">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">hands 3D (1)</span>
+      <a href="./hands1.html" class="pagination-link" aria-label="Hands 3D (1): Forecasting">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Hands 3D (1): Forecasting</span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="./deep_clustering.html" class="pagination-link" aria-label="Deep clustering">
-        <span class="nav-page-text">Deep clustering</span> <i class="bi bi-arrow-right-short"></i>
+      <a href="./motion_interaction.html" class="pagination-link" aria-label="Moto 3D (1): Interazione 3D">
+        <span class="nav-page-text">Moto 3D (1): Interazione 3D</span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>
 </div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Prof.&nbsp;Giuliano Grossi · Dipartimento di Informatica, UniMI</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p><a href="mailto:grossi@di.unimi.it">grossi@di.unimi.it</a> · <a href="https://phuselab.di.unimi.it/">PHuSe Lab</a></p>
+</div>
+  </div>
+</footer>
 
 
 
 
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>
