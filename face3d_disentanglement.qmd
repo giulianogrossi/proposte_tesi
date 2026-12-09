@@ -1,0 +1,68 @@
+# Facce 3D (4): Anatomia Normativa {.unnumbered}
+
+::: {.thesis-title}
+**[Titolo proposto:]{.thesis-kicker}** Apprendimento Disentangled dell’Anatomia Facciale 3D Normativa e Generazione di Coorti Sintetiche Privacy-Preserving
+:::
+
+::: {.thesis-meta}
+| Tipologia | Ambito | Competenze chiave | Livello |
+| :--- | :--- | :--- | :--- |
+| [Teorica]{.tag .tag-teorica} | Generative Mesh Modeling · Disentangling & Privacy | Python, PyTorch, VAE / modelli generativi, probabilità | Laurea Magistrale |
+:::
+
+![Schema concettuale della fattorizzazione asimmetrica dello spazio latente su mesh 3D in anatomia normativa sana e deviazione morfologica residua, per normalizzazione, trasferimento controllato di tratti e sintesi privata.](images/face3d_disentanglement.png){fig-alt="Diagramma concettuale della fattorizzazione normativa su mesh facciali 3D: coorti di controlli sani e pazienti con covariate alimentano un encoder gerarchico SpiralNet++ che separa lo spazio latente in morfologia sana zm (identità, età, sesso) e deviazione residua zd (vincolata vicino a zero sui controlli). A destra tre applicazioni: normalizzazione ponendo zd=0, editing e trasferimento di tratti tra soggetti/sindromi, e generazione di volti sintetici con riduzione della sotto-dispersione e audit formale di privacy." fig-align="center" width="96%"}
+
+## Contesto
+
+Un’alternativa elegante alla proiezione controfattuale *post-hoc* è incorporare la separazione tra **variabilità facciale normale** e **deviazione patologica** direttamente nella struttura del modello generativo. In particolare, uno spazio latente **fattorizzato asimmetricamente** scompone ciascun volto 3D in:
+
+- una componente **normativa** $\mathbf{z}_m$, che codifica identità e variabilità sana (in funzione di età, sesso e taglia);
+- una componente **residua** $\mathbf{z}_d$, vincolata a collassare vicino allo zero sui soggetti di controllo ($\mathbf{z}_d \approx \mathbf{0}$) e attivata per spiegare le deviazioni morfologiche caratteristiche di una o più sindromi.
+
+Al contempo, i modelli generativi su mesh 3D aprono la strada alla **creazione di volti sintetici anonimi** per mitigare la scarsità di dati nelle malattie rare e facilitare la condivisione tra istituti. Tuttavia, recenti studi su `Conditional Mesh VAE` [@Facchi2026MeshVAE] evidenziano due criticità aperte: la **sotto-dispersione** delle mesh sintetiche generate rispetto alla variabilità reale e la necessità di **audit formali di privacy e memorizzazione** prima di qualsiasi rilascio esterno.
+
+## Obiettivi
+
+Lo studente può focalizzarsi in modo modulare su **uno dei due filoni** (oppure integrarli):
+
+- **Filone A — *Disentangling* normativo e multi-sindrome:**
+  - *Base:* studiare e valutare un autoencoder variazionale su mesh con spazio latente fattorizzato $(\mathbf{z}_m, \mathbf{z}_d)$ e addestramento a *curriculum* (inizializzazione sul solo modello normativo sano), verificando la separazione tramite test di ablazione ($\mathbf{z}_d = \mathbf{0}$) e editing residuo controllato.
+  - *Estensione:* estendere lo spazio residuo $\mathbf{z}_d$ a **più sindromi** (sottospazi dedicati o condizionati, trasferimento di tratti dismorfici $\mathbf{z}_m^{(A)} + \mathbf{z}_d^{(B)}$ a identità preservata) e confrontare la decomposizione appresa con modelli normativi lineari (residui su PCA dei controlli).
+- **Filone B — Generazione sintetica fedele e *audit* di privacy:**
+  - *Base:* implementare un protocollo completo di valutazione della qualità delle mesh 3D sintetiche (protocollo *TSTR — Train on Synthetic, Test on Real*, copertura/varianza latente, separabilità reale vs sintetico).
+  - *Estensione:* ridurre la sotto-dispersione del *prior* gaussiano standard (es. *prior* a mistura / *VampPrior*, calibrazione di $\beta$, *Flow Matching* o diffusione latente nello spazio del mesh VAE) e introdurre metriche di **privacy/memorizzazione** (*Distance-to-Closest-Record*, rischio di *re-identificazione*, *membership inference attack*).
+
+## Attività
+
+1. **Analisi teorica e setup sperimentale**
+   - Studio del compromesso ricostruzione–regolarizzazione nei VAE su mesh (*ELBO*, regolarizzazione laplaciana, *posterior collapse* e identificabilità della decomposizione $\mathbf{z}_m$ / $\mathbf{z}_d$).
+   - Configurazione del backbone gerarchico su mesh (*SpiralNet++*) e delle *baseline* normative (modelli *PCA-SSM* condizionati su età e sesso).
+
+2. **Progettazione ed esperimenti sul *disentangling* (e/o sul generatore)**
+   - Analisi di sensibilità ai termini di *loss* (vincolo di annullamento sui controlli, decorrelazione tra $\mathbf{z}_m$ e $\mathbf{z}_d$, riduzione dell’errore sui soggetti affetti) e al *curriculum* di addestramento.
+   - Eventuale sostituzione del *prior* latente o estensione a etichette multi-sindrome per disaccoppiare deviazioni specifiche di patologie diverse.
+
+3. **Valutazione di fedeltà, diversità e privacy**
+   - Per il *disentangling*: errore di ricostruzione con e senza $\mathbf{z}_d$ (controlli vs affetti), *flip rate* in normalizzazione ($\mathbf{z}_d = \mathbf{0}$), indipendenza statistica tra $\mathbf{z}_m$ e diagnosi e tra $\mathbf{z}_d$ e identità.
+   - Per la sintesi: accuratezza/PR-AUC *TSTR*, rapporto di varianza latente, *Frechet/MMD distance* su embedding morfologici, analisi di memorizzazione (*DCR* verso training vs test) e *membership inference*.
+
+## Risultati Attesi
+
+- Studio metodologico rigoroso sui meccanismi di *disentangling* normativo su superfici 3D (chiarendo dove i modelli non lineari superano realmente i residui lineari PCA).
+- Miglioramento misurabile della diversità e fedeltà delle coorti facciali 3D sintetiche, accompagnato da un *report* quantitativo di rischio privacy.
+- Base teorico-pratica estendibile a modelli **longitudinali** di crescita/sviluppo e a collaborazioni multi-centriche *privacy-preserving*.
+
+## Impatto
+
+- Creazione di modelli normativi personalizzati per visualizzare in modo intuitivo la deviazione morfologica rispetto al “volto sano atteso” del paziente.
+- Abilitazione di strategie responsabili e verificabili di *data sharing* sintetico per la ricerca sulle malattie rare.
+- Elevata aderenza a percorsi di **dottorato** o ricerca avanzata in *Generative Modeling* e *Medical Shape Analysis*.
+
+## Riferimenti e Materiali
+
+- @Facchi2026MeshVAE — `Conditional Mesh VAE` per *screening* spiegabile e generazione sintetica di volti 3D.
+- @Facchi2026JBHI · @Facchi2025PRL — rappresentazioni morfologiche 3D e validazione su sindrome di Marfan.
+- Vedi anche le proposte correlate [Facce 3D (2): Multi-Sindrome](face3d_syndromes.qmd), [Facce 3D (3): Controfattuali 3D](face3d_counterfactuals.qmd) ed [Edge AI (3): Modelli Itineranti](edge_moving_models.qmd).
+- Codice base e materiale metodologico interno forniti dal **PHuSe Lab**.
+
+Per i dettagli bibliografici completi si veda la sezione [Bibliografia](references.qmd).

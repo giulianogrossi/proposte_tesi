@@ -1,4 +1,4 @@
-# Landmark 3D {.unnumbered}
+# Facce 3D (1): Landmark 3D {.unnumbered}
 
 ::: {.thesis-title}
 **[Titolo proposto:]{.thesis-kicker}** Analisi Automatizzata di Landmark 3D per il Riconoscimento Anatomico e il Supporto alle Decisioni Cliniche
@@ -77,3 +77,12 @@ Le ricerche recenti mostrano risultati promettenti, ma persistono criticità in 
 ## Impatto
 
 Il progetto mira a contribuire allo sviluppo di strumenti computazionali a supporto della diagnosi e della pianificazione terapeutica basati su analisi morfometrica automatizzata.
+
+## Riferimenti e Materiali
+
+- @Facchi2025PRL — confronto tra landmark antropometrici manuali e rilevazione automatica tramite GNN.
+- @Burger2025CVIU — *2S-SGCN*, rete convoluzionale su grafo stratificata a due stadi per la localizzazione di landmark facciali 3D.
+- @Cappella2026SciRep — validazione clinica di uno scanner 3D portatile a luce strutturata per morfometria facciale.
+- Software open-source del laboratorio per l’annotazione automatica multi-vista: [github.com/gfacchi-dev/mvmp](https://github.com/gfacchi-dev/mvmp).
+
+Vedi anche le proposte correlate [Facce 3D (2): Multi-Sindrome](face3d_syndromes.qmd), [Facce 3D (3): Controfattuali 3D](face3d_counterfactuals.qmd) e [Facce 3D (4): Anatomia Normativa](face3d_disentanglement.qmd). Per i dettagli bibliografici completi si veda la sezione [Bibliografia](references.qmd).

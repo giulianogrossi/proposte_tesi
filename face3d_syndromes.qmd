@@ -1,0 +1,72 @@
+# Facce 3D (2): Multi-Sindrome {.unnumbered}
+
+::: {.thesis-title}
+**[Titolo proposto:]{.thesis-kicker}** Fenotipizzazione Facciale 3D Multi-Sindrome: Estensione di Modelli a Grafo e su Mesh dalla Sindrome di Marfan a Diverse Condizioni Genetiche
+:::
+
+::: {.thesis-meta}
+| Tipologia | Ambito | Competenze chiave | Livello |
+| :--- | :--- | :--- | :--- |
+| [Integrata]{.tag .tag-integrata} | 3D Facial Phenotyping · GNN & Mesh DL | Python, PyTorch, Geometric Deep Learning, statistica | Laurea Magistrale |
+:::
+
+![Schema concettuale per la fenotipizzazione facciale 3D multi-sindrome: confronto tra ramo sparso (grafo su landmark) e ramo denso (mesh registrata), con controllo dei confondenti demografici e di scanner.](images/face3d_syndromes.png){fig-alt="Diagramma concettuale della pipeline multi-sindrome su facce 3D: a sinistra una scansione facciale 3D con landmark rossi e covariate (età, sesso, sede); al centro due rami paralleli — ramo sparso con grafo di landmark, descrittori FPFH, distanze geodetiche e GNN, e ramo denso con mesh registrata su template comune, SpiralNet++ e Conditional Mesh VAE — seguiti da un blocco di controllo dei confondenti (split multi-centro, baseline sole covariate, debiasing e gestione classi rare) che alimenta uno spazio fenotipico multi-sindrome (controlli, Marfan, sindrome A, sindrome B e casi OOD/rari)." fig-align="center" width="96%"}
+
+## Contesto
+
+L’analisi della **morfologia facciale 3D** permette di quantificare con precisione segni craniofacciali sottili e variabili, supportando lo *screening* clinico di sindromi genetiche rare. Le ricerche del **PHuSe Lab** (in collaborazione con anatomisti e centri clinici) hanno sviluppato due famiglie complementari di modelli — validate finora prevalentemente sulla **sindrome di Marfan** [@Facchi2026JBHI; @Facchi2026MeshVAE]:
+
+- **rappresentazioni sparse a grafo:** configurazioni di landmark anatomici estratti automaticamente (es. *2S-SGCN* [@Burger2025CVIU] o *MVMP*), arricchite con descrittori locali di curvatura (*FPFH*) e distanze geodetiche e classificate con *Graph Neural Network* (come `GNN-MI` e `KA-GCN` [@Facchi2025PRL; @Agnelli2025Array; @Facchi2026JBHI]);
+- **rappresentazioni dense su mesh:** superfici registrate su un template comune in corrispondenza punto-punto, allineate tramite *Generalised Procrustes Analysis* (GPA) e modellate con autoencoder variazionali condizionati basati su *SpiralNet++* [@Facchi2026MeshVAE].
+
+Il passo successivo naturale è superare lo *screening* binario *singola sindrome vs controllo* per estendere l’architettura a **più sindromi genetiche/craniofacciali distinte o sovrapposte** (es. altre patologie del tessuto connettivo o disturbi dismorfici), affrontando rigorosamente il **piccolo numero di campioni**, lo **sbilanciamento tra classi** e il **confondimento dovuto a età, sesso e dispositivo di acquisizione**.
+
+## Obiettivi
+
+- **Obiettivo base:** costruire un **benchmark comune e controllato** (stessi *split* stratificati per soggetto e stesse convenzioni di allineamento) estendendo un modello sparso (GNN su landmark) e/o denso (mesh *SpiralNet++* / `Conditional Mesh VAE`) dalla classificazione binaria alla **classificazione multi-sindrome** (su nuove coorti cliniche rese disponibili dal laboratorio o scenari controllati con fenotipi/attributi multi-classe).
+- **Estensioni opzionali:**
+  1. **Controllo dei confondenti e armonizzazione:** confronto esplicito con *baseline* basate sulle sole covariate (età, sesso, centro/scanner), strategie di *matching*, condizionamento o *debiasing* per ridurre l’effetto *batch*/dispositivo (includendo anche scanner portatili [@Cappella2026SciRep]).
+  2. ***Few-shot learning* e rilevazione *out-of-distribution* (OOD):** apprendere uno spazio fenotipico continuo in cui sindromi con pochissimi casi (o mai viste in addestramento) vengano identificate come deviazioni significative rispetto alla distribuzione normativa sana.
+  3. **Modelli ibridi sparso + denso:** combinare in un’unica architettura l’interpretabilità locale dei landmark/descrittori geodetici con la ricchezza geometrica dell’intera superficie 3D.
+
+## Attività
+
+1. **Preparazione delle coorti e *pipeline* unificata**
+   - Allineamento delle convenzioni di *preprocessing* tra rappresentazione sparsa (landmark automatici con [MVMP](https://github.com/gfacchi-dev/mvmp) / *2S-SGCN*, feature *FPFH*, distanze geodetiche) e densa (registrazione su template comune e GPA).
+   - Analisi esplorativa di età, sesso, centro/scanner e costruzione di *split* rigorosi *subject-wise* (senza *data leakage* nella selezione degli archi o dei parametri).
+
+2. **Estensione multi-classe dei modelli**
+   - Adattamento delle architetture base (`GNN` su landmark e `Conditional Mesh VAE` + classificatori nello spazio latente) al contesto multi-sindrome, gestendo lo sbilanciamento con *loss* pesate, *metric learning* o *augmentation* statistica (*PCA-SSM* per sottogruppo).
+   - Valutazione di *baseline* forti: modelli lineari su PCA delle coordinate/mesh e classificatori sulle **sole covariate demografiche e di sorgente**.
+
+3. **Studio di *generalization*, *few-shot* e *domain shift***
+   - Analisi di errori e sovrapposizioni morfologiche tra sindromi diverse (matrice di confusione, distanza tra centroidi latenti).
+   - Esperimenti di robustezza tra dispositivi diversi e, se previsto, *scoring* OOD per patologie rare non presenti in training.
+
+4. **Valutazione quantitativa e interpretabilità clinica**
+   - Metriche: Macro F1, Balanced Accuracy, ROC-AUC e PR-AUC per classe (con intervalli di confidenza), calibrazione delle probabilità (ECE / Brier score).
+   - Mappe di attribuzione sui landmark (ramo sparso) e sulle regioni facciali (ramo denso) confrontate per ciascuna sindrome.
+
+## Risultati Attesi
+
+- Pipeline unificata e riproducibile per confrontare sullo stesso dataset rappresentazioni sparse, dense e ibride in ambito multi-sindrome.
+- Valutazione metodologicamente solida che quantifica il reale segnale morfologico al netto di età, sesso e scanner.
+- Spazio fenotipico condiviso interpretabile, pronto per integrare l’analisi controfattuale (cfr. [Facce 3D (3): Controfattuali 3D](face3d_counterfactuals.qmd)).
+
+## Impatto
+
+- Supporto allo *screening* differenziale non invasivo di malattie genetiche rare in ambito pediatrico e adulto.
+- Riduzione dei tempi di indirizzamento verso test genetici mirati grazie a strumenti quantitativi e spiegabili.
+- Estendibilità diretta verso acquisizioni 3D portatili a basso costo in centri periferici [@Cappella2026SciRep].
+
+## Riferimenti e Materiali
+
+- @Facchi2026JBHI — classificazione spiegabile della sindrome di Marfan tramite GNN su cue facciali 3D.
+- @Facchi2026MeshVAE — `Conditional Mesh VAE` per *screening* spiegabile e generazione sintetica.
+- @Facchi2025PRL — confronto tra landmark antropometrici e automatici con GNN.
+- @Burger2025CVIU · @Agnelli2025Array — localizzazione di landmark 3D (*2S-SGCN*) e filtraggio *kernel-attentive* (*KA-GCN*).
+- @Cappella2026SciRep — validazione clinica di scanner 3D portatile a luce strutturata.
+- Software open-source per annotazione landmark: [github.com/gfacchi-dev/mvmp](https://github.com/gfacchi-dev/mvmp).
+- Codice e dataset anonimizzati (o benchmark pubblici complementari quali *Headspace*, *FaceScape*, *BP4D+*) saranno forniti dal **PHuSe Lab**.
+
+Per i dettagli bibliografici completi si veda la sezione [Bibliografia](references.qmd).

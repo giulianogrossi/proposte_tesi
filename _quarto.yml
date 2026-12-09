@@ -26,9 +26,14 @@ book:
     right: "[grossi@di.unimi.it](mailto:grossi@di.unimi.it) · [PHuSe Lab](https://phuselab.di.unimi.it/)"
   chapters:
     - index.qmd
-    - part: "Biomedicina e Digital Health"
+    - part: "Analisi delle Facce 3D"
       chapters:
         - landmarks.qmd
+        - face3d_syndromes.qmd
+        - face3d_counterfactuals.qmd
+        - face3d_disentanglement.qmd
+    - part: "Biomedicina e Digital Health"
+      chapters:
         - rppg.qmd
         - rppg_heatmap.qmd
         - rppg_iphone.qmd

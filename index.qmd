@@ -12,7 +12,10 @@ Entrambe prevedono rigore scientifico, sviluppo software e validazione quantitat
 ::: {.catalog-table}
 | Proposta | Ambito | Tipologia | Focus principale |
 | :--- | :--- | :--- | :--- |
-| [Landmark 3D](landmarks.qmd) | Imaging 3D e clinica | [Integrata]{.tag .tag-integrata} | Localizzazione automatica di landmark anatomici 3D |
+| [Facce 3D (1): Landmark 3D](landmarks.qmd) | Imaging 3D · Morfometria | [Integrata]{.tag .tag-integrata} | Localizzazione automatica di landmark anatomici 3D |
+| [Facce 3D (2): Multi-Sindrome](face3d_syndromes.qmd) | 3D Phenotyping · GNN & Mesh | [Integrata]{.tag .tag-integrata} | Estensione di GNN e Mesh VAE dalla Marfan a più sindromi |
+| [Facce 3D (3): Controfattuali 3D](face3d_counterfactuals.qmd) | XAI · 3D Mesh Models | [Integrata]{.tag .tag-integrata} | Spiegazioni controfattuali e mappe di deformazione su mesh 3D |
+| [Facce 3D (4): Anatomia Normativa](face3d_disentanglement.qmd) | Generative Mesh · Privacy | [Teorica]{.tag .tag-teorica} | *Disentangling* sano/residuo e volti 3D sintetici con audit privacy |
 | [rPPG (1): Trapianto Cutaneo](rppg.qmd) | Vision & Biomedicina | [Sperimentale]{.tag .tag-sperimentale} | Monitoraggio non invasivo della vitalità nel trapianto cutaneo |
 | [rPPG (2): Heatmap Perfusione](rppg_heatmap.qmd) | Vision · pyVHR | [Integrata]{.tag .tag-integrata} | Heatmap spaziali di irrorazione e rilevazione necrosi su tessuto |
 | [rPPG (3): App iPhone Remota](rppg_iphone.qmd) | Mobile Health (iOS) | [Sperimentale]{.tag .tag-sperimentale} | App iPhone per acquisizione guidata e telemonitoraggio rPPG |

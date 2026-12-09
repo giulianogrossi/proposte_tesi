@@ -1,0 +1,78 @@
+# Facce 3D (3): Controfattuali 3D {.unnumbered}
+
+::: {.thesis-title}
+**[Titolo proposto:]{.thesis-kicker}** Generazione e Valutazione di Spiegazioni Controfattuali su Mesh Facciali 3D per il Fenotipaggio Clinico Spiegabile
+:::
+
+::: {.thesis-meta}
+| Tipologia | Ambito | Competenze chiave | Livello |
+| :--- | :--- | :--- | :--- |
+| [Integrata]{.tag .tag-integrata} | Explainable AI (XAI) · 3D Mesh Generative Models | Python, PyTorch, geometria differenziale / ottimizzazione | Laurea Magistrale |
+:::
+
+![Schema concettuale dell’analisi controfattuale su mesh facciali 3D: la proiezione nello spazio latente (lineare ortogonale o non lineare/sparsa) a covariate fisse viene decodificata in una mappa cromatica di deformazione superficiale.](images/face3d_counterfactuals.png){fig-alt="Diagramma concettuale delle spiegazioni controfattuali su volti 3D: un volto reale Xi con covariate fisse ci (età e sesso) viene codificato da SpiralNet++ nel punto latente zi. Nel grafico centrale dello spazio latente, una proiezione ortogonale blu e una traiettoria curva non lineare/sparsa ocra spostano zi oltre la frontiera decisionale H: f(z)=0 verso la regione dei controlli (z_cf). Il decoder SpiralNet++, condizionato alle stesse covariate ci, genera la mappa cromatica di deformazione Delta X in millimetri (sporgenza rossa, retrusione blu) preservando l'identità." fig-align="center" width="96%"}
+
+## Contesto
+
+In ambito clinico, un classificatore che restituisce una semplice probabilità (*“positivo / negativo”*) non è sufficiente: il medico ha bisogno di comprendere **quali specifiche deformazioni anatomiche** (es. protrusione del dorso nasale, allungamento verticale, retrusione periorbitale o mandibolare) guidino la decisione sul singolo paziente.
+
+Nel `Conditional Mesh VAE` sviluppato al PHuSe Lab [@Facchi2026MeshVAE], ogni volto 3D $X_i$ è codificato in un vettore latente $\hat{\mathbf{z}}_i \in \mathbb{R}^d$ condizionato alle covariate demografiche $\mathbf{c}_i$ (età e sesso). Con un classificatore lineare $f(\hat{\mathbf{z}}) = \mathbf{w}^\top \hat{\mathbf{z}} + b$, una spiegazione **controfattuale** in forma chiusa si ottiene proiettando ortogonalmente il soggetto sulla frontiera decisionale $\mathcal{H} = \{f(\mathbf{z}) = 0\}$:
+
+$$
+\hat{\mathbf{z}}_i^{\mathrm{cf}} = \hat{\mathbf{z}}_i - \frac{f(\hat{\mathbf{z}}_i)}{\|\mathbf{w}\|_2^2}\,\mathbf{w}
+$$
+
+e decodificando $(\hat{\mathbf{z}}_i^{\mathrm{cf}}, \mathbf{c}_i)$ a **età e sesso fissati**, visualizzando la differenza $\Delta X_i = X_i^{\mathrm{cf}} - X_i$ direttamente sulla superficie facciale. Tuttavia, la proiezione lineare minima nello spazio latente è solo il punto di partenza: può produrre deformazioni diffuse su tutto il volto, uscire dalle regioni ad alta densità normativa o risultare rigida in presenza di **più sindromi** e classificatori **non lineari**.
+
+## Obiettivi
+
+- **Obiettivo base:** implementare un framework comparativo per **generare e valutare controfattuali su mesh facciali 3D**, confrontando la proiezione ortogonale lineare del `Conditional Mesh VAE` con approcci basati su ottimizzazione diretta nello spazio latente (con termini di prossimità, validità e realismo) su classificatori sia lineari sia non lineari.
+- **Estensioni opzionali:**
+  1. **Controfattuali spazialmente sparsi e plausibili:** introdurre regolarizzazioni direttamente nello **spazio della mesh 3D** (norma $L_1$/$L_{2,1}$ per vertice o per regione anatomica, regolarità laplaciana, vicinanza ai *k*-vicini o prior di densità nello spazio latente) per ottenere modifiche localizzate e anatomicamente realistiche.
+  2. **Controfattuali multi-sindrome e direzionali:** estendere l’analisi a scenari multi-classe — rispondendo a domande differenziali del tipo *“quale modifica minima trasforma il fenotipo della sindrome A in quello della sindrome B?”* — e a interpolazioni progressive lungo la traiettoria controfattuale ($\lambda \in [0, 1]$).
+  3. **Invarianza causale / controfattuali sulle covariate:** verificare che il cambio di classe non alteri età, sesso o identità del soggetto, ed esplorare anche il controfattuale demografico (invecchiamento/crescita simulata a diagnosi fissata).
+  4. **Controfattuali su grafi sparsi (opz.):** confrontare le mappe di deformazione su mesh densa con spostamenti controfattuali di landmark 3D / distanze geodetiche in modelli a grafo [@Facchi2026JBHI].
+
+## Attività
+
+1. **Setup del modello generativo e della baseline lineare**
+   - Riproduzione della proiezione ortogonale in forma chiusa su classificatori lineari (Logistic Regression, SVM lineare, LDA) sopra il `Conditional Mesh VAE` (e confronto con un modello lineare *PCA-SSM*).
+   - Costruzione di script automatici di *rendering* 3D per visualizzare mappe di spostamento firmato lungo la normale (mm) e vettori di deformazione.
+
+2. **Progettazione di generatori controfattuali avanzati**
+   - Formulazione del problema di ottimizzazione:
+     $$
+     \mathbf{z}_i^{\mathrm{cf}} = \arg\min_{\mathbf{z}} \; \mathcal{L}_{\mathrm{target}}\!\left(f(\mathbf{z}), y^\star\right) + \lambda_{\mathrm{prox}}\,\|\mathbf{z} - \hat{\mathbf{z}}_i\|_2^2 + \lambda_{\mathrm{mesh}}\,\mathcal{R}_{\mathrm{sparse}}\!\left(D(\mathbf{z}, \mathbf{c}_i) - X_i\right) + \lambda_{\mathrm{prior}}\,\mathcal{R}_{\mathrm{real}}(\mathbf{z})
+     $$
+   - Test con penalità di sparsità per vertice/regione anatomica (naso, orbite, zigomi, mandibola), vincoli di regolarità superficiale (*Laplacian smoothness*) e metrica indotta dal pull-back riemanniano del decoder (geodetiche sulla varietà dei volti).
+
+3. **Definizione di una suite rigorosa di metriche XAI 3D**
+   - **Validità (*flip rate*):** frazione di soggetti che cambiano predizione (anche su un classificatore *oracolo* indipendente per verificare l’assenza di artefatti *adversarial*).
+   - **Prossimità e sparsità:** spostamento medio/massimo in mm, percentuale di superficie modificata sopra soglia (es. $> 1\text{ mm}$).
+   - **Plausibilità anatomica e realismo:** verosimiglianza sotto il *prior* latente, assenza di auto-intersezioni o artefatti locali, coerenza della curvatura.
+   - **Conservazione di covariate e identità:** verifica tramite regressori ausiliari di età/sesso e distanze morfologiche nelle regioni non diagnostiche.
+
+4. **Analisi di stabilità e leggibilità clinica**
+   - Sensibilità dei controfattuali a piccole perturbazioni in ingresso (rumore di scansione/registrazione) e a diversi *fold* di cross-validation.
+   - Estensione a casi multi-sindrome (in sinergia con [Facce 3D (2): Multi-Sindrome](face3d_syndromes.qmd)) e sintesi visiva di profili di deformazione per coorte e per singolo individuo.
+
+## Risultati Attesi
+
+- Suite sperimentale completa e riproducibile per la generazione e la valutazione oggettiva di controfattuali su mesh facciali 3D.
+- Confronto chiaro tra proiezione lineare, ottimizzazione sparsa/plausibile, traiettorie geodetiche e *PCA-SSM*.
+- Visualizzazioni 3D ad alta chiarezza utili al confronto diretto con i medici (distinguendo deformazioni realmente anatomiche da perturbazioni *adversarial*).
+
+## Impatto
+
+- Trasparenza e fiducia nei sistemi di supporto alla diagnosi basati su morfometria 3D (*explainable AI by design*).
+- Strumento esplorativo per formulare ipotesi morfologiche quantitative nelle sindromi rare e nella diagnosi differenziale.
+- Metodologia generale trasferibile a qualsiasi dominio di *shape analysis* medica (cranio, organi 3D, strutture dentali/ortodontiche).
+
+## Riferimenti e Materiali
+
+- @Facchi2026MeshVAE — `Conditional Mesh VAE` e proiezione controfattuale ortogonale su mesh facciali 3D.
+- @Facchi2026JBHI — attribuzione su landmark 3D mediante GNN nella sindrome di Marfan.
+- Vedi anche le proposte correlate [Facce 3D (2): Multi-Sindrome](face3d_syndromes.qmd) e [Facce 3D (4): Anatomia Normativa](face3d_disentanglement.qmd).
+- Codice del `Conditional Mesh VAE`, pipeline di visualizzazione e dati anonimizzati forniti dal **PHuSe Lab**.
+
+Per i dettagli bibliografici completi si veda la sezione [Bibliografia](references.qmd).
