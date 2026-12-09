@@ -14,7 +14,7 @@
     "href": "index.html#panoramica-delle-proposte",
     "title": "Proposte di Tesi (LM)",
     "section": "Panoramica delle proposte",
-    "text": "Panoramica delle proposte\n\n\n\n\nProposta\nAmbito\nTipologia\nFocus principale\n\n\n\n\nLandmark 3D\nImaging 3D e clinica\nIntegrata\nLocalizzazione automatica di landmark anatomici 3D\n\n\nrPPG (1): Trapianto Cutaneo\nVision & Biomedicina\nSperimentale\nMonitoraggio non invasivo della vitalità nel trapianto cutaneo\n\n\nrPPG (2): Heatmap Perfusione\nVision · pyVHR\nIntegrata\nHeatmap spaziali di irrorazione e rilevazione necrosi su tessuto\n\n\nrPPG (3): App iPhone Remota\nMobile Health (iOS)\nSperimentale\nApp iPhone per acquisizione guidata e telemonitoraggio rPPG\n\n\nHealth (1): Digital Twin\nDigital Health · Multi-Agent\nSperimentale\nOrchestratore clinico explainable per Patient Digital Twin\n\n\nHealth (2): AI Federata\nDigital Health · Privacy\nSperimentale\nFramework federato Edge–Cloud–Blockchain privacy-preserving\n\n\nEdge AI (1): Patologia & TITAN\nComputational Pathology · Edge\nIntegrata\nInferenza locale offline di TITAN (WSI oncologiche) su GPU economica\n\n\nEdge AI (2): Workstation Clinica\nEdge AI Medica · GPU\nSperimentale\nFoundation model medici on-premise compressi al desk del medico\n\n\nEdge AI (3): Modelli Itineranti\nMulti-Site Privacy ML\nIntegrata\nSpostare i modelli (non i dati): Federated, Swarm e LoRA multi-sede\n\n\nHands 3D (1): Forecasting\nMotion Forecasting 3D\nIntegrata\nPredizione articolazione 3D della mano via DCT slow–fast\n\n\nHands 3D (2): Azioni\nAction Recognition 3D\nIntegrata\nClassificazione delle azioni della mano multi-scala\n\n\nMoto 3D (1): Interazione 3D\nInterazione 3D · PGA\nIntegrata\nManipolazione bimanuale, contatti mano–oggetto e interazione diadica\n\n\nMoto 3D (2): Riconoscimento\nAction Recognition 3D\nSperimentale\nClassificazione e early recognition con feature non euclidee\n\n\nMoto 3D (3): Occlusioni\nRobustezza & Inpainting 3D\nIntegrata\nRicostruzione e predizione con giunti mancanti e rumore RGB-D\n\n\nMoto 3D (4): Controllo Gaze\nVision Egocentrica · Gaze\nSperimentale\nCondizionamento e controllo del moto 3D tramite sguardo\n\n\nMoto 3D (5): Modelli Teorici\nGeometric Deep Learning\nTeorica\nAlgebre di Clifford/PGA, varietà prodotto e Flow Matching\n\n\nDeep CircleClustering\nDeep Learning & Geometria\nTeorica\nOttimizzazione differenziabile su \\(S^1\\) per clustering",
+    "text": "Panoramica delle proposte\n\n\n\n\nProposta\nAmbito\nTipologia\nFocus principale\n\n\n\n\nFacce 3D (1): Landmark 3D\nImaging 3D · Morfometria\nIntegrata\nLocalizzazione automatica di landmark anatomici 3D\n\n\nFacce 3D (2): Multi-Sindrome\n3D Phenotyping · GNN & Mesh\nIntegrata\nEstensione di GNN e Mesh VAE dalla Marfan a più sindromi\n\n\nFacce 3D (3): Controfattuali 3D\nXAI · 3D Mesh Models\nIntegrata\nSpiegazioni controfattuali e mappe di deformazione su mesh 3D\n\n\nFacce 3D (4): Anatomia Normativa\nGenerative Mesh · Privacy\nTeorica\nDisentangling sano/residuo e volti 3D sintetici con audit privacy\n\n\nrPPG (1): Trapianto Cutaneo\nVision & Biomedicina\nSperimentale\nMonitoraggio non invasivo della vitalità nel trapianto cutaneo\n\n\nrPPG (2): Heatmap Perfusione\nVision · pyVHR\nIntegrata\nHeatmap spaziali di irrorazione e rilevazione necrosi su tessuto\n\n\nrPPG (3): App iPhone Remota\nMobile Health (iOS)\nSperimentale\nApp iPhone per acquisizione guidata e telemonitoraggio rPPG\n\n\nHealth (1): Digital Twin\nDigital Health · Multi-Agent\nSperimentale\nOrchestratore clinico explainable per Patient Digital Twin\n\n\nHealth (2): AI Federata\nDigital Health · Privacy\nSperimentale\nFramework federato Edge–Cloud–Blockchain privacy-preserving\n\n\nEdge AI (1): Patologia & TITAN\nComputational Pathology · Edge\nIntegrata\nInferenza locale offline di TITAN (WSI oncologiche) su GPU economica\n\n\nEdge AI (2): Workstation Clinica\nEdge AI Medica · GPU\nSperimentale\nFoundation model medici on-premise compressi al desk del medico\n\n\nEdge AI (3): Modelli Itineranti\nMulti-Site Privacy ML\nIntegrata\nSpostare i modelli (non i dati): Federated, Swarm e LoRA multi-sede\n\n\nHands 3D (1): Forecasting\nMotion Forecasting 3D\nIntegrata\nPredizione articolazione 3D della mano via DCT slow–fast\n\n\nHands 3D (2): Azioni\nAction Recognition 3D\nIntegrata\nClassificazione delle azioni della mano multi-scala\n\n\nMoto 3D (1): Interazione 3D\nInterazione 3D · PGA\nIntegrata\nManipolazione bimanuale, contatti mano–oggetto e interazione diadica\n\n\nMoto 3D (2): Riconoscimento\nAction Recognition 3D\nSperimentale\nClassificazione e early recognition con feature non euclidee\n\n\nMoto 3D (3): Occlusioni\nRobustezza & Inpainting 3D\nIntegrata\nRicostruzione e predizione con giunti mancanti e rumore RGB-D\n\n\nMoto 3D (4): Controllo Gaze\nVision Egocentrica · Gaze\nSperimentale\nCondizionamento e controllo del moto 3D tramite sguardo\n\n\nMoto 3D (5): Modelli Teorici\nGeometric Deep Learning\nTeorica\nAlgebre di Clifford/PGA, varietà prodotto e Flow Matching\n\n\nDeep CircleClustering\nDeep Learning & Geometria\nTeorica\nOttimizzazione differenziabile su \\(S^1\\) per clustering",
     "crumbs": [
       "Introduzione"
     ]
@@ -52,78 +52,309 @@
   {
     "objectID": "landmarks.html",
     "href": "landmarks.html",
-    "title": "Landmark 3D",
+    "title": "Facce 3D (1): Landmark 3D",
     "section": "",
     "text": "Contesto\nL’analisi dei landmark anatomici tridimensionali rappresenta uno strumento fondamentale per la descrizione quantitativa della morfologia umana a partire da dati di imaging 3D (TC, CBCT, scansioni ottiche, nuvole di punti).\nL’identificazione automatica di punti anatomici di riferimento consente di:\nTuttavia, la variabilità anatomica e la complessità dei dati tridimensionali rendono ancora sfidante una localizzazione robusta e generalizzabile.",
     "crumbs": [
-      "Biomedicina e Digital Health",
-      "Landmark 3D"
+      "Analisi delle Facce 3D",
+      "Facce 3D (1): Landmark 3D"
     ]
   },
   {
     "objectID": "landmarks.html#contesto",
     "href": "landmarks.html#contesto",
-    "title": "Landmark 3D",
+    "title": "Facce 3D (1): Landmark 3D",
     "section": "",
     "text": "migliorare l’oggettività delle valutazioni cliniche;\nsupportare la pianificazione chirurgica;\nmonitorare l’evoluzione terapeutica;\nridurre la variabilità inter-operatore.",
     "crumbs": [
-      "Biomedicina e Digital Health",
-      "Landmark 3D"
+      "Analisi delle Facce 3D",
+      "Facce 3D (1): Landmark 3D"
     ]
   },
   {
     "objectID": "landmarks.html#obiettivi",
     "href": "landmarks.html#obiettivi",
-    "title": "Landmark 3D",
+    "title": "Facce 3D (1): Landmark 3D",
     "section": "Obiettivi",
     "text": "Obiettivi\nL’obiettivo principale è progettare, implementare e validare un sistema automatico per la localizzazione di landmark 3D con applicazione in ambito clinico.\nObiettivi specifici:\n\nDefinizione di un set di landmark clinicamente rilevanti.\nImplementazione di modelli di machine learning per la localizzazione automatica.\nValutazione quantitativa rispetto a ground truth manuale.\nAnalisi delle metriche morfometriche derivate.",
     "crumbs": [
-      "Biomedicina e Digital Health",
-      "Landmark 3D"
+      "Analisi delle Facce 3D",
+      "Facce 3D (1): Landmark 3D"
     ]
   },
   {
     "objectID": "landmarks.html#stato-dellarte-sintesi",
     "href": "landmarks.html#stato-dellarte-sintesi",
-    "title": "Landmark 3D",
+    "title": "Facce 3D (1): Landmark 3D",
     "section": "Stato dell’Arte (Sintesi)",
     "text": "Stato dell’Arte (Sintesi)\nLe principali metodologie includono:\n\nConvolutional Neural Networks 3D per dati volumetrici;\narchitetture per point clouds (es. PointNet e varianti);\nmodelli statistici di forma;\napprocci multi-scala basati su regressione diretta delle coordinate.\n\nLe ricerche recenti mostrano risultati promettenti, ma persistono criticità in termini di robustezza, interpretabilità e trasferibilità clinica.",
     "crumbs": [
-      "Biomedicina e Digital Health",
-      "Landmark 3D"
+      "Analisi delle Facce 3D",
+      "Facce 3D (1): Landmark 3D"
     ]
   },
   {
     "objectID": "landmarks.html#attività",
     "href": "landmarks.html#attività",
-    "title": "Landmark 3D",
+    "title": "Facce 3D (1): Landmark 3D",
     "section": "Attività",
     "text": "Attività\n\n1. Dataset e Preprocessing\n\nRaccolta e selezione di dataset 3D.\nNormalizzazione spaziale.\nSegmentazione delle strutture di interesse.\nSuddivisione in training, validation e test.\n\n\n\n2. Sviluppo del Modello\n\nProgettazione di un’architettura 3D (CNN o modello per nuvole di punti).\nAddestramento supervisionato.\nOttimizzazione tramite funzione di perdita basata su distanza euclidea.\n\n\n\n3. Analisi Clinica\n\nCalcolo di distanze e angoli anatomici.\nValutazione di indici di simmetria.\nDiscussione dell’impatto clinico.",
     "crumbs": [
-      "Biomedicina e Digital Health",
-      "Landmark 3D"
+      "Analisi delle Facce 3D",
+      "Facce 3D (1): Landmark 3D"
     ]
   },
   {
     "objectID": "landmarks.html#risultati-attesi",
     "href": "landmarks.html#risultati-attesi",
-    "title": "Landmark 3D",
+    "title": "Facce 3D (1): Landmark 3D",
     "section": "Risultati Attesi",
     "text": "Risultati Attesi\n\nSistema prototipale per la localizzazione automatica di landmark 3D.\nValutazione quantitativa delle prestazioni.\nAnalisi critica dell’applicabilità clinica.",
     "crumbs": [
-      "Biomedicina e Digital Health",
-      "Landmark 3D"
+      "Analisi delle Facce 3D",
+      "Facce 3D (1): Landmark 3D"
     ]
   },
   {
     "objectID": "landmarks.html#impatto",
     "href": "landmarks.html#impatto",
-    "title": "Landmark 3D",
+    "title": "Facce 3D (1): Landmark 3D",
     "section": "Impatto",
     "text": "Impatto\nIl progetto mira a contribuire allo sviluppo di strumenti computazionali a supporto della diagnosi e della pianificazione terapeutica basati su analisi morfometrica automatizzata.",
     "crumbs": [
-      "Biomedicina e Digital Health",
-      "Landmark 3D"
+      "Analisi delle Facce 3D",
+      "Facce 3D (1): Landmark 3D"
+    ]
+  },
+  {
+    "objectID": "landmarks.html#riferimenti-e-materiali",
+    "href": "landmarks.html#riferimenti-e-materiali",
+    "title": "Facce 3D (1): Landmark 3D",
+    "section": "Riferimenti e Materiali",
+    "text": "Riferimenti e Materiali\n\nFacchi et al. (2025) — confronto tra landmark antropometrici manuali e rilevazione automatica tramite GNN.\nBurger et al. (2025) — 2S-SGCN, rete convoluzionale su grafo stratificata a due stadi per la localizzazione di landmark facciali 3D.\nCappella et al. (2026) — validazione clinica di uno scanner 3D portatile a luce strutturata per morfometria facciale.\nSoftware open-source del laboratorio per l’annotazione automatica multi-vista: github.com/gfacchi-dev/mvmp.\n\nVedi anche le proposte correlate Facce 3D (2): Multi-Sindrome, Facce 3D (3): Controfattuali 3D e Facce 3D (4): Anatomia Normativa. Per i dettagli bibliografici completi si veda la sezione Bibliografia.\n\n\n\n\nBurger, J., G. Blandano, G. M. Facchi, e R. Lanzarotti. 2025. «2S-SGCN: A two-stage stratified graph convolutional network model for facial landmark detection on 3D data». Computer Vision and Image Understanding 250: 104227. https://doi.org/10.1016/j.cviu.2024.104227.\n\n\nCappella, Annalisa, Alessandro D’Amelio, R. Solazzo, Claudia Dolci, J. Burger, Giuseppe Maurizio Facchi, Daniele Maria Gibelli, et al. 2026. «Clinical validation of a handheld structured light device for 3D facial morphometric analysis». Scientific Reports 16 (1): 34338. https://doi.org/10.1038/s41598-026-64699-y.\n\n\nFacchi, Giuseppe Maurizio, Giuliano Grossi, Alessandro D’Amelio, Francesco Agnelli, Chiarella Sforza, Gianluca Martino Tartaglia, e Raffaella Lanzarotti. 2025. «Graph Neural Networks for 3D facial morphology: Assessing the effectiveness of anthropometric and automated landmark detection». Pattern Recognition Letters 195: 16–22. https://doi.org/10.1016/j.patrec.2025.04.028.",
+    "crumbs": [
+      "Analisi delle Facce 3D",
+      "Facce 3D (1): Landmark 3D"
+    ]
+  },
+  {
+    "objectID": "face3d_syndromes.html",
+    "href": "face3d_syndromes.html",
+    "title": "Facce 3D (2): Multi-Sindrome",
+    "section": "",
+    "text": "Contesto\nL’analisi della morfologia facciale 3D permette di quantificare con precisione segni craniofacciali sottili e variabili, supportando lo screening clinico di sindromi genetiche rare. Le ricerche del PHuSe Lab (in collaborazione con anatomisti e centri clinici) hanno sviluppato due famiglie complementari di modelli — validate finora prevalentemente sulla sindrome di Marfan (Facchi, Taurino, et al. 2026; Facchi, Lanzarotti, et al. 2026):\nIl passo successivo naturale è superare lo screening binario singola sindrome vs controllo per estendere l’architettura a più sindromi genetiche/craniofacciali distinte o sovrapposte (es. altre patologie del tessuto connettivo o disturbi dismorfici), affrontando rigorosamente il piccolo numero di campioni, lo sbilanciamento tra classi e il confondimento dovuto a età, sesso e dispositivo di acquisizione.",
+    "crumbs": [
+      "Analisi delle Facce 3D",
+      "Facce 3D (2): Multi-Sindrome"
+    ]
+  },
+  {
+    "objectID": "face3d_syndromes.html#contesto",
+    "href": "face3d_syndromes.html#contesto",
+    "title": "Facce 3D (2): Multi-Sindrome",
+    "section": "",
+    "text": "rappresentazioni sparse a grafo: configurazioni di landmark anatomici estratti automaticamente (es. 2S-SGCN (Burger et al. 2025) o MVMP), arricchite con descrittori locali di curvatura (FPFH) e distanze geodetiche e classificate con Graph Neural Network (come GNN-MI e KA-GCN (Facchi et al. 2025; Agnelli et al. 2025; Facchi, Taurino, et al. 2026));\nrappresentazioni dense su mesh: superfici registrate su un template comune in corrispondenza punto-punto, allineate tramite Generalised Procrustes Analysis (GPA) e modellate con autoencoder variazionali condizionati basati su SpiralNet++ (Facchi, Lanzarotti, et al. 2026).",
+    "crumbs": [
+      "Analisi delle Facce 3D",
+      "Facce 3D (2): Multi-Sindrome"
+    ]
+  },
+  {
+    "objectID": "face3d_syndromes.html#obiettivi",
+    "href": "face3d_syndromes.html#obiettivi",
+    "title": "Facce 3D (2): Multi-Sindrome",
+    "section": "Obiettivi",
+    "text": "Obiettivi\n\nObiettivo base: costruire un benchmark comune e controllato (stessi split stratificati per soggetto e stesse convenzioni di allineamento) estendendo un modello sparso (GNN su landmark) e/o denso (mesh SpiralNet++ / Conditional Mesh VAE) dalla classificazione binaria alla classificazione multi-sindrome (su nuove coorti cliniche rese disponibili dal laboratorio o scenari controllati con fenotipi/attributi multi-classe).\nEstensioni opzionali:\n\nControllo dei confondenti e armonizzazione: confronto esplicito con baseline basate sulle sole covariate (età, sesso, centro/scanner), strategie di matching, condizionamento o debiasing per ridurre l’effetto batch/dispositivo (includendo anche scanner portatili (Cappella et al. 2026)).\nFew-shot learning e rilevazione out-of-distribution (OOD): apprendere uno spazio fenotipico continuo in cui sindromi con pochissimi casi (o mai viste in addestramento) vengano identificate come deviazioni significative rispetto alla distribuzione normativa sana.\nModelli ibridi sparso + denso: combinare in un’unica architettura l’interpretabilità locale dei landmark/descrittori geodetici con la ricchezza geometrica dell’intera superficie 3D.",
+    "crumbs": [
+      "Analisi delle Facce 3D",
+      "Facce 3D (2): Multi-Sindrome"
+    ]
+  },
+  {
+    "objectID": "face3d_syndromes.html#attività",
+    "href": "face3d_syndromes.html#attività",
+    "title": "Facce 3D (2): Multi-Sindrome",
+    "section": "Attività",
+    "text": "Attività\n\nPreparazione delle coorti e pipeline unificata\n\nAllineamento delle convenzioni di preprocessing tra rappresentazione sparsa (landmark automatici con MVMP / 2S-SGCN, feature FPFH, distanze geodetiche) e densa (registrazione su template comune e GPA).\nAnalisi esplorativa di età, sesso, centro/scanner e costruzione di split rigorosi subject-wise (senza data leakage nella selezione degli archi o dei parametri).\n\nEstensione multi-classe dei modelli\n\nAdattamento delle architetture base (GNN su landmark e Conditional Mesh VAE + classificatori nello spazio latente) al contesto multi-sindrome, gestendo lo sbilanciamento con loss pesate, metric learning o augmentation statistica (PCA-SSM per sottogruppo).\nValutazione di baseline forti: modelli lineari su PCA delle coordinate/mesh e classificatori sulle sole covariate demografiche e di sorgente.\n\nStudio di generalization, few-shot e domain shift\n\nAnalisi di errori e sovrapposizioni morfologiche tra sindromi diverse (matrice di confusione, distanza tra centroidi latenti).\nEsperimenti di robustezza tra dispositivi diversi e, se previsto, scoring OOD per patologie rare non presenti in training.\n\nValutazione quantitativa e interpretabilità clinica\n\nMetriche: Macro F1, Balanced Accuracy, ROC-AUC e PR-AUC per classe (con intervalli di confidenza), calibrazione delle probabilità (ECE / Brier score).\nMappe di attribuzione sui landmark (ramo sparso) e sulle regioni facciali (ramo denso) confrontate per ciascuna sindrome.",
+    "crumbs": [
+      "Analisi delle Facce 3D",
+      "Facce 3D (2): Multi-Sindrome"
+    ]
+  },
+  {
+    "objectID": "face3d_syndromes.html#risultati-attesi",
+    "href": "face3d_syndromes.html#risultati-attesi",
+    "title": "Facce 3D (2): Multi-Sindrome",
+    "section": "Risultati Attesi",
+    "text": "Risultati Attesi\n\nPipeline unificata e riproducibile per confrontare sullo stesso dataset rappresentazioni sparse, dense e ibride in ambito multi-sindrome.\nValutazione metodologicamente solida che quantifica il reale segnale morfologico al netto di età, sesso e scanner.\nSpazio fenotipico condiviso interpretabile, pronto per integrare l’analisi controfattuale (cfr. Facce 3D (3): Controfattuali 3D).",
+    "crumbs": [
+      "Analisi delle Facce 3D",
+      "Facce 3D (2): Multi-Sindrome"
+    ]
+  },
+  {
+    "objectID": "face3d_syndromes.html#impatto",
+    "href": "face3d_syndromes.html#impatto",
+    "title": "Facce 3D (2): Multi-Sindrome",
+    "section": "Impatto",
+    "text": "Impatto\n\nSupporto allo screening differenziale non invasivo di malattie genetiche rare in ambito pediatrico e adulto.\nRiduzione dei tempi di indirizzamento verso test genetici mirati grazie a strumenti quantitativi e spiegabili.\nEstendibilità diretta verso acquisizioni 3D portatili a basso costo in centri periferici (Cappella et al. 2026).",
+    "crumbs": [
+      "Analisi delle Facce 3D",
+      "Facce 3D (2): Multi-Sindrome"
+    ]
+  },
+  {
+    "objectID": "face3d_syndromes.html#riferimenti-e-materiali",
+    "href": "face3d_syndromes.html#riferimenti-e-materiali",
+    "title": "Facce 3D (2): Multi-Sindrome",
+    "section": "Riferimenti e Materiali",
+    "text": "Riferimenti e Materiali\n\nFacchi, Taurino, et al. (2026) — classificazione spiegabile della sindrome di Marfan tramite GNN su cue facciali 3D.\nFacchi, Lanzarotti, et al. (2026) — Conditional Mesh VAE per screening spiegabile e generazione sintetica.\nFacchi et al. (2025) — confronto tra landmark antropometrici e automatici con GNN.\nBurger et al. (2025) · Agnelli et al. (2025) — localizzazione di landmark 3D (2S-SGCN) e filtraggio kernel-attentive (KA-GCN).\nCappella et al. (2026) — validazione clinica di scanner 3D portatile a luce strutturata.\nSoftware open-source per annotazione landmark: github.com/gfacchi-dev/mvmp.\nCodice e dataset anonimizzati (o benchmark pubblici complementari quali Headspace, FaceScape, BP4D+) saranno forniti dal PHuSe Lab.\n\nPer i dettagli bibliografici completi si veda la sezione Bibliografia.\n\n\n\n\nAgnelli, Francesco, Giuseppe Maurizio Facchi, Giuliano Grossi, e Raffaella Lanzarotti. 2025. «KA-GCN: Kernel-Attentive Graph Convolutional Network for 3D face analysis». Array 26: 100392. https://doi.org/10.1016/j.array.2025.100392.\n\n\nBurger, J., G. Blandano, G. M. Facchi, e R. Lanzarotti. 2025. «2S-SGCN: A two-stage stratified graph convolutional network model for facial landmark detection on 3D data». Computer Vision and Image Understanding 250: 104227. https://doi.org/10.1016/j.cviu.2024.104227.\n\n\nCappella, Annalisa, Alessandro D’Amelio, R. Solazzo, Claudia Dolci, J. Burger, Giuseppe Maurizio Facchi, Daniele Maria Gibelli, et al. 2026. «Clinical validation of a handheld structured light device for 3D facial morphometric analysis». Scientific Reports 16 (1): 34338. https://doi.org/10.1038/s41598-026-64699-y.\n\n\nFacchi, Giuseppe Maurizio, Giuliano Grossi, Alessandro D’Amelio, Francesco Agnelli, Chiarella Sforza, Gianluca Martino Tartaglia, e Raffaella Lanzarotti. 2025. «Graph Neural Networks for 3D facial morphology: Assessing the effectiveness of anthropometric and automated landmark detection». Pattern Recognition Letters 195: 16–22. https://doi.org/10.1016/j.patrec.2025.04.028.\n\n\nFacchi, Giuseppe Maurizio, Raffaella Lanzarotti, Giuliano Grossi, Alessandro Pini, e Claudia Dolci. 2026. «Learning the Marfan Face: A Conditional Mesh VAE for Explainable Screening and Synthetic Generation». In Workshop on Shape in Medical Imaging (ShapeMI) at MICCAI. https://openreview.net/forum?id=GYOxXA0RzK.\n\n\nFacchi, Giuseppe Maurizio, J. Taurino, Annalisa Cappella, Francesco Agnelli, J. Burger, R. Solazzo, Alessandro D’Amelio, et al. 2026. «Marfan Syndrome Prediction Via Graph Neural Networks on 3D Facial Cues». IEEE Journal of Biomedical and Health Informatics, 1–12. https://doi.org/10.1109/JBHI.2026.3706238.",
+    "crumbs": [
+      "Analisi delle Facce 3D",
+      "Facce 3D (2): Multi-Sindrome"
+    ]
+  },
+  {
+    "objectID": "face3d_counterfactuals.html",
+    "href": "face3d_counterfactuals.html",
+    "title": "Facce 3D (3): Controfattuali 3D",
+    "section": "",
+    "text": "Contesto\nIn ambito clinico, un classificatore che restituisce una semplice probabilità (“positivo / negativo”) non è sufficiente: il medico ha bisogno di comprendere quali specifiche deformazioni anatomiche (es. protrusione del dorso nasale, allungamento verticale, retrusione periorbitale o mandibolare) guidino la decisione sul singolo paziente.\nNel Conditional Mesh VAE sviluppato al PHuSe Lab (Facchi, Lanzarotti, et al. 2026), ogni volto 3D \\(X_i\\) è codificato in un vettore latente \\(\\hat{\\mathbf{z}}_i \\in \\mathbb{R}^d\\) condizionato alle covariate demografiche \\(\\mathbf{c}_i\\) (età e sesso). Con un classificatore lineare \\(f(\\hat{\\mathbf{z}}) = \\mathbf{w}^\\top \\hat{\\mathbf{z}} + b\\), una spiegazione controfattuale in forma chiusa si ottiene proiettando ortogonalmente il soggetto sulla frontiera decisionale \\(\\mathcal{H} = \\{f(\\mathbf{z}) = 0\\}\\):\n\\[\n\\hat{\\mathbf{z}}_i^{\\mathrm{cf}} = \\hat{\\mathbf{z}}_i - \\frac{f(\\hat{\\mathbf{z}}_i)}{\\|\\mathbf{w}\\|_2^2}\\,\\mathbf{w}\n\\]\ne decodificando \\((\\hat{\\mathbf{z}}_i^{\\mathrm{cf}}, \\mathbf{c}_i)\\) a età e sesso fissati, visualizzando la differenza \\(\\Delta X_i = X_i^{\\mathrm{cf}} - X_i\\) direttamente sulla superficie facciale. Tuttavia, la proiezione lineare minima nello spazio latente è solo il punto di partenza: può produrre deformazioni diffuse su tutto il volto, uscire dalle regioni ad alta densità normativa o risultare rigida in presenza di più sindromi e classificatori non lineari.",
+    "crumbs": [
+      "Analisi delle Facce 3D",
+      "Facce 3D (3): Controfattuali 3D"
+    ]
+  },
+  {
+    "objectID": "face3d_counterfactuals.html#obiettivi",
+    "href": "face3d_counterfactuals.html#obiettivi",
+    "title": "Facce 3D (3): Controfattuali 3D",
+    "section": "Obiettivi",
+    "text": "Obiettivi\n\nObiettivo base: implementare un framework comparativo per generare e valutare controfattuali su mesh facciali 3D, confrontando la proiezione ortogonale lineare del Conditional Mesh VAE con approcci basati su ottimizzazione diretta nello spazio latente (con termini di prossimità, validità e realismo) su classificatori sia lineari sia non lineari.\nEstensioni opzionali:\n\nControfattuali spazialmente sparsi e plausibili: introdurre regolarizzazioni direttamente nello spazio della mesh 3D (norma \\(L_1\\)/\\(L_{2,1}\\) per vertice o per regione anatomica, regolarità laplaciana, vicinanza ai k-vicini o prior di densità nello spazio latente) per ottenere modifiche localizzate e anatomicamente realistiche.\nControfattuali multi-sindrome e direzionali: estendere l’analisi a scenari multi-classe — rispondendo a domande differenziali del tipo “quale modifica minima trasforma il fenotipo della sindrome A in quello della sindrome B?” — e a interpolazioni progressive lungo la traiettoria controfattuale (\\(\\lambda \\in [0, 1]\\)).\nInvarianza causale / controfattuali sulle covariate: verificare che il cambio di classe non alteri età, sesso o identità del soggetto, ed esplorare anche il controfattuale demografico (invecchiamento/crescita simulata a diagnosi fissata).\nControfattuali su grafi sparsi (opz.): confrontare le mappe di deformazione su mesh densa con spostamenti controfattuali di landmark 3D / distanze geodetiche in modelli a grafo (Facchi, Taurino, et al. 2026).",
+    "crumbs": [
+      "Analisi delle Facce 3D",
+      "Facce 3D (3): Controfattuali 3D"
+    ]
+  },
+  {
+    "objectID": "face3d_counterfactuals.html#attività",
+    "href": "face3d_counterfactuals.html#attività",
+    "title": "Facce 3D (3): Controfattuali 3D",
+    "section": "Attività",
+    "text": "Attività\n\nSetup del modello generativo e della baseline lineare\n\nRiproduzione della proiezione ortogonale in forma chiusa su classificatori lineari (Logistic Regression, SVM lineare, LDA) sopra il Conditional Mesh VAE (e confronto con un modello lineare PCA-SSM).\nCostruzione di script automatici di rendering 3D per visualizzare mappe di spostamento firmato lungo la normale (mm) e vettori di deformazione.\n\nProgettazione di generatori controfattuali avanzati\n\nFormulazione del problema di ottimizzazione: \\[\n\\mathbf{z}_i^{\\mathrm{cf}} = \\arg\\min_{\\mathbf{z}} \\; \\mathcal{L}_{\\mathrm{target}}\\!\\left(f(\\mathbf{z}), y^\\star\\right) + \\lambda_{\\mathrm{prox}}\\,\\|\\mathbf{z} - \\hat{\\mathbf{z}}_i\\|_2^2 + \\lambda_{\\mathrm{mesh}}\\,\\mathcal{R}_{\\mathrm{sparse}}\\!\\left(D(\\mathbf{z}, \\mathbf{c}_i) - X_i\\right) + \\lambda_{\\mathrm{prior}}\\,\\mathcal{R}_{\\mathrm{real}}(\\mathbf{z})\n\\]\nTest con penalità di sparsità per vertice/regione anatomica (naso, orbite, zigomi, mandibola), vincoli di regolarità superficiale (Laplacian smoothness) e metrica indotta dal pull-back riemanniano del decoder (geodetiche sulla varietà dei volti).\n\nDefinizione di una suite rigorosa di metriche XAI 3D\n\nValidità (flip rate): frazione di soggetti che cambiano predizione (anche su un classificatore oracolo indipendente per verificare l’assenza di artefatti adversarial).\nProssimità e sparsità: spostamento medio/massimo in mm, percentuale di superficie modificata sopra soglia (es. \\(&gt; 1\\text{ mm}\\)).\nPlausibilità anatomica e realismo: verosimiglianza sotto il prior latente, assenza di auto-intersezioni o artefatti locali, coerenza della curvatura.\nConservazione di covariate e identità: verifica tramite regressori ausiliari di età/sesso e distanze morfologiche nelle regioni non diagnostiche.\n\nAnalisi di stabilità e leggibilità clinica\n\nSensibilità dei controfattuali a piccole perturbazioni in ingresso (rumore di scansione/registrazione) e a diversi fold di cross-validation.\nEstensione a casi multi-sindrome (in sinergia con Facce 3D (2): Multi-Sindrome) e sintesi visiva di profili di deformazione per coorte e per singolo individuo.",
+    "crumbs": [
+      "Analisi delle Facce 3D",
+      "Facce 3D (3): Controfattuali 3D"
+    ]
+  },
+  {
+    "objectID": "face3d_counterfactuals.html#risultati-attesi",
+    "href": "face3d_counterfactuals.html#risultati-attesi",
+    "title": "Facce 3D (3): Controfattuali 3D",
+    "section": "Risultati Attesi",
+    "text": "Risultati Attesi\n\nSuite sperimentale completa e riproducibile per la generazione e la valutazione oggettiva di controfattuali su mesh facciali 3D.\nConfronto chiaro tra proiezione lineare, ottimizzazione sparsa/plausibile, traiettorie geodetiche e PCA-SSM.\nVisualizzazioni 3D ad alta chiarezza utili al confronto diretto con i medici (distinguendo deformazioni realmente anatomiche da perturbazioni adversarial).",
+    "crumbs": [
+      "Analisi delle Facce 3D",
+      "Facce 3D (3): Controfattuali 3D"
+    ]
+  },
+  {
+    "objectID": "face3d_counterfactuals.html#impatto",
+    "href": "face3d_counterfactuals.html#impatto",
+    "title": "Facce 3D (3): Controfattuali 3D",
+    "section": "Impatto",
+    "text": "Impatto\n\nTrasparenza e fiducia nei sistemi di supporto alla diagnosi basati su morfometria 3D (explainable AI by design).\nStrumento esplorativo per formulare ipotesi morfologiche quantitative nelle sindromi rare e nella diagnosi differenziale.\nMetodologia generale trasferibile a qualsiasi dominio di shape analysis medica (cranio, organi 3D, strutture dentali/ortodontiche).",
+    "crumbs": [
+      "Analisi delle Facce 3D",
+      "Facce 3D (3): Controfattuali 3D"
+    ]
+  },
+  {
+    "objectID": "face3d_counterfactuals.html#riferimenti-e-materiali",
+    "href": "face3d_counterfactuals.html#riferimenti-e-materiali",
+    "title": "Facce 3D (3): Controfattuali 3D",
+    "section": "Riferimenti e Materiali",
+    "text": "Riferimenti e Materiali\n\nFacchi, Lanzarotti, et al. (2026) — Conditional Mesh VAE e proiezione controfattuale ortogonale su mesh facciali 3D.\nFacchi, Taurino, et al. (2026) — attribuzione su landmark 3D mediante GNN nella sindrome di Marfan.\nVedi anche le proposte correlate Facce 3D (2): Multi-Sindrome e Facce 3D (4): Anatomia Normativa.\nCodice del Conditional Mesh VAE, pipeline di visualizzazione e dati anonimizzati forniti dal PHuSe Lab.\n\nPer i dettagli bibliografici completi si veda la sezione Bibliografia.\n\n\n\n\nFacchi, Giuseppe Maurizio, Raffaella Lanzarotti, Giuliano Grossi, Alessandro Pini, e Claudia Dolci. 2026. «Learning the Marfan Face: A Conditional Mesh VAE for Explainable Screening and Synthetic Generation». In Workshop on Shape in Medical Imaging (ShapeMI) at MICCAI. https://openreview.net/forum?id=GYOxXA0RzK.\n\n\nFacchi, Giuseppe Maurizio, J. Taurino, Annalisa Cappella, Francesco Agnelli, J. Burger, R. Solazzo, Alessandro D’Amelio, et al. 2026. «Marfan Syndrome Prediction Via Graph Neural Networks on 3D Facial Cues». IEEE Journal of Biomedical and Health Informatics, 1–12. https://doi.org/10.1109/JBHI.2026.3706238.",
+    "crumbs": [
+      "Analisi delle Facce 3D",
+      "Facce 3D (3): Controfattuali 3D"
+    ]
+  },
+  {
+    "objectID": "face3d_disentanglement.html",
+    "href": "face3d_disentanglement.html",
+    "title": "Facce 3D (4): Anatomia Normativa",
+    "section": "",
+    "text": "Contesto\nUn’alternativa elegante alla proiezione controfattuale post-hoc è incorporare la separazione tra variabilità facciale normale e deviazione patologica direttamente nella struttura del modello generativo. In particolare, uno spazio latente fattorizzato asimmetricamente scompone ciascun volto 3D in:\nAl contempo, i modelli generativi su mesh 3D aprono la strada alla creazione di volti sintetici anonimi per mitigare la scarsità di dati nelle malattie rare e facilitare la condivisione tra istituti. Tuttavia, recenti studi su Conditional Mesh VAE (Facchi, Lanzarotti, et al. 2026) evidenziano due criticità aperte: la sotto-dispersione delle mesh sintetiche generate rispetto alla variabilità reale e la necessità di audit formali di privacy e memorizzazione prima di qualsiasi rilascio esterno.",
+    "crumbs": [
+      "Analisi delle Facce 3D",
+      "Facce 3D (4): Anatomia Normativa"
+    ]
+  },
+  {
+    "objectID": "face3d_disentanglement.html#contesto",
+    "href": "face3d_disentanglement.html#contesto",
+    "title": "Facce 3D (4): Anatomia Normativa",
+    "section": "",
+    "text": "una componente normativa \\(\\mathbf{z}_m\\), che codifica identità e variabilità sana (in funzione di età, sesso e taglia);\nuna componente residua \\(\\mathbf{z}_d\\), vincolata a collassare vicino allo zero sui soggetti di controllo (\\(\\mathbf{z}_d \\approx \\mathbf{0}\\)) e attivata per spiegare le deviazioni morfologiche caratteristiche di una o più sindromi.",
+    "crumbs": [
+      "Analisi delle Facce 3D",
+      "Facce 3D (4): Anatomia Normativa"
+    ]
+  },
+  {
+    "objectID": "face3d_disentanglement.html#obiettivi",
+    "href": "face3d_disentanglement.html#obiettivi",
+    "title": "Facce 3D (4): Anatomia Normativa",
+    "section": "Obiettivi",
+    "text": "Obiettivi\nLo studente può focalizzarsi in modo modulare su uno dei due filoni (oppure integrarli):\n\nFilone A — Disentangling normativo e multi-sindrome:\n\nBase: studiare e valutare un autoencoder variazionale su mesh con spazio latente fattorizzato \\((\\mathbf{z}_m, \\mathbf{z}_d)\\) e addestramento a curriculum (inizializzazione sul solo modello normativo sano), verificando la separazione tramite test di ablazione (\\(\\mathbf{z}_d = \\mathbf{0}\\)) e editing residuo controllato.\nEstensione: estendere lo spazio residuo \\(\\mathbf{z}_d\\) a più sindromi (sottospazi dedicati o condizionati, trasferimento di tratti dismorfici \\(\\mathbf{z}_m^{(A)} + \\mathbf{z}_d^{(B)}\\) a identità preservata) e confrontare la decomposizione appresa con modelli normativi lineari (residui su PCA dei controlli).\n\nFilone B — Generazione sintetica fedele e audit di privacy:\n\nBase: implementare un protocollo completo di valutazione della qualità delle mesh 3D sintetiche (protocollo TSTR — Train on Synthetic, Test on Real, copertura/varianza latente, separabilità reale vs sintetico).\nEstensione: ridurre la sotto-dispersione del prior gaussiano standard (es. prior a mistura / VampPrior, calibrazione di \\(\\beta\\), Flow Matching o diffusione latente nello spazio del mesh VAE) e introdurre metriche di privacy/memorizzazione (Distance-to-Closest-Record, rischio di re-identificazione, membership inference attack).",
+    "crumbs": [
+      "Analisi delle Facce 3D",
+      "Facce 3D (4): Anatomia Normativa"
+    ]
+  },
+  {
+    "objectID": "face3d_disentanglement.html#attività",
+    "href": "face3d_disentanglement.html#attività",
+    "title": "Facce 3D (4): Anatomia Normativa",
+    "section": "Attività",
+    "text": "Attività\n\nAnalisi teorica e setup sperimentale\n\nStudio del compromesso ricostruzione–regolarizzazione nei VAE su mesh (ELBO, regolarizzazione laplaciana, posterior collapse e identificabilità della decomposizione \\(\\mathbf{z}_m\\) / \\(\\mathbf{z}_d\\)).\nConfigurazione del backbone gerarchico su mesh (SpiralNet++) e delle baseline normative (modelli PCA-SSM condizionati su età e sesso).\n\nProgettazione ed esperimenti sul disentangling (e/o sul generatore)\n\nAnalisi di sensibilità ai termini di loss (vincolo di annullamento sui controlli, decorrelazione tra \\(\\mathbf{z}_m\\) e \\(\\mathbf{z}_d\\), riduzione dell’errore sui soggetti affetti) e al curriculum di addestramento.\nEventuale sostituzione del prior latente o estensione a etichette multi-sindrome per disaccoppiare deviazioni specifiche di patologie diverse.\n\nValutazione di fedeltà, diversità e privacy\n\nPer il disentangling: errore di ricostruzione con e senza \\(\\mathbf{z}_d\\) (controlli vs affetti), flip rate in normalizzazione (\\(\\mathbf{z}_d = \\mathbf{0}\\)), indipendenza statistica tra \\(\\mathbf{z}_m\\) e diagnosi e tra \\(\\mathbf{z}_d\\) e identità.\nPer la sintesi: accuratezza/PR-AUC TSTR, rapporto di varianza latente, Frechet/MMD distance su embedding morfologici, analisi di memorizzazione (DCR verso training vs test) e membership inference.",
+    "crumbs": [
+      "Analisi delle Facce 3D",
+      "Facce 3D (4): Anatomia Normativa"
+    ]
+  },
+  {
+    "objectID": "face3d_disentanglement.html#risultati-attesi",
+    "href": "face3d_disentanglement.html#risultati-attesi",
+    "title": "Facce 3D (4): Anatomia Normativa",
+    "section": "Risultati Attesi",
+    "text": "Risultati Attesi\n\nStudio metodologico rigoroso sui meccanismi di disentangling normativo su superfici 3D (chiarendo dove i modelli non lineari superano realmente i residui lineari PCA).\nMiglioramento misurabile della diversità e fedeltà delle coorti facciali 3D sintetiche, accompagnato da un report quantitativo di rischio privacy.\nBase teorico-pratica estendibile a modelli longitudinali di crescita/sviluppo e a collaborazioni multi-centriche privacy-preserving.",
+    "crumbs": [
+      "Analisi delle Facce 3D",
+      "Facce 3D (4): Anatomia Normativa"
+    ]
+  },
+  {
+    "objectID": "face3d_disentanglement.html#impatto",
+    "href": "face3d_disentanglement.html#impatto",
+    "title": "Facce 3D (4): Anatomia Normativa",
+    "section": "Impatto",
+    "text": "Impatto\n\nCreazione di modelli normativi personalizzati per visualizzare in modo intuitivo la deviazione morfologica rispetto al “volto sano atteso” del paziente.\nAbilitazione di strategie responsabili e verificabili di data sharing sintetico per la ricerca sulle malattie rare.\nElevata aderenza a percorsi di dottorato o ricerca avanzata in Generative Modeling e Medical Shape Analysis.",
+    "crumbs": [
+      "Analisi delle Facce 3D",
+      "Facce 3D (4): Anatomia Normativa"
+    ]
+  },
+  {
+    "objectID": "face3d_disentanglement.html#riferimenti-e-materiali",
+    "href": "face3d_disentanglement.html#riferimenti-e-materiali",
+    "title": "Facce 3D (4): Anatomia Normativa",
+    "section": "Riferimenti e Materiali",
+    "text": "Riferimenti e Materiali\n\nFacchi, Lanzarotti, et al. (2026) — Conditional Mesh VAE per screening spiegabile e generazione sintetica di volti 3D.\nFacchi, Taurino, et al. (2026) · Facchi et al. (2025) — rappresentazioni morfologiche 3D e validazione su sindrome di Marfan.\nVedi anche le proposte correlate Facce 3D (2): Multi-Sindrome, Facce 3D (3): Controfattuali 3D ed Edge AI (3): Modelli Itineranti.\nCodice base e materiale metodologico interno forniti dal PHuSe Lab.\n\nPer i dettagli bibliografici completi si veda la sezione Bibliografia.\n\n\n\n\nFacchi, Giuseppe Maurizio, Giuliano Grossi, Alessandro D’Amelio, Francesco Agnelli, Chiarella Sforza, Gianluca Martino Tartaglia, e Raffaella Lanzarotti. 2025. «Graph Neural Networks for 3D facial morphology: Assessing the effectiveness of anthropometric and automated landmark detection». Pattern Recognition Letters 195: 16–22. https://doi.org/10.1016/j.patrec.2025.04.028.\n\n\nFacchi, Giuseppe Maurizio, Raffaella Lanzarotti, Giuliano Grossi, Alessandro Pini, e Claudia Dolci. 2026. «Learning the Marfan Face: A Conditional Mesh VAE for Explainable Screening and Synthetic Generation». In Workshop on Shape in Medical Imaging (ShapeMI) at MICCAI. https://openreview.net/forum?id=GYOxXA0RzK.\n\n\nFacchi, Giuseppe Maurizio, J. Taurino, Annalisa Cappella, Francesco Agnelli, J. Burger, R. Solazzo, Alessandro D’Amelio, et al. 2026. «Marfan Syndrome Prediction Via Graph Neural Networks on 3D Facial Cues». IEEE Journal of Biomedical and Health Informatics, 1–12. https://doi.org/10.1109/JBHI.2026.3706238.",
+    "crumbs": [
+      "Analisi delle Facce 3D",
+      "Facce 3D (4): Anatomia Normativa"
     ]
   },
   {
@@ -1286,7 +1517,7 @@
     "href": "references.html",
     "title": "Bibliografia",
     "section": "",
-    "text": "Agnelli, Francesco, Giuliano Grossi, and Jianyi Lin. 2026a.\n“Forecasting 3D Hand Motion with Spatial and Frequency Anisotropic\nResidual Diffusion.” In Proceedings of the European\nConference on Computer Vision Workshops (ECCVW).\n\n\n———. 2026b. “Slow–Fast Frequency Decomposition for Forecasting\nHuman Hand Articulation.” Pattern Recognition Letters\n210: 96–101. https://doi.org/10.1016/j.patrec.2026.09.041.\n\n\nBoccignone, Giuseppe, Donatello Conte, Vittorio Cuculo, Alessandro\nD’Amelio, Giuliano Grossi, and Raffaella Lanzarotti. 2020. “An\nOpen Framework for Remote-PPG Methods and Their Assessment.”\nIEEE Access 8: 216083–103. https://doi.org/10.1109/ACCESS.2020.3040936.\n\n\n———. 2025. “Enhancing rPPG Pulse-Signal Recovery by Facial\nSampling and PSD Clustering.” Biomedical Signal Processing\nand Control 101: 107158. https://doi.org/10.1016/j.bspc.2024.107158.\n\n\nBoccignone, Giuseppe, Donatello Conte, Vittorio Cuculo, Alessandro\nD’Amelio, Giuliano Grossi, Raffaella Lanzarotti, and Edoardo Mortara.\n2022. “pyVHR: A Python Framework for Remote\nPhotoplethysmography.” PeerJ Computer Science 8: e929.\nhttps://peerj.com/articles/cs-929/.\n\n\nDing, Tong, Sophia J. Wagner, Andrew H. Song, Richard J. Chen, et al.\n2025. “A Multimodal Whole-Slide Foundation Model for\nPathology.” Nature Medicine 31: 3749–61. https://doi.org/10.1038/s41591-025-03982-3.",
+    "text": "Agnelli, Francesco, Giuseppe Maurizio Facchi, Giuliano Grossi, and\nRaffaella Lanzarotti. 2025. “KA-GCN: Kernel-Attentive Graph\nConvolutional Network for 3D Face Analysis.” Array 26:\n100392. https://doi.org/10.1016/j.array.2025.100392.\n\n\nAgnelli, Francesco, Giuliano Grossi, and Jianyi Lin. 2026a.\n“Forecasting 3D Hand Motion with Spatial and Frequency Anisotropic\nResidual Diffusion.” In Proceedings of the European\nConference on Computer Vision Workshops (ECCVW).\n\n\n———. 2026b. “Slow–Fast Frequency Decomposition for Forecasting\nHuman Hand Articulation.” Pattern Recognition Letters\n210: 96–101. https://doi.org/10.1016/j.patrec.2026.09.041.\n\n\nBoccignone, Giuseppe, Donatello Conte, Vittorio Cuculo, Alessandro\nD’Amelio, Giuliano Grossi, and Raffaella Lanzarotti. 2020. “An\nOpen Framework for Remote-PPG Methods and Their Assessment.”\nIEEE Access 8: 216083–103. https://doi.org/10.1109/ACCESS.2020.3040936.\n\n\n———. 2025. “Enhancing rPPG Pulse-Signal Recovery by Facial\nSampling and PSD Clustering.” Biomedical Signal Processing\nand Control 101: 107158. https://doi.org/10.1016/j.bspc.2024.107158.\n\n\nBoccignone, Giuseppe, Donatello Conte, Vittorio Cuculo, Alessandro\nD’Amelio, Giuliano Grossi, Raffaella Lanzarotti, and Edoardo Mortara.\n2022. “pyVHR: A Python Framework for Remote\nPhotoplethysmography.” PeerJ Computer Science 8: e929.\nhttps://peerj.com/articles/cs-929/.\n\n\nBurger, J., G. Blandano, G. M. Facchi, and R. Lanzarotti. 2025.\n“2S-SGCN: A Two-Stage Stratified Graph Convolutional Network Model\nfor Facial Landmark Detection on 3D Data.” Computer Vision\nand Image Understanding 250: 104227. https://doi.org/10.1016/j.cviu.2024.104227.\n\n\nCappella, Annalisa, Alessandro D’Amelio, R. Solazzo, Claudia Dolci, J.\nBurger, Giuseppe Maurizio Facchi, Daniele Maria Gibelli, et al. 2026.\n“Clinical Validation of a Handheld Structured Light Device for 3D\nFacial Morphometric Analysis.” Scientific Reports 16\n(1): 34338. https://doi.org/10.1038/s41598-026-64699-y.\n\n\nDing, Tong, Sophia J. Wagner, Andrew H. Song, Richard J. Chen, et al.\n2025. “A Multimodal Whole-Slide Foundation Model for\nPathology.” Nature Medicine 31: 3749–61. https://doi.org/10.1038/s41591-025-03982-3.\n\n\nFacchi, Giuseppe Maurizio, Giuliano Grossi, Alessandro D’Amelio,\nFrancesco Agnelli, Chiarella Sforza, Gianluca Martino Tartaglia, and\nRaffaella Lanzarotti. 2025. “Graph Neural Networks for 3D Facial\nMorphology: Assessing the Effectiveness of Anthropometric and Automated\nLandmark Detection.” Pattern Recognition Letters 195:\n16–22. https://doi.org/10.1016/j.patrec.2025.04.028.\n\n\nFacchi, Giuseppe Maurizio, Raffaella Lanzarotti, Giuliano Grossi,\nAlessandro Pini, and Claudia Dolci. 2026. “Learning the Marfan\nFace: A Conditional Mesh VAE for Explainable Screening and Synthetic\nGeneration.” In Workshop on Shape in Medical Imaging\n(ShapeMI) at MICCAI. https://openreview.net/forum?id=GYOxXA0RzK.\n\n\nFacchi, Giuseppe Maurizio, J. Taurino, Annalisa Cappella, Francesco\nAgnelli, J. Burger, R. Solazzo, Alessandro D’Amelio, et al. 2026.\n“Marfan Syndrome Prediction via Graph Neural Networks on 3D Facial\nCues.” IEEE Journal of Biomedical and Health\nInformatics, 1–12. https://doi.org/10.1109/JBHI.2026.3706238.",
     "crumbs": [
       "Bibliografia"
     ]

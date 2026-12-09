@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Landmark 3D – Proposte di Tesi (LM)</title>
+<title>Facce 3D (1): Landmark 3D – Proposte di Tesi (LM)</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -20,7 +20,27 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -30,7 +50,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
-<link href="./rppg.html" rel="next">
+<link href="./face3d_syndromes.html" rel="next">
 <link href="./index.html" rel="prev">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
@@ -89,7 +109,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Attiva/disattiva la barra laterale" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./landmarks.html">Biomedicina e Digital Health</a></li><li class="breadcrumb-item"><a href="./landmarks.html">Landmark 3D</a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./landmarks.html">Analisi delle Facce 3D</a></li><li class="breadcrumb-item"><a href="./landmarks.html">Facce 3D (1): Landmark 3D</a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Attiva/disattiva la barra laterale" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Ricerca" onclick="window.quartoOpenSearch();">
@@ -129,7 +149,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
- <span class="menu-text">Biomedicina e Digital Health</span></a>
+ <span class="menu-text">Analisi delle Facce 3D</span></a>
           <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Attiva/disattiva sezione">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
@@ -138,9 +158,38 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./landmarks.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text">Landmark 3D</span></a>
+ <span class="menu-text">Facce 3D (1): Landmark 3D</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./face3d_syndromes.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Facce 3D (2): Multi-Sindrome</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./face3d_counterfactuals.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Facce 3D (3): Controfattuali 3D</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./face3d_disentanglement.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Facce 3D (4): Anatomia Normativa</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Biomedicina e Digital Health</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Attiva/disattiva sezione">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./rppg.html" class="sidebar-item-text sidebar-link">
@@ -175,13 +224,13 @@ ul.task-list li input[type="checkbox"] {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
  <span class="menu-text">Edge AI e Patologia Computazionale</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Attiva/disattiva sezione">
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Attiva/disattiva sezione">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
       </div>
-      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./edge_pathology.html" class="sidebar-item-text sidebar-link">
@@ -204,13 +253,13 @@ ul.task-list li input[type="checkbox"] {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
  <span class="menu-text">Moto Articolato 3D</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Attiva/disattiva sezione">
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Attiva/disattiva sezione">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
       </div>
-      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./hands1.html" class="sidebar-item-text sidebar-link">
@@ -251,13 +300,13 @@ ul.task-list li input[type="checkbox"] {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
  <span class="menu-text">Modelli Geometrici e Teorici</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Attiva/disattiva sezione">
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Attiva/disattiva sezione">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
       </div>
-      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./motion_theory.html" class="sidebar-item-text sidebar-link">
@@ -299,15 +348,16 @@ ul.task-list li input[type="checkbox"] {
   </ul></li>
   <li><a href="#risultati-attesi" id="toc-risultati-attesi" class="nav-link" data-scroll-target="#risultati-attesi">Risultati Attesi</a></li>
   <li><a href="#impatto" id="toc-impatto" class="nav-link" data-scroll-target="#impatto">Impatto</a></li>
+  <li><a href="#riferimenti-e-materiali" id="toc-riferimenti-e-materiali" class="nav-link" data-scroll-target="#riferimenti-e-materiali">Riferimenti e Materiali</a></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./landmarks.html">Biomedicina e Digital Health</a></li><li class="breadcrumb-item"><a href="./landmarks.html">Landmark 3D</a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./landmarks.html">Analisi delle Facce 3D</a></li><li class="breadcrumb-item"><a href="./landmarks.html">Facce 3D (1): Landmark 3D</a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title">Landmark 3D</h1>
+<h1 class="title">Facce 3D (1): Landmark 3D</h1>
 </div>
 
 
@@ -432,8 +482,29 @@ ul.task-list li input[type="checkbox"] {
 <section id="impatto" class="level2">
 <h2 class="anchored" data-anchor-id="impatto">Impatto</h2>
 <p>Il progetto mira a contribuire allo sviluppo di strumenti computazionali a supporto della diagnosi e della pianificazione terapeutica basati su analisi morfometrica automatizzata.</p>
+</section>
+<section id="riferimenti-e-materiali" class="level2">
+<h2 class="anchored" data-anchor-id="riferimenti-e-materiali">Riferimenti e Materiali</h2>
+<ul>
+<li><span class="citation" data-cites="Facchi2025PRL">Facchi et al. (<a href="references.html#ref-Facchi2025PRL" role="doc-biblioref">2025</a>)</span> — confronto tra landmark antropometrici manuali e rilevazione automatica tramite GNN.</li>
+<li><span class="citation" data-cites="Burger2025CVIU">Burger et al. (<a href="references.html#ref-Burger2025CVIU" role="doc-biblioref">2025</a>)</span> — <em>2S-SGCN</em>, rete convoluzionale su grafo stratificata a due stadi per la localizzazione di landmark facciali 3D.</li>
+<li><span class="citation" data-cites="Cappella2026SciRep">Cappella et al. (<a href="references.html#ref-Cappella2026SciRep" role="doc-biblioref">2026</a>)</span> — validazione clinica di uno scanner 3D portatile a luce strutturata per morfometria facciale.</li>
+<li>Software open-source del laboratorio per l’annotazione automatica multi-vista: <a href="https://github.com/gfacchi-dev/mvmp">github.com/gfacchi-dev/mvmp</a>.</li>
+</ul>
+<p>Vedi anche le proposte correlate <a href="./face3d_syndromes.html">Facce 3D (2): Multi-Sindrome</a>, <a href="./face3d_counterfactuals.html">Facce 3D (3): Controfattuali 3D</a> e <a href="./face3d_disentanglement.html">Facce 3D (4): Anatomia Normativa</a>. Per i dettagli bibliografici completi si veda la sezione <a href="./references.html">Bibliografia</a>.</p>
 
 
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list" style="display: none">
+<div id="ref-Burger2025CVIU" class="csl-entry" role="listitem">
+Burger, J., G. Blandano, G. M. Facchi, e R. Lanzarotti. 2025. <span>«2S-SGCN: A two-stage stratified graph convolutional network model for facial landmark detection on 3D data»</span>. <em>Computer Vision and Image Understanding</em> 250: 104227. <a href="https://doi.org/10.1016/j.cviu.2024.104227">https://doi.org/10.1016/j.cviu.2024.104227</a>.
+</div>
+<div id="ref-Cappella2026SciRep" class="csl-entry" role="listitem">
+Cappella, Annalisa, Alessandro D’Amelio, R. Solazzo, Claudia Dolci, J. Burger, Giuseppe Maurizio Facchi, Daniele Maria Gibelli, et al. 2026. <span>«Clinical validation of a handheld structured light device for 3D facial morphometric analysis»</span>. <em>Scientific Reports</em> 16 (1): 34338. <a href="https://doi.org/10.1038/s41598-026-64699-y">https://doi.org/10.1038/s41598-026-64699-y</a>.
+</div>
+<div id="ref-Facchi2025PRL" class="csl-entry" role="listitem">
+Facchi, Giuseppe Maurizio, Giuliano Grossi, Alessandro D’Amelio, Francesco Agnelli, Chiarella Sforza, Gianluca Martino Tartaglia, e Raffaella Lanzarotti. 2025. <span>«Graph Neural Networks for 3D facial morphology: Assessing the effectiveness of anthropometric and automated landmark detection»</span>. <em>Pattern Recognition Letters</em> 195: 16–22. <a href="https://doi.org/10.1016/j.patrec.2025.04.028">https://doi.org/10.1016/j.patrec.2025.04.028</a>.
+</div>
+</div>
 </section>
 
 </main> <!-- /main -->
@@ -849,8 +920,8 @@ ul.task-list li input[type="checkbox"] {
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="./rppg.html" class="pagination-link" aria-label="rPPG (1): Trapianto Cutaneo">
-        <span class="nav-page-text">rPPG (1): Trapianto Cutaneo</span> <i class="bi bi-arrow-right-short"></i>
+      <a href="./face3d_syndromes.html" class="pagination-link" aria-label="Facce 3D (2): Multi-Sindrome">
+        <span class="nav-page-text">Facce 3D (2): Multi-Sindrome</span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>
